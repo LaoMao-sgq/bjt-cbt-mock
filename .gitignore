@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build outputs (deployed cleanly via GitHub Actions)
+dist/
+dist-portable/
+portable/
+
+# Logs & local environment
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db

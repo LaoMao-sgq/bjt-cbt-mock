@@ -1,0 +1,6327 @@
+{
+  "pack": {
+    "id": "set1-official-mock",
+    "name": "第1回 公式準拠 CBT 完全模試（80問）",
+    "nameZh": "第1套 80题全真 CBT 标准模拟卷",
+    "description": "严格对齐官方80题规格：听解25（場面5+発言10+総合10）+ 听读解25（状況5+資料10+総合10）+ 读解30（語彙10+表現10+総合10）。",
+    "examSet": "mock_1",
+    "file": "set1-official-mock.json",
+    "questionCount": 80
+  },
+  "questions": [
+    {
+      "id": "p1-c01",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_context",
+      "difficulty": 2,
+      "topic": "名刺交換・初対面マナー",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-c01.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "reception_card",
+        "captionJa": "来客対応・名刺交換の場面",
+        "captionZh": "接待来访客户・交换名片场景",
+        "settingLabel": "場面把握 | 応接室",
+        "visualType": "reception_card",
+        "diagramData": {
+          "leftRole": "自社 営業部・佐藤（訪問先へ到着した来客）",
+          "rightRole": "取引先 企画課長・田中",
+          "action": "両手で相手より低い位置から名刺を差し出している"
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "場面把握問題です。画面のイラストを見て、これから流れる4つの表現のうち、この場面で最も適切なものを一つ選んでください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "取引先を初めて訪問し、担当者と名刺を交換する場面です。訪問側の佐藤さんが言う言葉として、最も適切なものはどれですか。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（1）",
+          "text": "はじめまして。ABC商事の佐藤でございます。頂戴いたします。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（2）",
+          "text": "はじめまして。ABC商事の佐藤と申します。どうぞよろしくお願いいたします。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（3）",
+          "text": "はじめまして。ABC商事の佐藤でいらっしゃいます。お受け取りください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（4）",
+          "text": "はじめまして。ABC商事の佐藤です。名刺を差し上げます。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "イラストの状況（初めて取引先を訪問し名刺を差し出す場面）で、最も適切な発言を選んでください。",
+      "choices": [
+        "はじめまして。ABC商事の佐藤でございます。頂戴いたします。",
+        "はじめまして。ABC商事の佐藤と申します。どうぞよろしくお願いいたします。",
+        "はじめまして。ABC商事の佐藤でいらっしゃいます。お受け取りください。",
+        "はじめまして。ABC商事の佐藤です。名刺を差し上げます。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "名刺を差し出す際は「社名＋氏名＋と申します」、受け取る際に「頂戴いたします」を使う。",
+      "explanationZh": "【考点：名片交换礼仪与谦让语】访问方主动递出名片时应自报公司与姓名，使用谦让语「〜と申します」并致以「よろしくお願いいたします」。选项1的「頂戴いたします」是接过对方名片时说的话；选项3把尊敬语「いらっしゃいます」错用在自己身上；选项4的「差し上げます」带有居高临下的施舍感，商务中不宜对客户使用。",
+      "vocabNotes": [
+        {
+          "term": "〜と申します",
+          "reading": "ともうします",
+          "meaning": "我叫……（自报姓名的谦让语）"
+        },
+        {
+          "term": "頂戴いたします",
+          "reading": "ちょうだいいたします",
+          "meaning": "谨此拜领（接收名片时的谦让语）"
+        }
+      ]
+    },
+    {
+      "id": "p1-c02",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_context",
+      "difficulty": 3,
+      "topic": "エレベーター案内・上座下座",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-c02.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "elevator_escort",
+        "captionJa": "来客をエレベーターへ案内する場面",
+        "captionZh": "引导客户乘坐电梯的场景",
+        "settingLabel": "場面把握 | エレベーターホール",
+        "visualType": "elevator_escort",
+        "diagramData": {
+          "hostPos": "操作盤の前で「開」ボタンを押して待機",
+          "guestPos": "エレベーターの奥へ案内されている来客2名"
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のイラストを見てください。打ち合わせを終えた来客をエレベーターまで見送る場面です。案内役の社員がエレベーターに乗る際の発言として、最も適切なものはどれですか。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（1）",
+          "text": "お先に失礼いたします。どうぞお乗りください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（2）",
+          "text": "奥のほうへ詰めていただけますか。私が閉めますので。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（3）",
+          "text": "では、お先にどうぞ。私は後から乗りますので。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（4）",
+          "text": "ご足労いただき恐れ入ります。こちらでお別れいたします。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "来客と一緒にエレベーターに乗る場面（ホストが先に乗り込み操作盤を押さえる場面）での適切な発言はどれですか。",
+      "choices": [
+        "お先に失礼いたします。どうぞお乗りください。",
+        "奥のほうへ詰めていただけますか。私が閉めますので。",
+        "では、お先にどうぞ。私は後から乗りますので。",
+        "ご足労いただき恐れ入ります。こちらでお別れいたします。"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "エレベーターに同乗する際、案内役は「お先に失礼いたします」と言って先に乗り、開ボタンを押して来客を招き入れる。",
+      "explanationZh": "【考点：日本商务电梯礼仪】当电梯里无人时，陪同方应说一声「お先に失礼いたします」先进入电梯按住「開」按钮，再请客户进入（即「どうぞお乗りください」），以确保门不会夹到客户。选项2语气生硬；选项3与画面中「主机人员已先站在操作盘前按住开门键」的礼仪不符；选项4是送别语而非同乘用语。",
+      "vocabNotes": [
+        {
+          "term": "お先に失礼いたします",
+          "reading": "おさきにしつれいいたします",
+          "meaning": "失礼先走一步/先请进（电梯先入时标准用语）"
+        },
+        {
+          "term": "操作盤",
+          "reading": "そうさばん",
+          "meaning": "电梯按钮面板（电梯内的下座位置）"
+        }
+      ]
+    },
+    {
+      "id": "p1-c03",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_context",
+      "difficulty": 3,
+      "topic": "電話応対・担当者不在",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-c03.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "phone_call",
+        "captionJa": "社外からの電話を受け、担当課長が席を外している場面",
+        "captionZh": "接听外部电话，负责课长暂时离席的场景",
+        "settingLabel": "場面把握 | オフィス執務室",
+        "visualType": "phone_call",
+        "diagramData": {
+          "caller": "取引先（ヤマト電機・高橋様）",
+          "target": "自社 営業課長・鈴木（外出中・15時帰社予定）"
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の状況を見てください。取引先のヤマト電機・高橋様から、外出中の鈴木課長あてに電話がかかってきました。電話を受けた社員の返答として、最も適切なものはどれですか。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（1）",
+          "text": "申し訳ございません。鈴木課長はただいま外出されております。15時にお戻りになる予定です。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（2）",
+          "text": "申し訳ございません。あいにく鈴木はただいま外出しておりまして、15時ごろ戻る予定でございます。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（3）",
+          "text": "すみません。鈴木は今おりませんので、15時以降にもう一度おかけ直しください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（4）",
+          "text": "恐れ入ります。鈴木はただいま席を外しておりますが、ご用件をお伺いいたしましょうか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "取引先からの電話に対し、外出中（15時帰社予定）の自社上司について伝える最も適切な表現はどれですか。",
+      "choices": [
+        "申し訳ございません。鈴木課長はただいま外出されております。15時にお戻りになる予定です。",
+        "申し訳ございません。あいにく鈴木はただいま外出しておりまして、15時ごろ戻る予定でございます。",
+        "すみません。鈴木は今おりませんので、15時以降にもう一度おかけ直しください。",
+        "恐れ入ります。鈴木はただいま席を外しておりますが、ご用件をお伺いいたしましょうか。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "社外の相手に対しては、自社の上司であっても役職名や尊敬語をつけず呼び捨て＋謙譲語・丁寧語を使う（ウチ・ソトの原則）。",
+      "explanationZh": "【考点：内外有别原则（ウチ・ソト）与电话应对】对外提到本公司上司时，绝不可加「課長」或使用尊敬语「外出されております / お戻りになる」（排除1）。选项3让客户自己重打且「すみません」不够正式；选项4把「外出中」说成了「席を外している（仅暂时离席在公司内）」，与状况不符。选项2准确使用「あいにく＋呼び捨て＋外出しておりまして＋戻る予定でございます」，完全符合商务规范。",
+      "vocabNotes": [
+        {
+          "term": "あいにく",
+          "reading": "あいにく",
+          "meaning": "不巧的是（缓冲词，用于告知不在/无法满足时）"
+        },
+        {
+          "term": "ウチ・ソトの原則",
+          "reading": "うち・そとのげんそく",
+          "meaning": "内外有别原则：对外称呼己方上司不用敬语和职称"
+        }
+      ]
+    },
+    {
+      "id": "p1-c04",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_context",
+      "difficulty": 3,
+      "topic": "会議室・上座への案内",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-c04.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "meeting_room",
+        "captionJa": "応接室へ来客を通し、席を案内する場面",
+        "captionZh": "将客户引入会客室并引导就座的场景",
+        "settingLabel": "場面把握 | 応接室",
+        "visualType": "meeting_room",
+        "diagramData": {
+          "door": "手前右側",
+          "kamiza": "入口から最も遠い奥の長椅子（窓側）",
+          "shimoza": "入口に近い一人掛けチェア"
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のイラストを見てください。来客を応接室に通したあと、上座へ案内する場面です。案内役の言葉として最も適切なものはどれですか。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（1）",
+          "text": "どうぞ、入口に近いこちらの椅子にお掛けになってお待ちください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（2）",
+          "text": "どうぞ、奥の席へお掛けください。ただいま担当の者を呼んでまいります。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（3）",
+          "text": "どうぞ、奥の席へお座りしてください。すぐ担当者がまいります。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（4）",
+          "text": "どうぞ、お好きな席に座ってください。部長はまもなくお越しになります。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "応接室で来客を上座へ案内する際の言葉として、最も適切なものはどれですか。",
+      "choices": [
+        "どうぞ、入口に近いこちらの椅子にお掛けになってお待ちください。",
+        "どうぞ、奥の席へお掛けください。ただいま担当の者を呼んでまいります。",
+        "どうぞ、奥の席へお座りしてください。すぐ担当者がまいります。",
+        "どうぞ、お好きな席に座ってください。部長はまもなくお越しになります。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "上座は入口から最も遠い奥の席。さらに「お掛けください」と自社担当者への謙譲表現「担当の者を呼んでまいります」が正しい。",
+      "explanationZh": "【考点：会客室席次与敬语误用】远离入口的最里侧座位是上座（排除1）。选项3中「お座りしてください」是将谦让语结构「お〜する」误作尊敬语的典型错句（正确尊敬语是「お掛けください」）。选项4对本公司部长用了尊敬语「お越しになります」，违反内外原则。",
+      "vocabNotes": [
+        {
+          "term": "上座・下座",
+          "reading": "かみざ・しもざ",
+          "meaning": "上座（远离门）/ 下座（靠近门）"
+        },
+        {
+          "term": "お掛けください",
+          "reading": "おかけください",
+          "meaning": "请坐（比「お座りください」更地道礼貌的商务用语）"
+        }
+      ]
+    },
+    {
+      "id": "p1-c05",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_context",
+      "difficulty": 4,
+      "topic": "工場見学・安全確認",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-c05.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "factory_tour",
+        "captionJa": "取引先を製造工場へ案内する前の安全説明場面",
+        "captionZh": "带客户参观制造工厂前的安全说明场景",
+        "settingLabel": "場面把握 | 製造工場 入口",
+        "visualType": "factory_tour",
+        "diagramData": {
+          "items": [
+            "ヘルメット着用必須",
+            "黄色の安全通路内を歩行",
+            "撮影禁止マーク"
+          ]
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のイラストを見てください。取引先の方々を自社工場の視察へ案内する直前の場面です。案内担当者の説明として、最も適切なものはどれですか。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（1）",
+          "text": "工場内は危険ですので、ヘルメットを被らないと入れません。写真も絶対に撮らないでください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（2）",
+          "text": "恐れ入りますが、安全確保のためヘルメットをご着用いただき、工場内での撮影はご遠慮いただけますでしょうか。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（3）",
+          "text": "安全のため、ヘルメットを着用して差し上げてください。撮影も控えていただくよう申し付けます。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（4）",
+          "text": "ヘルメットは自由ですが、なるべく黄色の線の内側を歩いていただければ幸いです。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "工場視察の来客に対し、安全ルールと撮影禁止を伝える最も適切な表現はどれですか。",
+      "choices": [
+        "工場内は危険ですので、ヘルメットを被らないと入れません。写真も絶対に撮らないでください。",
+        "恐れ入りますが、安全確保のためヘルメットをご着用いただき、工場内での撮影はご遠慮いただけますでしょうか。",
+        "安全のため、ヘルメットを着用して差し上げてください。撮影も控えていただくよう申し付けます。",
+        "ヘルメットは自由ですが、なるべく黄色の線の内側を歩いていただければ幸いです。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "来客に禁止事項や義務を伝える際は「恐れ入りますが〜ご遠慮いただけますでしょうか」のようにクッション言葉＋依頼形を使う。",
+      "explanationZh": "【考点：对客户提出限制/禁止要求时的商务措辞】选项1虽意思正确但命令口吻过强（「〜ないでください」过于直接）；选项3的「差し上げる / 申し付ける」敬语方向完全混乱；选项4与「ヘルメット着用必須」的现场规则矛盾。选项2用「恐れ入りますが」缓冲，配合「ご着用いただき」「ご遠慮いただけますでしょうか」，是BJT最经典的满分商务表达。",
+      "vocabNotes": [
+        {
+          "term": "ご遠慮いただく",
+          "reading": "ごえんりょいただく",
+          "meaning": "请勿……/请避免……（委婉禁止）"
+        },
+        {
+          "term": "申し付ける",
+          "reading": "もうしつける",
+          "meaning": "吩咐、命令（上级对下级用语，不可对客户使用）"
+        }
+      ]
+    },
+    {
+      "id": "p1-s01",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 2,
+      "topic": "納期の確認・クッション言葉",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s01.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "発言聴解問題です。これから流れる発言を聞いて、それに対する最も適切な返答を一つ選んでください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "取引先（男性）",
+          "text": "例のカタログの修正案なんですが、今週の金曜日までに出してもらうことは可能ですか。",
+          "pauseAfterMs": 800
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "返答として最も適切なものはどれですか。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（1）",
+          "text": "金曜日ですか。ちょっと厳しいので無理です。来週にしてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（2）",
+          "text": "承知いたしました。ただ、印刷会社の確認が必要ですので、一度社内で調整のうえ、本日中に改めてご連絡いたします。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（3）",
+          "text": "はい、了解しました。たぶん大丈夫だと思いますが、遅れたら連絡します。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（4）",
+          "text": "金曜日までですね。私の一存で今すぐ確定させていただきますので、ご安心ください。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "取引先からの納期打診に対する最も適切な返答を選んでください。（音声のみ）",
+      "choices": [
+        "金曜日ですか。ちょっと厳しいので無理です。来週にしてください。",
+        "承知いたしました。ただ、印刷会社の確認が必要ですので、一度社内で調整のうえ、本日中に改めてご連絡いたします。",
+        "はい、了解しました。たぶん大丈夫だと思いますが、遅れたら連絡します。",
+        "金曜日までですね。私の一存で今すぐ確定させていただきますので、ご安心ください。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "即答できない納期依頼には、関係部署と調整したうえで「いつまでに回答するか」を明示して折り返すのが鉄則。",
+      "explanationZh": "【考点：无法当场敲定交期时的职场回应】选项1过于生硬直接拒绝；选项3「了解しました」不宜对外部客户使用，且「たぶん大丈夫」极不专业；选项4「私の一存で（由我独断）」反而在日企中是大忌。选项2既先承接了要求（「承知いたしました」），又说明了需确认的理由，并明确了回复期限（「本日中に改めてご連絡」），最得体。",
+      "vocabNotes": [
+        {
+          "term": "承知いたしました",
+          "reading": "しょうちいたしました",
+          "meaning": "明白了/知道了（对上级和客户的标准用语）"
+        },
+        {
+          "term": "一存",
+          "reading": "いちぞん",
+          "meaning": "个人的主观决定、独断"
+        }
+      ]
+    },
+    {
+      "id": "p1-s02",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 3,
+      "topic": "婉曲な断り（意図の把握）",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s02.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "商談の場で、取引先の部長が次のように言いました。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "取引先部長",
+          "text": "ご提案いただいたシステム、機能面は大変魅力的なんですがね。ただ、今期の予算編成がすでに終わっておりまして、すぐの導入となりますと、少々ハードルが高いと言わざるを得ないですね。",
+          "pauseAfterMs": 800
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "この部長が本当に言いたいことは何ですか。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "機能に不満があるため、別製品を探している。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "今期の導入は予算の都合上、見送りたい。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "価格を大幅に下げれば、今月中に契約する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "システム導入のための追加予算をすぐ申請する。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "取引先部長の発言の真意として最も適切なものはどれですか。（音声のみ）",
+      "choices": [
+        "機能に不満があるため、別製品を探している。",
+        "今期の導入は予算の都合上、見送りたい。",
+        "価格を大幅に下げれば、今月中に契約する。",
+        "システム導入のための追加予算をすぐ申請する。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "「〜は魅力的なんですが」「ハードルが高いと言わざるを得ない」は、ビジネス日本語における典型的な婉曲的断り表現。",
+      "explanationZh": "【考点：日本商务中的委婉拒绝（本音与建前）】日本商务谈判很少直接说「買いません / 無理です」，而是先肯定对方（「機能面は大変魅力的なんですが」），再用「ただ〜」「ハードルが高いと言わざるを得ない」表达本期因预算已敲定而放弃/暂缓引进（「見送りたい」）。注意不要被前半句的夸奖误导。",
+      "vocabNotes": [
+        {
+          "term": "予算編成",
+          "reading": "よさんへんせい",
+          "meaning": "预算编制"
+        },
+        {
+          "term": "見送る",
+          "reading": "みおくる",
+          "meaning": "暂缓、放弃（商务高频词）"
+        }
+      ]
+    },
+    {
+      "id": "p1-s03",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 3,
+      "topic": "クレーム初期対応",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s03.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "取引先から電話で苦情が入りました。まず発言を聞いてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "取引先（女性）",
+          "text": "先ほど届いた部品なんですけど、注文した型番と違うものが混ざっているんですよ。明日の朝イチでラインに流す予定だったのに、どうしてくれるんですか。",
+          "pauseAfterMs": 800
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "電話を受けた営業担当者の最初の対応として、最も適切なものはどれですか。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（1）",
+          "text": "それは大変申し訳ございません。ただ、出荷担当は別の部署ですので、そちらへ直接お電話いただけますか。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（2）",
+          "text": "本当でしょうか。こちらでは間違いなく検品したはずなので、御社の発注書をもう一度ご確認いただけますか。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（3）",
+          "text": "大変申し訳ございません。すぐに出荷状況と在庫を確認し、15分以内に折り返しご連絡いたします。念のため、混入していた型番と数量をお伺いできますでしょうか。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（4）",
+          "text": "ご迷惑をおかけしてすみません。来週の定期便で正しいものをお送りしますので、それまでお待ちください。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "納品ミスに関するクレーム電話への初期対応として、最も適切なものはどれですか。（音声のみ）",
+      "choices": [
+        "それは大変申し訳ございません。ただ、出荷担当は別の部署ですので、そちらへ直接お電話いただけますか。",
+        "本当でしょうか。こちらでは間違いなく検品したはずなので、御社の発注書をもう一度ご確認いただけますか。",
+        "大変申し訳ございません。すぐに出荷状況と在庫を確認し、15分以内に折り返しご連絡いたします。念のため、混入していた型番と数量をお伺いできますでしょうか。",
+        "ご迷惑をおかけしてすみません。来週の定期便で正しいものをお送りしますので、それまでお待ちください。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "クレーム初期対応の基本は「①お詫び → ②事実確認（型番・数量） → ③具体的な折り返し時間の提示」。たらい回しや言い訳は厳禁。",
+      "explanationZh": "【考点：客诉（クレーム）初期应对四原则】①第一时间诚恳致歉；②不推诿（排除1的“踢皮球”たらい回し）；③不质疑客户（排除2的反问辩解）；④抓住对方紧迫需求（明早就要上线，排除4的“下周再寄”）并迅速确认具体型号/数量、给出明确的回电时间（15分钟内）。选项3堪称教科书级回答。",
+      "vocabNotes": [
+        {
+          "term": "朝イチ",
+          "reading": "あさいち",
+          "meaning": "一早、早上上班第一时间"
+        },
+        {
+          "term": "折り返し連絡する",
+          "reading": "おりかえしれんらくする",
+          "meaning": "回电、稍后回复"
+        }
+      ]
+    },
+    {
+      "id": "p1-s04",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 4,
+      "topic": "上司への報告（報連相・トラブル）",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s04.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "部下が上司にトラブルの報告をしています。上司の発言を聞いてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "上司",
+          "text": "なんだって？A社向けのシステムで障害が起きたって？それ、今朝わかったんなら、なんでこの時間まで黙ってたんだ。",
+          "pauseAfterMs": 800
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "この場面で部下が言うべき最も適切な返答はどれですか。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（1）",
+          "text": "課長がお忙しそうだったので、ご迷惑をおかけしないよう、自分で直してから報告しようと思っていました。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（2）",
+          "text": "報告が遅くなり大変申し訳ございません。今後は、原因調査中であっても異常を確認した時点で速やかに第一報を入れるようにいたします。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（3）",
+          "text": "申し訳ありません。ただ、A社の担当者がまだ気づいていなかったので、大ごとにならないと思ったんです。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（4）",
+          "text": "すみません、開発チームから詳細が上がってくるのを待っていたら、こんな時間になってしまいました。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "報告の遅れを指摘された部下の返答として、最も適切なものはどれですか。（音声のみ）",
+      "choices": [
+        "課長がお忙しそうだったので、ご迷惑をおかけしないよう、自分で直してから報告しようと思っていました。",
+        "報告が遅くなり大変申し訳ございません。今後は、原因調査中であっても異常を確認した時点で速やかに第一報を入れるようにいたします。",
+        "申し訳ありません。ただ、A社の担当者がまだ気づいていなかったので、大ごとにならないと思ったんです。",
+        "すみません、開発チームから詳細が上がってくるのを待っていたら、こんな時間になってしまいました。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "悪い報告（バッドニュース）ほど最優先で第一報を入れるのがビジネスの原則。叱責された際は言い訳をせず、謝罪＋再発防止策を述べる。",
+      "explanationZh": "【考点：报联相（報連相）与挨批时的态度】日企职场大忌是在出故障时试图自己悄悄解决（1）、抱侥幸心理隐瞒（3）或推责给其他团队（4）。被上司指出汇报延迟时，应先坦率道歉并给出明确的改进承诺：「异常确认后即刻发出第一报（第一報）」。",
+      "vocabNotes": [
+        {
+          "term": "第一報",
+          "reading": "だいいっぽう",
+          "meaning": "第一手消息、初步紧急汇报"
+        },
+        {
+          "term": "速やかに",
+          "reading": "すみやかに",
+          "meaning": "迅速地、尽快地"
+        }
+      ]
+    },
+    {
+      "id": "p1-s05",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 3,
+      "topic": "敬語・謙譲語と尊敬語の聴き分け",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s05.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "社員が取引先の担当者に電話で話しています。発言を聞いて、正しい内容を選んでください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性社員",
+          "text": "お世話になっております。先ほどお送りいただいた契約書の案を、弊社の法務部で確認いたしましたところ、第5条の文言について、来週早々にでも御社の担当の方とお話しさせていただきたいと、専務が申しておりました。",
+          "pauseAfterMs": 850
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "誰が誰と話をしたいと言っていますか。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "女性社員の会社の専務が、取引先の担当者と話したいと言っている。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "取引先の専務が、女性社員の会社の法務部と話したいと言っている。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "女性社員の法務部が、取引先の専務と話したいと言っている。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "取引先の担当者が、女性社員の専務と話したいと言っている。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "敬語の使い分けから判断して、正しい人間関係を選んでください。（音声のみ）",
+      "choices": [
+        "女性社員の会社の専務が、取引先の担当者と話したいと言っている。",
+        "取引先の専務が、女性社員の会社の法務部と話したいと言っている。",
+        "女性社員の法務部が、取引先の専務と話したいと言っている。",
+        "取引先の担当者が、女性社員の専務と話したいと言っている。"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "「専務が申しておりました」と謙譲語「申す」がついているため、専務は話し手（自社）側の人物である。",
+      "explanationZh": "【考点：通过敬语瞬间判断主语归属（BJT听力王牌必考题！）】文字版看这题很容易，但纯听力一闪而过极易混淆！「御社の担当の方」= 贵司负责人；「専務が申しておりました」使用了谦让语「申す」，因此这位「専務」必然是说话人（己方公司）的专务！如果是对方的专务则会说「専務様がおっしゃっていました」。所以是「己方专务想和对方负责人谈」。",
+      "vocabNotes": [
+        {
+          "term": "文言",
+          "reading": "もんごん",
+          "meaning": "（合同/文件的）措辞、条文文字"
+        },
+        {
+          "term": "来週早々",
+          "reading": "らいしゅうそうそう",
+          "meaning": "下周一开始、下周初"
+        }
+      ]
+    },
+    {
+      "id": "p1-s06",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 4,
+      "topic": "会議での意見の述べ方・反論",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s06.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "新商品の販売会議で、営業部長が意見を述べました。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "営業部長",
+          "text": "今回の新商品は、まずSNS広告に予算を集中させて、若年層の認知度を一気に上げるべきだと思うんだが、企画部はどう見る？",
+          "pauseAfterMs": 800
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "企画部の担当者は、SNSだけでなく店頭試食イベントにも予算を割くべきだと考えています。発言として最も適切なものはどれですか。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（1）",
+          "text": "部長のお考えは少し偏っていると思います。SNSだけでは実際の購買に結びつきません。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（2）",
+          "text": "おっしゃる通りSNSでの認知拡大は重要かと存じます。ただ、食品という特性上、実際に味を確かめていただく店頭試食にも一定の予算を配分してはいかがでしょうか。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（3）",
+          "text": "はい、部長の指示通りにSNS広告一本で進めます。店頭イベントは次回に回します。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（4）",
+          "text": "企画部としては反対です。過去のデータを無視してSNSに集中するのは危険すぎます。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "部長の意見に対して異なる提案を述べる際、最も適切な発言はどれですか。（音声のみ）",
+      "choices": [
+        "部長のお考えは少し偏っていると思います。SNSだけでは実際の購買に結びつきません。",
+        "おっしゃる通りSNSでの認知拡大は重要かと存じます。ただ、食品という特性上、実際に味を確かめていただく店頭試食にも一定の予算を配分してはいかがでしょうか。",
+        "はい、部長の指示通りにSNS広告一本で進めます。店頭イベントは次回に回します。",
+        "企画部としては反対です。過去のデータを無視してSNSに集中するのは危険すぎます。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "会議で上司に異なる意見を述べる際は「イエス・バット法」（まず相手の論点を肯定し、「ただ〜いかがでしょうか」と根拠を添えて提案する）が基本。",
+      "explanationZh": "【考点：会议中向上司提出异议的“先肯定后建议（Yes-But法）”】选项1和4直接否定上司，语气过于攻击性；选项3没有表达自己的提案意图；选项2先用「おっしゃる通り〜かと存じます」肯定了部长的SNS思路，再以产品特性为依据，用委婉提案句型「〜してはいかがでしょうか」提出双管齐下的建议，最符合日本职场沟通文化。",
+      "vocabNotes": [
+        {
+          "term": "認知拡大",
+          "reading": "にんちかくだい",
+          "meaning": "扩大品牌/商品知名度"
+        },
+        {
+          "term": "予算を配分する",
+          "reading": "よさんをはいぶんする",
+          "meaning": "分配预算"
+        }
+      ]
+    },
+    {
+      "id": "p1-s07",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 3,
+      "topic": "アポイントメントの日程変更",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s07.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "取引先との打ち合わせ予定を、自社都合で変更してもらいたいときの電話での発言を聞いてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "明日14時の打ち合わせを、できれば明後日以降に変更してほしいと伝える場合、最も適切なものはどれですか。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（1）",
+          "text": "明日の14時の件ですが、急用が入りましたので明後日の同じ時間に変更させていただきます。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（2）",
+          "text": "大変恐縮なのですが、明日の14時のお約束につきまして、急なトラブル対応が入ってしまいまして、明後日以降に日程を再調整させていただくことは可能でしょうか。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（3）",
+          "text": "すみません、明日は都合が悪くなったので、来週の空いている日時をメールで送ってください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性（4）",
+          "text": "明日の14時ですが、行けなくなってしまいました。キャンセルということでよろしいでしょうか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "自社都合で明日の打ち合わせ日程を変更依頼する際の最も適切な言い方はどれですか。（音声のみ）",
+      "choices": [
+        "明日の14時の件ですが、急用が入りましたので明後日の同じ時間に変更させていただきます。",
+        "大変恐縮なのですが、明日の14時のお約束につきまして、急なトラブル対応が入ってしまいまして、明後日以降に日程を再調整させていただくことは可能でしょうか。",
+        "すみません、明日は都合が悪くなったので、来週の空いている日時をメールで送ってください。",
+        "明日の14時ですが、行けなくなってしまいました。キャンセルということでよろしいでしょうか。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "一方的な決定表現「変更させていただきます」ではなく、お詫び＋理由＋疑問形「再調整させていただくことは可能でしょうか」で相手の意向を伺う。",
+      "explanationZh": "【考点：「〜させていただきます」的常见误区！】BJT极爱考「〜させていただきます」的滥用：选项1虽然用了看似礼貌的「変更させていただきます」，但实际上是单方面通知对方变更，未征得对方许可！正确做法如选项2：先「大変恐縮なのですが」致歉，说明缘由，再以征求许可的疑问句「〜ことは可能でしょうか」请对方协助调整。",
+      "vocabNotes": [
+        {
+          "term": "大変恐縮ですが",
+          "reading": "たいへんきょうしゅくですが",
+          "meaning": "非常抱歉/实在不好意思（高礼貌度缓冲语）"
+        },
+        {
+          "term": "再調整",
+          "reading": "さいちょうせい",
+          "meaning": "重新协调/调整"
+        }
+      ]
+    },
+    {
+      "id": "p1-s08",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 4,
+      "topic": "慣用表現・ビジネス比喩の聴き取り",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s08.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "同僚同士の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性社員",
+          "text": "ねえ、来月の新プロジェクト、経理の承認もう下りた？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性社員",
+          "text": "それがね、先ほど部長から「一応、根回しはしておいたから、あとは正式な稟議を上げればすんなり通るはずだ」って言われたところなの。",
+          "pauseAfterMs": 850
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "部長がした「根回し」とは、具体的に何のことですか。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "すでに経理部の正式な決裁印をもらってきたこと。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "正式な手続きの前に、関係者へ非公式に事情を説明して同意を得ておいたこと。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "プロジェクトの予算案をゼロから作り直したこと。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "反対しそうな部署をプロジェクトメンバーから外したこと。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "会話に出てきた「根回し」の意味として最も適切なものはどれですか。（音声のみ）",
+      "choices": [
+        "すでに経理部の正式な決裁印をもらってきたこと。",
+        "正式な手続きの前に、関係者へ非公式に事情を説明して同意を得ておいたこと。",
+        "プロジェクトの予算案をゼロから作り直したこと。",
+        "反対しそうな部署をプロジェクトメンバーから外したこと。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "「根回し（ねまわし）」は、会議や稟議などの正式決定の前に、あらかじめ関係者へ相談・調整して理解を得ておく日本企業特有のプロセス。",
+      "explanationZh": "【考点：日本企业高频职场术语「根回し」与「稟議」】「根回し」原指移栽大树前先修剪树根，在日企商务中指“在正式提交审批（稟議）或开会表决前，预先向各相关负责人打招呼、疏通关系并达成共识”，以便正式流程顺利通过（「すんなり通る」）。注意1是错误的，因为正式的「稟議」还没提交。",
+      "vocabNotes": [
+        {
+          "term": "根回し",
+          "reading": "ねまわし",
+          "meaning": "事前疏通、预先打招呼协调"
+        },
+        {
+          "term": "稟議を上げる",
+          "reading": "りんぎをあげる",
+          "meaning": "提交内部审批申请（签呈）"
+        }
+      ]
+    },
+    {
+      "id": "p1-s09",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 4,
+      "topic": "価格交渉・条件提示",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s09.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "仕入れ先の担当者との価格交渉の場面です。仕入れ先の発言を聞いてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "仕入れ先",
+          "text": "原材料費が高騰しておりまして、単価そのものをこれ以上お引きするのは正直厳しいんです。ただ、年間での一括ご契約、あるいは1回あたりの発注ロットを今の倍にしていただけるようでしたら、送料のほうを弊社負担とさせていただくことは可能です。",
+          "pauseAfterMs": 850
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "仕入れ先が提示した条件に最も合致するものはどれですか。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "発注量を2倍にすれば、商品の単価を割り引く。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "年間契約と発注量倍増の両方を満たせば、送料を無料にする。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "単価の値引きはできないが、年間一括契約か発注ロット倍増のいずれかで送料を自社負担にする。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "原材料費が下がり次第、送料も単価も同時に見直す。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "仕入れ先が提示した譲歩条件として正しいものはどれですか。（音声のみ）",
+      "choices": [
+        "発注量を2倍にすれば、商品の単価を割り引く。",
+        "年間契約と発注量倍増の両方を満たせば、送料を無料にする。",
+        "単価の値引きはできないが、年間一括契約か発注ロット倍増のいずれかで送料を自社負担にする。",
+        "原材料費が下がり次第、送料も単価も同時に見直す。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "「あるいは（OR条件）」と「単価ではなく送料負担」の2つの聴き取りポイントが罠になる。",
+      "explanationZh": "【考点：商务谈判中的逻辑词（あるいは = OR）与让步内容辨析】纯听力中极易掉进两个陷阱：①听成了降单价（实际说了「単価そのものをこれ以上お引きするのは厳しい」，让步的是「送料を弊社負担」）；②把「あるいは（或者）」错听成“两者都要满足”（排除2）。选项3精准复现了全部条件。",
+      "vocabNotes": [
+        {
+          "term": "発注ロット",
+          "reading": "はっちゅうろっと",
+          "meaning": "单次订购批量/最小起订量"
+        },
+        {
+          "term": "弊社負担",
+          "reading": "へいしゃふたん",
+          "meaning": "由本公司承担（费用）"
+        }
+      ]
+    },
+    {
+      "id": "p1-s10",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_spoken",
+      "difficulty": 5,
+      "topic": "不備の指摘・相手への配慮",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-s10.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "取引先から送られてきた請求書に金額の誤り（過大請求）がありました。取引先へ確認の電話をかける際、最も角が立たず適切な言い方はどれですか。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（1）",
+          "text": "お送りいただいた請求書ですが、計算が間違っています。5万円多く請求されているので至急作り直してください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（2）",
+          "text": "先ほど頂戴したご請求書につきまして、私の見間違いかもしれないのですが、お見積額と5万円ほど相違があるようでして、一度ご確認いただけますでしょうか。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（3）",
+          "text": "請求書の金額がおかしいようです。このままでは経理が支払えませんので、原因を調査してご報告ください。",
+          "pauseAfterMs": 650
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性（4）",
+          "text": "せっかくご請求書をお送りいただいたのですが、金額が高いので今回は見送らせていただきます。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "取引先の請求書ミスを指摘する際、最も角の立たない適切な表現はどれですか。（音声のみ）",
+      "choices": [
+        "お送りいただいた請求書ですが、計算が間違っています。5万円多く請求されているので至急作り直してください。",
+        "先ほど頂戴したご請求書につきまして、私の見間違いかもしれないのですが、お見積額と5万円ほど相違があるようでして、一度ご確認いただけますでしょうか。",
+        "請求書の金額がおかしいようです。このままでは経理が支払えませんので、原因を調査してご報告ください。",
+        "せっかくご請求書をお送りいただいたのですが、金額が高いので今回は見送らせていただきます。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "相手のミスを指摘する際は「間違っている」と決めつけず、「私の見間違い（勘違い）かもしれませんが」「相違があるようでして」と柔らかく切り出す。",
+      "explanationZh": "【考点：指出对方失误时的“留面子”高阶商务表达（J1+高频）】日本商务中哪怕100%确定是对方算错了账单，也绝不直接说「間違っています / おかしいです」（排除1、3）。标准做法是先揽一点责任到自己身上（「私の見間違いかもしれないのですが」），用中性词「相違がある（存在差异）」替代「間違い」，再请对方核实（「ご確認いただけますでしょうか」）。",
+      "vocabNotes": [
+        {
+          "term": "相違",
+          "reading": "そうい",
+          "meaning": "差异、不一致（委婉指出错误的经典书面/商务词）"
+        },
+        {
+          "term": "角が立つ",
+          "reading": "かどがたつ",
+          "meaning": "伤和气、引起摩擦"
+        }
+      ]
+    },
+    {
+      "id": "p1-u01",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 3,
+      "topic": "出張手配・予定変更",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u01.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "総合聴解問題です。これから流れる会話を聞いて、質問に対する最も適切な答えを一つ選んでください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "会社で、上司と部下が大阪出張の予定について話しています。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "上司",
+          "text": "中村さん、来週火曜日の大阪出張の件だけど、新幹線とホテルはもう押さえてくれた？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "中村",
+          "text": "はい、火曜日の朝8時東京発の新幹線と、新大阪駅近くのホテルを1泊分予約済みです。水曜日の午後に大阪支社で会議をして、夕方に戻る予定ですよね。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "上司",
+          "text": "ありがとう。実はね、さっき取引先の関西物産から連絡があって、火曜の午後の商談を水曜の朝一番に移してほしいと言われたんだ。だから火曜日の大阪入りは午後でよくなったんだよ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "中村",
+          "text": "そうなんですか。では、行きの新幹線は昼過ぎの便に変更しますね。水曜日の支社での会議の時間はそのままですか。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "上司",
+          "text": "いや、商談が長引くかもしれないから、支社の会議は1時間後ろ倒しにして15時からにしてもらうよう、今メールしたよ。帰りの新幹線も念のため1本遅らせておいてくれる？ホテルはそのままで大丈夫だから。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "中村",
+          "text": "承知しました。すぐ手配し直します。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。中村さんがこれから変更の手続きをする必要があるものはどれですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "行きの新幹線と、ホテルの宿泊日。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "行きと帰りの新幹線の時刻。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "帰りの新幹線と、大阪支社の会議時間の連絡。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "行きの新幹線と、大阪支社の会議時間の連絡。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "中村さんがこれから変更手続きをする必要があるものはどれですか。（音声のみ）",
+      "choices": [
+        "行きの新幹線と、ホテルの宿泊日。",
+        "行きと帰りの新幹線の時刻。",
+        "帰りの新幹線と、大阪支社の会議時間の連絡。",
+        "行きの新幹線と、大阪支社の会議時間の連絡。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "支社への会議時間変更メールは上司がすでに送信済み（「今メールしたよ」）、ホテルはそのまま。中村さんが変更するのは行き・帰りの新幹線のみ。",
+      "explanationZh": "【考点：多事项变更中的“谁负责做什么”精准剥离】逐项核对：①去程新干线：中村改到下午（「昼過ぎの便に変更します」）；②大阪支社会议延期：上司已经发了邮件（「今メールしたよ」），不需要中村做；③回程新干线：上司让中村推迟一班（「1本遅らせておいてくれる？」）；④酒店：不变（「ホテルはそのままで大丈夫」）。因此中村只需改去程与回程新干线（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "後ろ倒し",
+          "reading": "うしろだおし",
+          "meaning": "推迟、顺延（反义词：前倒し 提前）"
+        },
+        {
+          "term": "手配し直す",
+          "reading": "てはいしなおす",
+          "meaning": "重新安排/预订"
+        }
+      ]
+    },
+    {
+      "id": "p1-u02",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 3,
+      "topic": "社内備品・リース契約の更新",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u02.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "総務部の女性と男性が、オフィスの複合機の入れ替えについて話しています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "今使っている複合機、来月末で5年のリース契約が満了しますよね。このまま再リースにするか、新型に入れ替えるか、見積りを3社から取りました。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "どうだった？最近の印刷枚数、ペーパーレス化でだいぶ減ってるから、わざわざ高い新型にする必要もない気がするんだけど。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "私も最初はそう思ったんです。でも、今の機種は保守部品の供給が今年度で終わるらしくて、故障しても修理できなくなるリスクがあるんですよ。それに、B社の中型モデルなら、月額リース料は今より少し上がりますが、1枚あたりのカウンター料金が半額近くになるので、トータルでは年間10万円ほど安くなる試算です。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "へえ、トータルで下がるなら話が違うな。保守切れのリスクも避けられるし。ただ、来月の入れ替えだと決済が間に合うかな。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "今週中に稟議書を回せばギリギリ間に合います。B社に最終仕様を確認して、明日中に稟議書を作成しましょうか。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "うん、それで進めよう。念のため、現在の複合機の撤去費用が見積りに含まれているかも確認しておいてね。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。二人がB社の新型モデルに入れ替えることに決めた主な理由は何ですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "印刷枚数が急増しており、高速な最新機種が必要になったから。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "月額リース料が現行機より大幅に安く、撤去費用も無料だから。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "現行機の保守部品供給が終了するうえ、印刷単価低下により総コストが下がるから。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "現行のリース会社が再リース契約を断ってきたから。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "二人がB社の新型モデルへの入れ替えを決めた主な理由は何ですか。（音声のみ）",
+      "choices": [
+        "印刷枚数が急増しており、高速な最新機種が必要になったから。",
+        "月額リース料が現行機より大幅に安く、撤去費用も無料だから。",
+        "現行機の保守部品供給が終了するうえ、印刷単価低下により総コストが下がるから。",
+        "現行のリース会社が再リース契約を断ってきたから。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "月額リース料は「少し上がる」が、カウンター料金（1枚あたりの単価）が半額近くになりトータルコスト減＋保守部品供給終了リスクの回避が決め手。",
+      "explanationZh": "【考点：成本结构细节陷阱（月租涨但总成本降）】选项2是典型听力干扰项：对话明确说「月額リース料は今より少し上がりますが（月租略涨）」，并非月租大幅降低，且撤去费还未确认。真正理由是现有机型维保配件将停产 + 单张打印费减半使年度总成本反降约10万日元（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "保守部品",
+          "reading": "ほしゅぶひん",
+          "meaning": "维修保养用备件"
+        },
+        {
+          "term": "カウンター料金",
+          "reading": "かうんたーりょうきん",
+          "meaning": "按打印张数计费的抄表费"
+        }
+      ]
+    },
+    {
+      "id": "p1-u03",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 4,
+      "topic": "採用面接・評価基準のすり合わせ",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u03.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "人事部長と営業課長が、中途採用の最終面接を終えた2名の候補者について話しています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "人事部長",
+          "text": "今日の2名、甲乙つけがたかったですね。まず田村さんですが、同業他社での法人営業経験が7年あって、即戦力としては申し分ないですね。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "営業課長",
+          "text": "ええ、数字への意識も高く、プレゼンも堂々としていました。ただ、少し気になるのは、個人プレーの傾向が強そうだった点です。うちの今のチームは、技術部門と密に連携して案件を動かすスタイルなので、そこが噛み合うかどうか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "人事部長",
+          "text": "なるほど。もう一人の佐々木さんは、業界経験こそ2年と浅いものの、前職で部署横断プロジェクトの取りまとめ役をしていて、調整力が非常に高そうでした。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "営業課長",
+          "text": "そうなんです。正直、入社後3か月くらいは商品知識のキャッチアップが必要になりますが、今後の組織拡大を考えると、周囲を巻き込める佐々木さんのほうが長期的に戦力になってくれる気がします。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "人事部長",
+          "text": "わかりました。現場で3か月間の育成フォローが可能であれば、今回は佐々木さんに内定を出す方向で役員に上申しましょう。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。最終的に佐々木さんを採用する方向になった理由は何ですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "同業他社での営業経験が長く、入社初日から即戦力として活躍できるから。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "商品知識が豊富で、入社後の研修が不要だから。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "他部署との連携や調整力に優れており、今後の組織体制に合致しているから。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "田村さんが提示した希望年収が予算を大きく上回っていたから。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "最終的に佐々木さんを採用する方向になった理由は何ですか。（音声のみ）",
+      "choices": [
+        "同業他社での営業経験が長く、入社初日から即戦力として活躍できるから。",
+        "商品知識が豊富で、入社後の研修が不要だから。",
+        "他部署との連携や調整力に優れており、今後の組織体制に合致しているから。",
+        "田村さんが提示した希望年収が予算を大きく上回っていたから。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "田村さんは即戦力だが個人プレー傾向が懸念点。佐々木さんは3か月の育成は必要だが、部署横断の調整力と協調性がチームに合うため採用方向となった。",
+      "explanationZh": "【考点：双人对比评价（人物特征错位陷阱）】BJT常在听力中交替讨论两名候选人（或两套方案），故意在选项1中把A（田村）的优点安到B（佐々木）头上。听题时建议在草稿纸上画两列：「田：7年即戦力/個人プレー懸念」「佐：2年/調整力◎/3か月育成→採用」。",
+      "vocabNotes": [
+        {
+          "term": "甲乙つけがたい",
+          "reading": "こうおつつけがたい",
+          "meaning": "难分伯仲、不相上下"
+        },
+        {
+          "term": "上申する",
+          "reading": "じょうしんする",
+          "meaning": "向上级呈报、提请审批"
+        }
+      ]
+    },
+    {
+      "id": "p1-u04",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 4,
+      "topic": "展示会出展・準備トラブル対応",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u04.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "展示会の前日準備の現場で、イベント責任者とスタッフが話しています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "スタッフ",
+          "text": "課長、大変です。明日から配布する新製品のパンフレットなんですが、印刷所から連絡があって、輸送トラックの渋滞で会場到着が明日の朝9時半になるそうなんです。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "えっ、開場は10時よね。9時半に着けば、ブースへの搬入と配置でギリギリ間に合うんじゃないの？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "スタッフ",
+          "text": "それが、会場の規約で、搬入車両が地下の荷捌き場に入れるのは朝9時までと決まっているんです。9時半だと一般駐車場に停めて手で運ぶしかなくて、箱が20箱もあるので開場には間に合いそうにありません。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "なるほど、それは困ったわね。じゃあこうしましょう。まず印刷所には、今夜中にうちの近くの本社倉庫へ届けてもらえないか交渉して。ダメなら、明日の朝一で使える分だけ、今あるPDFデータを使って近隣のオンデマンド印刷店で300部だけ刷りましょう。午前の来場者にはそれで凌いで、本納品は昼休みに搬入許可を取って運び込むことにするわ。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "スタッフ",
+          "text": "わかりました！まず印刷所に今夜の本社納品が可能か電話してみます。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。スタッフが最初に取る行動は何ですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "近隣の印刷店でパンフレットを300部印刷する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "展示会場の事務局へ昼休みの搬入許可を申請する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "印刷所に連絡し、今夜中に本社倉庫へ納品できるか交渉する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "明日の朝、一般駐車場から20箱を手で運ぶスタッフを増員する。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "スタッフが最初に取る行動は何ですか。（音声のみ）",
+      "choices": [
+        "近隣の印刷店でパンフレットを300部印刷する。",
+        "展示会場の事務局へ昼休みの搬入許可を申請する。",
+        "印刷所に連絡し、今夜中に本社倉庫へ納品できるか交渉する。",
+        "明日の朝、一般駐車場から20箱を手で運ぶスタッフを増員する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "Plan A（まず印刷所へ今夜の本社倉庫納品を交渉）とPlan B（ダメなら近隣で300部印刷＋昼休みに搬入）の優先順位を正確に聴き取る。",
+      "explanationZh": "【考点：应急预案的优先级（まず〜、ダメなら〜）】课长给出了两步预案：Plan A是先向印刷厂交涉今晚能否送到总公司仓库；如果不行（「ダメなら」），再执行Plan B（附近快印店印300份救急 + 午休申请搬入许可）。问题问“最先采取的行动”，且结尾员工也明确复述「まず印刷所に今夜の本社納品が可能か電話してみます」，故选3。",
+      "vocabNotes": [
+        {
+          "term": "荷捌き場",
+          "reading": "にさばきじょう",
+          "meaning": "装卸货区"
+        },
+        {
+          "term": "凌ぐ",
+          "reading": "しのぐ",
+          "meaning": "勉强应付、渡过难关"
+        }
+      ]
+    },
+    {
+      "id": "p1-u05",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 3,
+      "topic": "社内アナウンス・セキュリティ規定変更",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u05.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "会社で、情報システム部からの社内アナウンスを聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "情報システム部",
+          "text": "社員の皆様にお知らせいたします。情報セキュリティ強化のため、来月1日より、社用パソコンのログインパスワードの規定を変更いたします。従来の英数字8文字以上から、大文字・小文字・数字・記号をすべて含む12文字以上への変更が必要となります。また、これまで3か月ごとに求めていた定期変更は、国のガイドライン改定に伴い廃止し、今後は情報漏洩の疑いがある場合のみ変更する運用といたします。なお、対象となる社員の方は、今月25日までに社内ポータルより新パスワードへの更新を完了してください。期限を過ぎますと、翌月1日からログインできなくなりますのでご注意ください。",
+          "pauseAfterMs": 850
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。新しいパスワード運用について、正しい説明はどれですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "12文字以上に変更したうえで、今後も3か月ごとの定期更新が必要である。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "新パスワードへの更新は、来月1日以降に社内ポータルで行う。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "定期的なパスワード変更は廃止されるが、今月25日までに新基準の12文字以上へ更新する必要がある。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "英数字のみで12文字以上であれば、記号を含める必要はない。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "新しいパスワード運用について、正しい説明はどれですか。（音声のみ）",
+      "choices": [
+        "12文字以上に変更したうえで、今後も3か月ごとの定期更新が必要である。",
+        "新パスワードへの更新は、来月1日以降に社内ポータルで行う。",
+        "定期的なパスワード変更は廃止されるが、今月25日までに新基準の12文字以上へ更新する必要がある。",
+        "英数字のみで12文字以上であれば、記号を含める必要はない。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "①12文字以上（大小英字＋数字＋記号すべて必須）、②3か月ごとの定期変更は廃止、③今月25日までに更新完了（来月1日から新規定施行）。",
+      "explanationZh": "【考点：社内通知中的“旧规vs新规”及“截止日vs生效日”区分】这类独白通知题信息密度极高：①定期修改是「廃止」（排除1）；②「来月1日」是新规生效/无法登录日，更新截止日是「今月25日まで」（排除2）；③必须包含「記号」（排除4）。全部符合的只有选项3。",
+      "vocabNotes": [
+        {
+          "term": "情報漏洩",
+          "reading": "じょうほうろうえい",
+          "meaning": "信息泄露"
+        },
+        {
+          "term": "運用",
+          "reading": "うんよう",
+          "meaning": "（制度/系统的）运作、执行方式"
+        }
+      ]
+    },
+    {
+      "id": "p1-u06",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 4,
+      "topic": "海外取引先との納期・通関調整",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u06.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "貿易会社の担当者と上司が、シンガポールからの輸入貨物の遅延について話しています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "担当者",
+          "text": "部長、シンガポールからの電子部品ですが、現地の台風の影響で船の出港が3日遅れました。このまま海上輸送だと、納品先の川口製作所の工場稼働日に2日間に合いません。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "部長",
+          "text": "うーん、川口製作所のラインを止めるわけにはいかないな。全量を航空便に切り替えると、コストはどれくらい跳ね上がる？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "担当者",
+          "text": "全量だと輸送費が約5倍になり、この案件の利益が完全に吹き飛びます。ただ、先方に確認したところ、最初の3日間で使う分は全体の2割程度だそうです。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "部長",
+          "text": "なるほど。だったら、当面必要な2割分だけを緊急で航空便にして、残りの8割は予定通り船便で運ぶ「分割納品」を提案してみよう。航空便の追加費用は、自然災害とはいえ納期遅延の回避策だから、まずは折半できないか相談しつつ、最悪こちらで全額負担する覚悟で交渉してきてくれ。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "担当者",
+          "text": "承知しました。すぐ川口製作所の購買担当へ分割納品の打診をいたします。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。部長が指示した対応方針として最も適切なものはどれですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "利益を守るため、全量を船便のままにして川口製作所に2日待ってもらう。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "納期厳守のため、全量を航空便へ切り替え、追加費用は先方に請求する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "当面必要な2割のみ航空便で先行手配し、追加費用は折半を打診しつつ自社全額負担も辞さない姿勢で交渉する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "別の国内メーカーから2割分の代替品を調達して納品する。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "部長が指示した対応方針として最も適切なものはどれですか。（音声のみ）",
+      "choices": [
+        "利益を守るため、全量を船便のままにして川口製作所に2日待ってもらう。",
+        "納期厳守のため、全量を航空便へ切り替え、追加費用は先方に請求する。",
+        "当面必要な2割のみ航空便で先行手配し、追加費用は折半を打診しつつ自社全額負担も辞さない姿勢で交渉する。",
+        "別の国内メーカーから2割分の代替品を調達して納品する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "「分割納品（2割を航空便・8割を船便）」＋「追加費用はまず折半を打診し、最悪自社全額負担」という妥協ラインの把握。",
+      "explanationZh": "【考点：供应链应急决策与谈判底线（折半 vs 全額負担）】部长明确提出：①不能让客户产线停工（排除1）；②全走空运利润全无（排除2）；③采用分批交货：仅紧急20%走空运，其余80%继续海运；费用上先试探平摊（「折半」），最坏情况做好由我司全额承担的准备（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "折半する",
+          "reading": "せっぱんする",
+          "meaning": "费用对半分摊、各承担一半"
+        },
+        {
+          "term": "分割納品",
+          "reading": "ぶんかつのうひん",
+          "meaning": "分批交货"
+        }
+      ]
+    },
+    {
+      "id": "p1-u07",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 4,
+      "topic": "顧客データの取り扱い・個人情報保護",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u07.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "マーケティング部の先輩と後輩が、顧客アンケートの分析作業について話しています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "後輩",
+          "text": "先輩、昨日のセミナーで回収した顧客アンケートのデータ入力がやっと終わりました。このエクセルファイル、外部の分析会社にメール添付で送ってしまっていいですか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "先輩",
+          "text": "ちょっと待って。そのファイル、参加者の氏名とかメールアドレスもそのまま入ってるんじゃない？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "後輩",
+          "text": "はい、受付リストと紐づけてあるので、名前も連絡先も全部入っています。パスワードをかけてZIPファイルにすれば安全ですよね？",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "先輩",
+          "text": "ダメダメ。まず、分析会社に統計処理を頼むだけなら、個人を特定できる氏名や連絡先の列は丸ごと削除して、ID番号だけの匿名データにするのが原則よ。それに、パスワード付きZIPのメール添付はうちの社則で昨年から禁止されてるの。ファイル共有専用のセキュアサーバーから送らないと。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "後輩",
+          "text": "そうだったんですか！危うくそのまま送るところでした。すぐ個人情報の列を消して、専用サーバーの手続きを確認します。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。後輩がこれから行うべき正しい手順はどれですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "ファイルにパスワードをかけてZIP圧縮し、別メールでパスワードを送る。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "氏名や連絡先を残したまま、専用のセキュアサーバー経由で送信する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "個人を特定できる情報を削除して匿名化したうえで、専用のセキュアサーバーから送信する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "分析会社への委託を取りやめ、マーケティング部内で集計する。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "後輩がこれから行うべき正しい手順はどれですか。（音声のみ）",
+      "choices": [
+        "ファイルにパスワードをかけてZIP圧縮し、別メールでパスワードを送る。",
+        "氏名や連絡先を残したまま、専用のセキュアサーバー経由で送信する。",
+        "個人を特定できる情報を削除して匿名化したうえで、専用のセキュアサーバーから送信する。",
+        "分析会社への委託を取りやめ、マーケティング部内で集計する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "個人情報削除（匿名化）＋社則に従った専用セキュアサーバー送信の2点両方が必須。PPAP（パスワード付きZIP添付）は禁止されている。",
+      "explanationZh": "【考点：日本企业信息合规实务（去PPAP与数据匿名化）】现代日企已普遍废除加密ZIP邮件附件（PPAP），对话中前辈指出了两个必须同时遵守的步骤：①删除姓名/邮箱等个人识别列，只保留ID匿名化；②通过专用安全服务器发送。选项2漏了匿名化，选项1违反社规，只有选项3完整正确。",
+      "vocabNotes": [
+        {
+          "term": "紐づける",
+          "reading": "ひもづける",
+          "meaning": "关联、绑定（数据/账目）"
+        },
+        {
+          "term": "匿名化",
+          "reading": "とくめいか",
+          "meaning": "匿名化、去标识化"
+        }
+      ]
+    },
+    {
+      "id": "p1-u08",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 5,
+      "topic": "決算・売掛金回収トラブル",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u08.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "経理課長と営業担当者が、取引先からの入金遅れについて話しています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "経理課長",
+          "text": "加藤さん、担当している大丸商事さんなんですけど、先月末が支払期日だった320万円、まだ着金が確認できていないんです。これで2か月連続の遅延ですよ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "加藤",
+          "text": "えっ、本当ですか。先週先方の営業部長と会ったときは、うちとの新規プロジェクトにすごく前向きで、景気も悪くなさそうでしたけど……。単なる経理の処理漏れじゃないでしょうか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "経理課長",
+          "text": "そうであればいいんですが、2回連続というのは与信管理上、軽視できません。信用調査会社のレポートでも、最近あそこの資金繰りがややタイトだという噂が出ています。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "加藤",
+          "text": "わかりました。すぐに大丸商事の経理担当へ確認の連絡を入れます。来週予定している追加分の出荷はどうしましょうか。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "経理課長",
+          "text": "今回の320万円の入金が確認できるか、少なくとも明確な支払予定日の確約書をもらえるまでは、来週の追加出荷はいったん保留にしてください。営業部長にも私からその旨を伝えておきます。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。来週予定されている大丸商事への追加出荷について、経理課長の判断はどうですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "新規プロジェクトが重要なので、通常通り来週出荷する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "入金確認または支払予定日の確約書が得られるまで、出荷を一時保留する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "大丸商事との取引を即刻全面的に打ち切る。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "出荷量を半分に減らして来週発送する。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "来週の追加出荷に関する経理課長の判断として正しいものはどれですか。（音声のみ）",
+      "choices": [
+        "新規プロジェクトが重要なので、通常通り来週出荷する。",
+        "入金確認または支払予定日の確約書が得られるまで、出荷を一時保留する。",
+        "大丸商事との取引を即刻全面的に打ち切る。",
+        "出荷量を半分に減らして来週発送する。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "与信管理の観点から、入金確認または支払確約書取得まで追加出荷を「いったん保留」とする判断。",
+      "explanationZh": "【考点：财务信用管理（与信管理）高频专业术语】BJT高级听力经常出现「着金（到账）」「与信管理（信用风险管理）」「資金繰り（资金周转）」「保留（暂缓）」「確約書（书面承诺书）」。财务课长既没有同意照常出货，也没有立刻彻底断绝合作，而是要求在确认到账或拿到书面付款日期承诺前暂缓出货（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "着金",
+          "reading": "ちゃっきん",
+          "meaning": "货款到账"
+        },
+        {
+          "term": "与信管理",
+          "reading": "よしんかんり",
+          "meaning": "信用额度/赊销风险管理"
+        },
+        {
+          "term": "資金繰り",
+          "reading": "しきんぐり",
+          "meaning": "资金周转"
+        }
+      ]
+    },
+    {
+      "id": "p1-u09",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 4,
+      "topic": "会議日程調整・優先順位",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u09.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "秘書と専務が、来週のスケジュールについて確認しています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "秘書",
+          "text": "専務、来週木曜日の午後2時から予定していた定例の経営戦略会議ですが、同日の午後1時半から、急遽、主要取引先である東洋銀行の頭取がご来社されることになりました。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "専務",
+          "text": "おお、頭取がわざわざお越しくださるのか。それなら経営戦略会議のほうを動かさないといけないな。木曜日の午前中か、金曜日の午後にずらせないか？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "秘書",
+          "text": "確認いたしましたが、木曜の午前中は社長が工場視察でご不在です。金曜の午後は専務と社長は空いておりますが、出席必須の財務部長が午後3時まで外部セミナーで抜けております。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "専務",
+          "text": "なるほど。経営戦略会議はだいたい1時間半かかるからね。財務部長なしでやるわけにはいかないから、金曜日の午後3時半からにしよう。念のため、木曜日の夕方も検討したけれど、頭取との会談後にそのまま会食になる可能性が高いからやめておこう。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "秘書",
+          "text": "承知いたしました。それでは金曜日の午後3時半から5時で会議室を押さえ、関係役員へ変更通知をお送りします。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。経営戦略会議はいつ開催されることになりましたか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "木曜日の午前中。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "木曜日の夕方。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "金曜日の午後2時から3時半。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "金曜日の午後3時半から5時。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "経営戦略会議は最終的にいつ開催されることになりましたか。（音声のみ）",
+      "choices": [
+        "木曜日の午前中。",
+        "木曜日の夕方。",
+        "金曜日の午後2時から3時半。",
+        "金曜日の午後3時半から5時。"
+      ],
+      "correctIndex": 3,
+      "keyPointJa": "木曜午前（社長不在）×、木曜夕方（頭取と会食の可能性）×、金曜15時まで（財務部長不在）× → 金曜15:30〜17:00に確定。",
+      "explanationZh": "【考点：多方日程冲突排除法】这种日程题在纯听力下非常考验即时记录能力：原定周四14:00（银行行长来访冲突）→周四上午（社长不在）→周四傍晚（可能与行长聚餐）→周五15:00前（财务部长在外部讲座）→最终定在周五15:30〜17:00（选项4）。",
+      "vocabNotes": [
+        {
+          "term": "頭取",
+          "reading": "とうどり",
+          "meaning": "（银行的）行长"
+        },
+        {
+          "term": "定例",
+          "reading": "ていれい",
+          "meaning": "定期举行的、例行的"
+        }
+      ]
+    },
+    {
+      "id": "p1-u10",
+      "examSet": "mock_1",
+      "part": "listening",
+      "subsection": "p1_unified",
+      "difficulty": 5,
+      "topic": "業務引き継ぎ・顧客対応の注意点",
+      "audioOnlyChoices": true,
+      "audioUrl": "/audio/p1-u10.mp3",
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "異動することになった先輩社員が、後任の社員へ重要顧客の引き継ぎを行っています。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "先輩",
+          "text": "最後に、一番の大口取引先である桜フーズさんの注意点ね。あそこの購買部長の西田さんは、一見気さくな方なんだけど、実は事前の根回しとスピード感をすごく重視されるの。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "後任",
+          "text": "スピード感、ですか。メールの返信を早くするということでしょうか。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "先輩",
+          "text": "それもあるんだけど、一番気をつけてほしいのは仕様変更や納期遅れの気配があるとき。完璧な解決策がまとまってから報告すると、「なぜもっと早く相談しなかったんだ」ってすごく怒られるのよ。多少未確定な部分があっても、兆候が見えた段階でまず電話で一報入れて、方向性を相談しながら進めるほうが信頼されるわ。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "後任",
+          "text": "なるほど。メールで綺麗な報告書をまとめるより、まず電話で早めに共有するわけですね。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "先輩",
+          "text": "その通り。逆に、定例の月次レポートは数字の正確さを厳しく見られるから、そこは時間をかけてでもミスなく仕上げてね。来週火曜日に挨拶回りに行くとき、私からしっかり紹介しておくから。",
+          "pauseAfterMs": 750
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。桜フーズの西田購買部長に対応する際、トラブルの兆候があったときに取るべき行動として先輩が勧めたのはどれですか。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "1。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢1",
+          "text": "完璧な解決策と詳細な報告書をメールでまとめてから連絡する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "2。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢2",
+          "text": "詳細が未確定であっても、兆候が見えた段階で早めに電話で共有し相談する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "3。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢3",
+          "text": "月次レポートの提出時にまとめて口頭で報告する。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "4。",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "選択肢4",
+          "text": "西田部長には直接連絡せず、部下の担当者を通じて伝える。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "トラブルの兆候があった際、西田購買部長に対して取るべき行動はどれですか。（音声のみ）",
+      "choices": [
+        "完璧な解決策と詳細な報告書をメールでまとめてから連絡する。",
+        "詳細が未確定であっても、兆候が見えた段階で早めに電話で共有し相談する。",
+        "月次レポートの提出時にまとめて口頭で報告する。",
+        "西田部長には直接連絡せず、部下の担当者を通じて伝える。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "トラブル兆候時は「未確定でもまず電話で早めに共有・相談」、月次レポートは「時間をかけても正確に」という使い分けを聴き取る。",
+      "explanationZh": "【考点：区分两种场景的不同应对方式】前辈区分了两类事务：①出现规格变更/延期苗头（「兆候」）时：哪怕尚未完全确定，也要第一时间打电话沟通商量（选项2），切忌等方案完美再汇报（排除1）；②例行月报：要花时间做到零差错（用来干扰选项3）。",
+      "vocabNotes": [
+        {
+          "term": "大口取引先",
+          "reading": "おおぐちとりひきさき",
+          "meaning": "大客户"
+        },
+        {
+          "term": "兆候",
+          "reading": "ちょうこう",
+          "meaning": "征兆、苗头"
+        },
+        {
+          "term": "挨拶回り",
+          "reading": "あいさつまわり",
+          "meaning": "（调动/交接时的）逐一拜访打招呼"
+        }
+      ]
+    },
+    {
+      "id": "p2-s01",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_situation",
+      "difficulty": 3,
+      "topic": "会議室席次・商談レイアウト",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 10,
+      "audioUrl": "/audio/p2-s01.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "seating_chart_1",
+        "captionJa": "第1会議室 座席配置図（A〜F席）",
+        "captionZh": "第1会议室 座位示意图（A〜F座）",
+        "settingLabel": "状況把握 | 会議室レイアウト",
+        "visualType": "seating_chart",
+        "diagramData": {
+          "topRow": [
+            "A（窓側・奥）",
+            "B（中央・窓側）",
+            "C（入口側・窓側）"
+          ],
+          "bottomRow": [
+            "D（壁側・奥）",
+            "E（中央・壁側）",
+            "F（入口すぐ横）"
+          ],
+          "doorPosition": "右下（C・F側）",
+          "note": "窓側が上座側、入口から遠いほうがより上座"
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "第2部、聴読解テスト、状況把握問題です。画面の会議室座席配置図を見ながら、会話を聞いて質問に答えてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "午後の商談、先方からは高橋専務、山田部長、それに担当の林さんの3名がお越しになります。窓側のA、B、Cを先方のお席にしましょう。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "新入社員",
+          "text": "わかりました。一番上座のA席に高橋専務をご案内すればよろしいですね？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "あ、通常なら奥のA席が一番上座なんだけど、今回は3名様で真ん中のB席が一番会話がしやすくて画面も正面に見える配置なの。だから高橋専務にはB席、山田部長に奥のA席、林さんにC席をお願いするわ。うちのメンバーは向かい側に同じ格の順番で座りましょう。私は部長の向かい、あなたは一番入口に近い席で議事録をお願いね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。新入社員と山田部長はそれぞれどの席に座りますか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "会話の内容に基づき、山田部長と新入社員が座る席の組み合わせとして正しいものはどれですか。",
+      "choices": [
+        "山田部長：A席 ／ 新入社員：F席",
+        "山田部長：B席 ／ 新入社員：D席",
+        "山田部長：A席 ／ 新入社員：D席",
+        "山田部長：C席 ／ 新入社員：F席"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "今回は例外的に専務が中央のB席、山田部長が奥のA席。新入社員は入口に最も近いF席（下座）。",
+      "explanationZh": "【考点：打破常识定势——“通常ルール vs 今回の指示”】千万不要只看图按常规套！课长明确修正了安排：高桥专务坐正中视野最好的B席，山田部长坐最里侧A席，林坐C席；新入职员工坐最靠近门口的F席做会议纪要。所以组合是「山田部長：A席 ／ 新入社員：F席」（选项1）。",
+      "vocabNotes": [
+        {
+          "term": "議事録",
+          "reading": "ぎじろく",
+          "meaning": "会议纪要"
+        },
+        {
+          "term": "同じ格",
+          "reading": "おなじかく",
+          "meaning": "同等职级/对等身份"
+        }
+      ]
+    },
+    {
+      "id": "p2-s02",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_situation",
+      "difficulty": 3,
+      "topic": "オフィスフロア案内・設備位置",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 10,
+      "audioUrl": "/audio/p2-s02.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "office_floorplan_1",
+        "captionJa": "本社ビル5階 フロア見取り図",
+        "captionZh": "总公司大楼5楼 平面图",
+        "settingLabel": "状況把握 | フロア案内図",
+        "visualType": "office_floorplan",
+        "diagramData": {
+          "rooms": [
+            {
+              "code": "①",
+              "name": "応接室A（受付の正面奥）"
+            },
+            {
+              "code": "②",
+              "name": "大会議室（EVホール左手前）"
+            },
+            {
+              "code": "③",
+              "name": "セミナールーム（EVホール右手奥）"
+            },
+            {
+              "code": "④",
+              "name": "商談ブース（受付の右横）"
+            }
+          ]
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のフロア見取り図を見ながら、受付担当者と総務担当者の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "受付",
+          "text": "14時からの採用説明会、予定通りエレベーターホール左手前の大会議室でよろしいですか。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "総務",
+          "text": "それがね、応募者が当初の倍の60名に増えたから、大会議室じゃ入りきらなくて。エレベーターを出て右手奥の部屋に変更したんだよ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "受付",
+          "text": "あ、セミナールームですね！わかりました。では、14時半に来社される銀行の担当者様はどうしましょう。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "総務",
+          "text": "銀行の方は機密性の高いお話なので、ガラス張りの商談ブースではなく、受付の正面奥にある個室へご案内してください。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。採用説明会と銀行担当者の打ち合わせは、それぞれどの部屋で行われますか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "採用説明会と銀行担当者の打ち合わせが行われる部屋の組み合わせとして正しいものはどれですか。",
+      "choices": [
+        "採用説明会：②大会議室 ／ 銀行担当者：④商談ブース",
+        "採用説明会：③セミナールーム ／ 銀行担当者：①応接室A",
+        "採用説明会：③セミナールーム ／ 銀行担当者：④商談ブース",
+        "採用説明会：①応接室A ／ 銀行担当者：②大会議室"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "採用説明会は人数増加により③セミナールームへ変更。銀行担当者は機密性から①応接室A（受付正面奥）へ案内。",
+      "explanationZh": "【考点：平面图方位词 + 临时变更核对】对照图中编号：①应接室A（前台正前方里侧）、③研讨室（电梯厅右手里侧）。招聘说明会因人数翻倍改到③，银行负责人因涉密不进玻璃隔断④而安排在①。故选2。",
+      "vocabNotes": [
+        {
+          "term": "機密性",
+          "reading": "きみつせい",
+          "meaning": "保密性、机密性"
+        },
+        {
+          "term": "ガラス張り",
+          "reading": "がらすばり",
+          "meaning": "全玻璃隔断/透明玻璃墙的"
+        }
+      ]
+    },
+    {
+      "id": "p2-s03",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_situation",
+      "difficulty": 3,
+      "topic": "組織図・問い合わせ担当部署",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 10,
+      "audioUrl": "/audio/p2-s03.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "org_chart_1",
+        "captionJa": "営業本部・管理本部 組織図（4月改定）",
+        "captionZh": "营业本部・管理本部 组织架构图（4月新版）",
+        "settingLabel": "状況把握 | 組織図",
+        "visualType": "org_chart",
+        "diagramData": {
+          "divisions": [
+            {
+              "name": "営業本部",
+              "depts": [
+                "法人営業一課（東日本）",
+                "法人営業二課（西日本）",
+                "カスタマーサポート課"
+              ]
+            },
+            {
+              "name": "管理本部",
+              "depts": [
+                "経理・財務課",
+                "法務・コンプライアンス課",
+                "総務・人事課"
+              ]
+            }
+          ]
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の組織図を見ながら、社員と先輩の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "新入社員",
+          "text": "先輩、大阪の取引先から、来月から始まる新規契約書の「損害賠償の条項」を一部修正したいという依頼が来ました。まずどちらに相談すればいいですか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "先輩",
+          "text": "大阪の案件だから営業上の窓口は法人営業二課だけど、契約書の条項そのものの妥当性を審査するのは管理本部の専門部署よ。まずそちらへ修正案を回してリーガルチェックを受けてから、金額条件に影響が出る場合だけ経理・財務課にも共有してね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。新入社員が最初に修正案を回すべき部署はどこですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "新入社員が契約書の修正案を最初に回すべき部署はどれですか。",
+      "choices": [
+        "法人営業二課",
+        "経理・財務課",
+        "法務・コンプライアンス課",
+        "カスタマーサポート課"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "契約条項の審査（リーガルチェック）を担うのは管理本部の「法務・コンプライアンス課」。",
+      "explanationZh": "【考点：日本企业组织职能定位】音频中没有直接念出部门名字，而是用「管理本部の専門部署」「リーガルチェック（法务合规审查）」间接指代，需要考生快速在组织架构图中锁定管理本部下的「法務・コンプライアンス課」（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "損害賠償",
+          "reading": "そんがいばいしょう",
+          "meaning": "损害赔偿"
+        },
+        {
+          "term": "リーガルチェック",
+          "reading": "りーがるちぇっく",
+          "meaning": "法务审查（合同条款审核）"
+        }
+      ]
+    },
+    {
+      "id": "p2-s04",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_situation",
+      "difficulty": 4,
+      "topic": "プロジェクト工程表（ガントチャート）",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-s04.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "project_timeline_1",
+        "captionJa": "新製品ローンチ工程表（5月〜8月）",
+        "captionZh": "新产品上市进度表（5月〜8月）",
+        "settingLabel": "状況把握 | プロジェクト工程表",
+        "visualType": "project_timeline",
+        "diagramData": {
+          "phases": [
+            {
+              "name": "①仕様確定",
+              "period": "5月前半"
+            },
+            {
+              "name": "②試作・検証",
+              "period": "5月後半〜6月前半"
+            },
+            {
+              "name": "③量産準備",
+              "period": "6月後半〜7月前半"
+            },
+            {
+              "name": "④販売開始",
+              "period": "8月1日"
+            }
+          ]
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のプロジェクト工程表を見ながら、開発リーダーと営業部長の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "開発リーダー",
+          "text": "部長、②の試作・検証なんですが、耐久テストで一部基準を満たせず、設計を見直す必要が出ました。そのため、検証完了が予定より2週間延びて6月末になりそうです。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "営業部長",
+          "text": "うーん、8月1日の販売開始だけは絶対に動かせないんだ。すでに量販店への告知も済んでいるからね。③の量産準備を通常の1か月から2週間に圧縮できないか？",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "開発リーダー",
+          "text": "工場に2交代制の臨時ラインを組んでもらえば、7月後半の2週間ではなく、7月前半の2週間で一気に量産準備を終わらせるのは厳しいですが、7月いっぱいを使わず3週間あれば何とか可能です。ただ、そうなると7月20日ごろの店頭納品が数日遅れますが、8月1日の販売開始には間に合います。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "営業部長",
+          "text": "よし、販売開始日が守れるなら、③の量産準備を7月1日から3週間で組み直そう。工場長には私から頭を下げておくよ。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。変更後のスケジュールについて正しいものはどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "変更後のプロジェクト工程について正しい説明はどれですか。",
+      "choices": [
+        "試作・検証が2週間延びるため、販売開始日も8月中旬へ延期する。",
+        "試作・検証を6月末まで延長し、量産準備を7月1日から3週間に短縮して8月1日に販売開始する。",
+        "量産準備を2週間に圧縮し、当初通り7月前半に完了させる。",
+        "仕様確定からやり直すため、すべての工程を1か月ずつ後ろ倒しにする。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "試作・検証は6月末まで延長、量産準備は2週間は無理だが3週間（7/1〜3週間）で調整し、8/1販売開始を死守する。",
+      "explanationZh": "【考点：甘特图动态压缩与协商结果】营业部长最初提议把③量产准备压到2周，但开发负责人回应2周太紧、需要3周，且8月1日上市日依然可以保住。最终双方定案为：②延至6月底，③改自7月1日起3周完成，④仍为8月1日上市（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "圧縮する",
+          "reading": "あっしゅくする",
+          "meaning": "压缩（工期/预算）"
+        },
+        {
+          "term": "頭を下げる",
+          "reading": "あたまをさげる",
+          "meaning": "低头拜托/恳求协助"
+        }
+      ]
+    },
+    {
+      "id": "p2-s05",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_situation",
+      "difficulty": 4,
+      "topic": "倉庫配送・荷役作業の優先順位",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 10,
+      "audioUrl": "/audio/p2-s05.mp3",
+      "material": {
+        "type": "scene",
+        "sceneId": "delivery_warehouse_1",
+        "captionJa": "物流センター 本日の出荷バース配置",
+        "captionZh": "物流中心 今日出货月台分布",
+        "settingLabel": "状況把握 | 物流センター",
+        "visualType": "delivery_warehouse",
+        "diagramData": {
+          "bays": [
+            {
+              "bay": "1番バース",
+              "type": "冷蔵・生鮮品専用（10:00出発）"
+            },
+            {
+              "bay": "2番バース",
+              "type": "常温・首都圏便（11:00出発）"
+            },
+            {
+              "bay": "3番バース",
+              "type": "常温・関西長距離便（13:00出発）"
+            },
+            {
+              "bay": "4番バース",
+              "type": "緊急チャーター便（随時）"
+            }
+          ]
+        }
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の物流センターの出荷バース配置を見ながら、所長と作業責任者の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "作業責任者",
+          "text": "所長、2番バースの首都圏便なんですが、トラックの到着が遅れていて、積み込み開始が12時になりそうです。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "所長",
+          "text": "そうか。それより先に、1番バースの冷蔵便の積み込みは順調か？温度管理がシビアだから最優先だぞ。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "作業責任者",
+          "text": "1番はもう積み込み完了して、予定通り10時に出発します。ただ、先ほど営業から急ぎの連絡があって、横浜の取引先へ精密機器を今日中に届けるチャーター便が手配されたんです。11時半には車が着くそうです。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "所長",
+          "text": "わかった。じゃあ空いた1番のスタッフを、先に4番バースのチャーター便の梱包と積み込みに回してくれ。2番の首都圏便はトラックが着く12時から取りかかればいいからな。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。1番バースの作業を終えたスタッフが次に向かうのはどこですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "1番バースの作業を終えたスタッフが、次に配置されるバースはどれですか。",
+      "choices": [
+        "1番バースのまま次の冷蔵便を待つ",
+        "2番バース（首都圏便）",
+        "3番バース（関西長距離便）",
+        "4番バース（緊急チャーター便）"
+      ],
+      "correctIndex": 3,
+      "keyPointJa": "2番バースのトラックは12時着に遅延したため、10時完了の1番スタッフはまず11時半着の4番バース（緊急チャーター便）へ回る。",
+      "explanationZh": "【考点：现场调度时间轴比对】1号月台10点发车后人员空闲；2号月台卡车延误到12点才到；4号月台紧急包车11点半到达。所长明确指示「空いた1番のスタッフを、先に4番バースのチャーター便の梱包と積み込みに回してくれ」，故选4。",
+      "vocabNotes": [
+        {
+          "term": "チャーター便",
+          "reading": "ちゃーたーびん",
+          "meaning": "专车/包车紧急配送"
+        },
+        {
+          "term": "梱包",
+          "reading": "こんぽう",
+          "meaning": "打包、装箱"
+        }
+      ]
+    },
+    {
+      "id": "p2-m01",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 3,
+      "topic": "四半期売上推移グラフの分析",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m01.mp3",
+      "material": {
+        "type": "chart",
+        "chartKind": "grouped_bar",
+        "title": "2025年度 四半期別・チャネル別売上高推移",
+        "subtitle": "株式会社ミライ食品 営業企画部資料",
+        "unit": "百万円",
+        "labels": [
+          "Q1 (4-6月)",
+          "Q2 (7-9月)",
+          "Q3 (10-12月)",
+          "Q4 (1-3月)"
+        ],
+        "series": [
+          {
+            "name": "店頭販売",
+            "values": [
+              120,
+              115,
+              130,
+              110
+            ],
+            "color": "#1B365D"
+          },
+          {
+            "name": "EC通販",
+            "values": [
+              45,
+              58,
+              82,
+              95
+            ],
+            "color": "#C83E37"
+          },
+          {
+            "name": "法人卸",
+            "values": [
+              80,
+              82,
+              78,
+              85
+            ],
+            "color": "#0F766E"
+          }
+        ],
+        "footnote": "※Q4の数値は速報値（決算確定前）"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "資料聴読解問題です。画面のグラフを見ながら、会議での報告を聞いて質問に答えてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "営業企画担当",
+          "text": "昨年度のチャネル別売上推移をご覧ください。主力の店頭販売は年末商戦のQ3に一時伸びたものの、通期ではやや頭打ちの傾向にあります。一方、EC通販はQ1からQ4にかけて2倍以上に急成長しており、Q4では法人卸を抜き、店頭販売に迫る規模となりました。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "常務",
+          "text": "なるほど、ECの伸びは目覚ましいな。ただ、Q4のEC通販の95百万円のうち、大型テレビCMによる一時的な特需が20百万円ほど含まれているんだったね？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "営業企画担当",
+          "text": "はい、その通りです。その特需分を除いたベース売上で見ますと、Q4のEC通販は75百万円となり、実際には法人卸の85百万円にはまだ届いておりません。ですから来期は、CMに頼らずリピート購入率を高める施策が不可欠です。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。テレビCMによる特需を除いた場合、Q4におけるチャネル別売上の順位（高い順）はどうなりますか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "テレビCMによる特需分を除いた場合、Q4における売上高の高い順として正しいものはどれですか。",
+      "choices": [
+        "店頭販売 ＞ EC通販 ＞ 法人卸",
+        "店頭販売 ＞ 法人卸 ＞ EC通販",
+        "EC通販 ＞ 店頭販売 ＞ 法人卸",
+        "法人卸 ＞ 店頭販売 ＞ EC通販"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "グラフ上のQ4は店頭110・EC95・法人85だが、ECから特需20を引くと75となり、順位は「店頭(110) ＞ 法人(85) ＞ EC(75)」へ逆転する。",
+      "explanationZh": "【考点：经典BJT“图表是基准，音频是变量”题！】如果只看柱状图，Q4似乎是「店頭110 > EC 95 > 法人85」（选项1），但音频明确指出扣除2000万日元电视广告特需后，EC基准销售额为75百万日元，低于法人批发的85百万日元！因此正确排名是「店頭 ＞ 法人卸 ＞ EC通販」（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "頭打ち",
+          "reading": "あたまうち",
+          "meaning": "见顶、增长停滞"
+        },
+        {
+          "term": "特需",
+          "reading": "とくじゅ",
+          "meaning": "特殊/一次性爆发需求"
+        }
+      ]
+    },
+    {
+      "id": "p2-m02",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 4,
+      "topic": "見積書・ボリュームディスカウント計算",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m02.mp3",
+      "material": {
+        "type": "table",
+        "title": "ノベルティ用モバイルバッテリー 法人価格表",
+        "subtitle": "※すべて税別単価・名入れ印刷代は別途一律15,000円",
+        "headers": [
+          "注文数量区分",
+          "基本単価（1個あたり）",
+          "送料",
+          "標準納期"
+        ],
+        "rows": [
+          [
+            "100〜299個",
+            "1,500円",
+            "8,000円",
+            "10営業日"
+          ],
+          [
+            "300〜499個",
+            "1,200円",
+            "5,000円",
+            "12営業日"
+          ],
+          [
+            "500個以上",
+            "1,000円",
+            "無料",
+            "15営業日"
+          ]
+        ],
+        "footnote": "※リピート注文（過去1年以内に利用歴あり）は印刷代半額"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の価格表を見ながら、営業担当者とクライアントの会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "クライアント",
+          "text": "展示会用にモバイルバッテリーを400個注文したいんですが、御社とは半年前に一度取引があります。名入れ印刷もお願いすると、合計で税別いくらになりますか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "営業担当",
+          "text": "ありがとうございます！半年前のご利用履歴がございますので、リピート特典で印刷代が半額になりますね。ちょっと計算しますと……400個ですと単価1,200円で48万円、それに送料5,000円と、半額の印刷代7,500円が加算されます。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "クライアント",
+          "text": "あ、なるほど。合計で492,500円ですね。待ってください、500個にした場合、単価が1,000円になって送料も無料ですよね？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "営業担当",
+          "text": "はい！500個ですと本体50万円に、半額の印刷代7,500円だけなので、合計507,500円になります。たった15,000円の差で100個多く作れますよ。ただ、納期が15営業日かかりますので、展示会に間に合うかご確認が必要ですね。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "クライアント",
+          "text": "展示会はちょうど3週間後（15営業日後）の翌日だからギリギリ間に合うな！よし、単価も安いし予備も確保できるから500個でお願いします。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。クライアントが最終的に注文する数量と税別合計金額はいくらですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "最終的に決まった注文数量と、税別合計金額の組み合わせはどれですか。",
+      "choices": [
+        "400個 ／ 492,500円",
+        "400個 ／ 500,000円",
+        "500個 ／ 507,500円",
+        "500個 ／ 515,000円"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "半年前の利用によりリピート特典（印刷代15,000円→7,500円）適用。500個×1,000円＋送料0円＋印刷代7,500円＝507,500円。",
+      "explanationZh": "【考点：报价表脚注（※リピート注文）+ 听力中途改数量】注意表格最下方的小字脚注「リピート注文は印刷代半額」！客户半年前下过单，因此印字费为7,500日元。最终客户从400个改订500个：500×1,000 + 运费0 + 印字费7,500 = 507,500日元（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "名入れ",
+          "reading": "ないれ",
+          "meaning": "（礼品上）印制公司名/Logo"
+        },
+        {
+          "term": "税別",
+          "reading": "ぜいべつ",
+          "meaning": "不含税（税前价）"
+        }
+      ]
+    },
+    {
+      "id": "p2-m03",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 3,
+      "topic": "出張旅費規程・精算可否の判断",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m03.mp3",
+      "material": {
+        "type": "table",
+        "title": "国内出張旅費規程（抜粋）",
+        "headers": [
+          "役職区分",
+          "宿泊費上限（1泊・税込）",
+          "日当（1日）",
+          "新幹線座席"
+        ],
+        "rows": [
+          [
+            "一般社員・主任",
+            "12,000円",
+            "2,500円",
+            "普通車指定席"
+          ],
+          [
+            "課長・マネージャー",
+            "15,000円",
+            "3,500円",
+            "普通車指定席"
+          ],
+          [
+            "部長以上",
+            "18,000円",
+            "5,000円",
+            "グリーン車可"
+          ]
+        ],
+        "footnote": "※1：繁忙期等で上限を超える場合は、事前申請があれば実費精算可（上限＋3,000円まで）。※2：日当は片道100km以上の宿泊出張のみ支給。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の出張旅費規程を見ながら、経理担当者と営業主任の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "営業主任",
+          "text": "先週の名古屋1泊2日の出張精算を出したんですが、差し戻しになってしまって。どの項目がダメだったんでしょう？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "経理担当",
+          "text": "はい、拝見しました。ホテル代が14,000円になっていましたよね。主任の区分は通常12,000円が上限ですが、事前申請を出されていましたか？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "営業主任",
+          "text": "あ、名古屋で大型イベントがあって満室続きだったので、出張前に部長の承認をもらって事前申請を出しました。領収書と一緒に添付したはずです。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "経理担当",
+          "text": "あ、確認できました！それならホテル代は規定内（上限＋3,000円以内）で問題ありませんね。差し戻しの原因はもう一つ、新幹線の領収書が「グリーン車」になっている点です。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "営業主任",
+          "text": "あっ！帰りの新幹線、普通車指定席が満席で、やむを得ずグリーン車に乗ったんです。その場合どうなりますか？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "経理担当",
+          "text": "主任区分ではグリーン車は対象外ですので、普通車指定席との差額は自己負担となります。普通車指定席相当額のみ精算対象として再申請してください。日当2日分はそのままで結構です。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。営業主任の出張精算について、正しい内容はどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "この出張精算の扱いについて、正しいものはどれですか。",
+      "choices": [
+        "ホテル代は上限12,000円を超えるため、差額の2,000円は自己負担となる。",
+        "ホテル代と日当は全額認められるが、グリーン車と普通車指定席の差額は自己負担となる。",
+        "満席だったため、部長の承認があればグリーン車も全額精算できる。",
+        "1泊2日の出張なので、日当は1日分しか支給されない。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "ホテル代14,000円は事前申請済み＆上限＋3,000円以内のため全額OK。グリーン車は部長以上限定のため普通車指定席との差額が自己負担。",
+      "explanationZh": "【考点：规程表格 + 脚注例外 + 报销驳回真正原因】住宿费14,000日元虽高于标准12,000日元，但因已提前申请且在+3,000日元（15,000以内）范围内，所以全额通过（排除1）；退回的真正原因是主任级不可报销新干线绿车（グリーン車），需自付绿车与普通指定席的差价；日当2天照常发放（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "差し戻し",
+          "reading": "さしもどし",
+          "meaning": "（审批/报销）退回修改"
+        },
+        {
+          "term": "自己負担",
+          "reading": "じこふたん",
+          "meaning": "个人自费承担"
+        }
+      ]
+    },
+    {
+      "id": "p2-m04",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 4,
+      "topic": "顧客満足度調査グラフ・課題特定",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m04.mp3",
+      "material": {
+        "type": "chart",
+        "chartKind": "bar",
+        "title": "法人顧客アンケート「改善を望む点」（複数回答可・n=400）",
+        "subtitle": "カスタマーサクセス部 2025年秋調査",
+        "unit": "%",
+        "labels": [
+          "操作画面の分かりやすさ",
+          "サポート応答速度",
+          "月額料金の安さ",
+          "他システム連携機能",
+          "導入時研修の充実"
+        ],
+        "series": [
+          {
+            "name": "改善要望率",
+            "values": [
+              28,
+              62,
+              41,
+              54,
+              19
+            ],
+            "color": "#1B365D"
+          }
+        ],
+        "footnote": "※大企業（従業員500名以上・n=100）のみ抽出すると「他システム連携機能」が78%で1位"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のアンケート結果を見ながら、プロダクト責任者と営業部長の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "営業部長",
+          "text": "全体で見ると、やっぱり「サポート応答速度」への不満が62%でダントツですね。今期はコールセンターの人員を増やすべきじゃないでしょうか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "プロダクト責任者",
+          "text": "おっしゃる通り、全体の件数ではサポート応答が一番多いです。ただ、解約による売上インパクトが大きい大企業セグメントの注記を見ていただけますか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "営業部長",
+          "text": "あっ、500名以上の大企業では「他システム連携機能」が78%でトップなんですね。しかも今期は大企業向けの大型更新が集中していますよね。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "プロダクト責任者",
+          "text": "そうなんです。サポート対応はAIチャットボットの導入で低コストに改善を図りつつ、限られた開発リソースは最優先で大企業が求める機能強化に集中投下したいと考えています。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。プロダクト責任者が開発リソースを最優先で投下しようとしている項目はどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "限られた開発リソースを最優先で投下する方針となった項目はどれですか。",
+      "choices": [
+        "サポート応答速度の改善（人員増員）",
+        "月額料金の値下げ",
+        "他システム連携機能の強化",
+        "操作画面のデザイン刷新"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "全体1位は「サポート応答速度」だが、売上影響が大きい大企業セグメントの1位（注記78%）である「他システム連携機能」に開発リソースを集中する。",
+      "explanationZh": "【考点：整体数据 vs 细分群体脚注（※）】柱状图最高的是「サポート応答速度(62%)」，但产品负责人提醒看脚注：500人以上大客户最关注「他システム連携機能(78%)」，且本期正值大客户续约高峰，因此客服改用低成本AI机器人缓解，核心研发资源最优先投向「他システム連携機能」（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "注記",
+          "reading": "ちゅうき",
+          "meaning": "脚注、备注说明"
+        },
+        {
+          "term": "集中投下",
+          "reading": "しゅうちゅうとうか",
+          "meaning": "集中投入（资金/人力）"
+        }
+      ]
+    },
+    {
+      "id": "p2-m05",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 3,
+      "topic": "会議室予約状況表・調整",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m05.mp3",
+      "material": {
+        "type": "table",
+        "title": "10月15日（水） 本社会議室 予約状況一覧",
+        "headers": [
+          "会議室名（定員・設備）",
+          "10:00-12:00",
+          "13:00-15:00",
+          "15:00-17:00"
+        ],
+        "rows": [
+          [
+            "A室（6名・モニター無）",
+            "空き",
+            "予約済（人事）",
+            "空き"
+          ],
+          [
+            "B室（10名・モニター有）",
+            "予約済（営業）",
+            "空き",
+            "予約済（企画）"
+          ],
+          [
+            "C室（16名・プロジェクター有）",
+            "空き",
+            "予約済（役員）",
+            "空き"
+          ],
+          [
+            "D室（8名・モニター有）",
+            "予約済（開発）",
+            "空き",
+            "空き"
+          ]
+        ],
+        "footnote": "※モニター/プロジェクター利用会議は設備ありの部屋のみ選択可"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の会議室予約表を見ながら、社員二人の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "15日水曜日のプロジェクト進捗会議、参加者が増えたので部屋を押さえ直さないといけないんです。出席者は全部で9名、スライドを映すのでモニターかプロジェクターが必須です。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "なるほど。時間帯は13時から15時、もしくは15時から17時のどちらかが希望だったよね？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "はい。ただ、さっき開発の田中さんから、13時から15時は別の顧客対応が入って出られないと連絡が来ました。だから15時から17時で探すしかありません。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "ちょっと待って。15時から17時だと、B室は企画部が押さえてるし、D室は定員が8名だから1名足りないよね。A室はモニターがないし……。よし、残るあそこを今すぐ予約しよう！",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。二人が予約することになった会議室と時間帯はどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "条件をすべて満たし、二人が予約することになった会議室と時間帯はどれですか。",
+      "choices": [
+        "B室 ／ 13:00-15:00",
+        "C室 ／ 15:00-17:00",
+        "D室 ／ 15:00-17:00",
+        "C室 ／ 10:00-12:00"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "条件：①9名以上、②映像設備あり、③15:00-17:00空き。B室は予約済、D室は定員8名で不可、A室は設備無 → C室（16名・プロジェクター有・15:00-17:00空き）のみ適合。",
+      "explanationZh": "【考点：多约束条件表格筛选（人数+设备+时段）】逐项排除：时间锁定15:00-17:00（排除1、4）→ B室已被企划部预订 → A室仅6人且无显示器 → D室上限8人坐不下9人 → 唯有C室（16人・带投影仪・15:00-17:00空闲）完全满足（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "押さえ直す",
+          "reading": "おさえなおす",
+          "meaning": "重新预订/占用（场地/机票等）"
+        },
+        {
+          "term": "定員",
+          "reading": "ていいん",
+          "meaning": "额定容纳人数"
+        }
+      ]
+    },
+    {
+      "id": "p2-m06",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 4,
+      "topic": "製品別利益率比較表・重点商品の選定",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m06.mp3",
+      "material": {
+        "type": "table",
+        "title": "主力4製品 今期実績サマリー（上期）",
+        "headers": [
+          "製品コード",
+          "売上高（百万円）",
+          "粗利率",
+          "前年同期比（売上）",
+          "在庫回転"
+        ],
+        "rows": [
+          [
+            "モデルX",
+            "400",
+            "18%",
+            "+2%",
+            "良好"
+          ],
+          [
+            "モデルY",
+            "250",
+            "42%",
+            "+28%",
+            "やや逼迫"
+          ],
+          [
+            "モデルZ",
+            "180",
+            "35%",
+            "-12%",
+            "過剰"
+          ],
+          [
+            "モデルW",
+            "320",
+            "22%",
+            "+15%",
+            "良好"
+          ]
+        ],
+        "footnote": "※粗利益額 ＝ 売上高 × 粗利率"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の製品別実績表を見ながら、役員会議でのやり取りを聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "社長",
+          "text": "上期の4製品の実績が出たな。モデルXは売上規模こそ400百万円と最大だが、価格競争が激しくて粗利率が20%を切っている。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "経営企画部長",
+          "text": "はい。粗利益の絶対額で計算しますと、モデルXは72百万円ですが、売上250百万円のモデルYは粗利率が42%と高く、粗利益額は105百万円で全製品中トップとなっております。成長率も前年比プラス28%と抜群です。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "社長",
+          "text": "なるほど、利益の柱は完全にモデルYに移っているな。ただ、在庫回転が「やや逼迫」となっているのが気がかりだ。下期はモデルYの増産投資を最優先しつつ、過剰在庫を抱えているモデルZは値引きキャンペーンで早めに在庫を圧縮しよう。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。下期の方針として社長が指示した内容はどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "表と会話の内容から、下期の経営方針として正しいものはどれですか。",
+      "choices": [
+        "売上最大のモデルXに増産投資を集中させ、モデルYの生産を抑える。",
+        "粗利益額トップのモデルYの増産を最優先し、在庫過剰のモデルZは値引きで在庫を減らす。",
+        "前年比プラスのモデルWを値引きキャンペーンの対象にする。",
+        "利益率の低いモデルXの販売を今期中に終了する。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "モデルY（粗利益105百万円でトップ・在庫逼迫）を増産最優先、モデルZ（売上-12%・在庫過剰）を値引きで在庫圧縮。",
+      "explanationZh": "【考点：财务报表核心指标（売上高 vs 粗利率 vs 粗利益額）】BJT商务高频考察财务常识：销售额最高的X（400×18%=72百万）其实毛利额不如Y（250×42%=105百万）。社长决定下半年最优先投资增产毛利支柱且库存吃紧的Y，同时通过降价促销消化库存过剩的Z（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "粗利率",
+          "reading": "あらりりつ",
+          "meaning": "毛利率"
+        },
+        {
+          "term": "逼迫する",
+          "reading": "ひっぱくする",
+          "meaning": "吃紧、紧张（库存/供需/资金）"
+        }
+      ]
+    },
+    {
+      "id": "p2-m07",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 4,
+      "topic": "配送業者比較表・選定条件",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m07.mp3",
+      "material": {
+        "type": "table",
+        "title": "EC出荷 委託先物流会社 比較表（1箱あたり）",
+        "headers": [
+          "業者名",
+          "基本送料",
+          "翌日配送対応エリア",
+          "土日出荷",
+          "温度帯対応"
+        ],
+        "rows": [
+          [
+            "A物流",
+            "580円",
+            "全国主要都市",
+            "不可",
+            "常温のみ"
+          ],
+          [
+            "B急便",
+            "690円",
+            "全国主要都市",
+            "対応可",
+            "常温・冷蔵・冷凍"
+          ],
+          [
+            "Cトランス",
+            "620円",
+            "関東・関西のみ",
+            "対応可",
+            "常温・冷蔵"
+          ],
+          [
+            "Dロジ",
+            "750円",
+            "全国全域",
+            "対応可",
+            "常温・冷蔵・冷凍"
+          ]
+        ],
+        "footnote": "※月間出荷3,000箱以上の場合、B急便は1箱あたり50円引き、Dロジは80円引き"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の物流会社比較表を見ながら、EC事業部の二人の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "来月から冷凍スイーツの販売を始めるにあたって、委託先の物流会社を見直したいんです。注文のピークが金曜夜から土曜にかけてなので、土日出荷は絶対に外せません。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "冷凍対応と土日出荷の両方が必須条件だね。となると表の中で候補は2社に絞られるな。うちの月間出荷数は今どれくらい？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "現在ちょうど3,500箱ほどです。なので、注記のボリューム割引が適用できますね。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "それなら割引後の単価を比べてみよう。主要都市が翌日着けば十分で、全国全域までの翌日対応は不要だから、割引後に1箱あたりのコストが安いほうに決めよう。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。二人が選定する物流会社と、割引適用後の1箱あたりの送料はいくらですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "条件に合致し、最終的に選ばれる物流会社と割引後の1箱あたり送料はどれですか。",
+      "choices": [
+        "A物流 ／ 580円",
+        "Cトランス ／ 620円",
+        "B急便 ／ 640円",
+        "Dロジ ／ 670円"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "冷凍＋土日出荷対応はB急便とDロジのみ。月間3,500箱で割引適用後：B急便690-50=640円、Dロジ750-80=670円 → 安いB急便（640円）に決定。",
+      "explanationZh": "【考点：多维度淘汰 + 脚注折扣心算】①冷冻+周末出货：淘汰A（无周末无冷冻）和C（无冷冻），只剩B和D；②月出货3,500箱≥3,000箱享受脚注折扣：B为690-50=640日元，D为750-80=670日元；③音频说主要城市次日达即可、选便宜的，因此最终选B急便・640日元（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "温度帯",
+          "reading": "おんどたい",
+          "meaning": "（物流）温控区间（常温/冷藏/冷冻）"
+        },
+        {
+          "term": "外せない",
+          "reading": "はずせない",
+          "meaning": "不可或缺的、必须满足的条件"
+        }
+      ]
+    },
+    {
+      "id": "p2-m08",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 4,
+      "topic": "在庫・発注一覧表と安全在庫",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m08.mp3",
+      "material": {
+        "type": "table",
+        "title": "部品倉庫 在庫チェックリスト（火曜朝時点）",
+        "headers": [
+          "部品名",
+          "現在在庫",
+          "今週の出荷予定",
+          "安全在庫基準",
+          "入荷リードタイム"
+        ],
+        "rows": [
+          [
+            "ボルトM6",
+            "1,200個",
+            "800個",
+            "500個",
+            "2日"
+          ],
+          [
+            "センサーA",
+            "350個",
+            "200個",
+            "150個",
+            "5日"
+          ],
+          [
+            "パッキンS",
+            "900個",
+            "300個",
+            "400個",
+            "3日"
+          ],
+          [
+            "ケーブルK",
+            "500個",
+            "150個",
+            "200個",
+            "2日"
+          ]
+        ],
+        "footnote": "※今週出荷後の残在庫が「安全在庫基準」を下回る部品は、本日中に緊急発注が必要"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の在庫チェックリストを見ながら、生産管理の二人の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "リストを確認したんですが、ボルトM6は今週800個出荷すると残りが400個になって、安全在庫の500個を割り込みますね。これは今日中に発注します。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "女性",
+          "text": "ありがとう。あ、それと今さっき営業から追加注文が入って、センサーAの今週の出荷予定が50個増えて250個になったの。パッキンSは逆に100個キャンセルが出たわ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "男性",
+          "text": "えっ、センサーAが250個出荷だと、残りが100個になって安全在庫の150個を下回りますね！しかもリードタイムが5日かかるから大至急手配しないと。パッキンSは余裕ができたから大丈夫ですね。ケーブルKも残350個で問題なし、と。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。本日中に緊急発注が必要な部品はどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "営業からの追加・キャンセル連絡を反映したうえで、本日中に緊急発注が必要な部品はどれですか。",
+      "choices": [
+        "ボルトM6のみ",
+        "ボルトM6とセンサーA",
+        "センサーAとパッキンS",
+        "ボルトM6とケーブルK"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "ボルトM6：1200-800=400＜500（発注要）。センサーA：追加出荷により350-250=100＜150（発注要）。パッキンS：900-200=700＞400（不要）。",
+      "explanationZh": "【考点：动态库存增减计算】原表中センサーA本来是350-200=150（刚好等于安全库存，未跌破），但音频中销售追加了50个出货，变成350-250=100 < 150，因此与原本就跌破的ボルトM6（1200-800=400 < 500）两者都必须今天紧急下单（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "安全在庫",
+          "reading": "あんぜんざいこ",
+          "meaning": "安全库存下限"
+        },
+        {
+          "term": "割り込む",
+          "reading": "わりこむ",
+          "meaning": "跌破（基准线/预算/库存）"
+        }
+      ]
+    },
+    {
+      "id": "p2-m09",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 5,
+      "topic": "セミナー申込推移折れ線グラフ・要因分析",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m09.mp3",
+      "material": {
+        "type": "chart",
+        "chartKind": "line",
+        "title": "法人向けDXセミナー 月別申込者数・参加率推移",
+        "subtitle": "マーケティング部（4月〜9月）",
+        "unit": "名 / %",
+        "labels": [
+          "4月",
+          "5月",
+          "6月",
+          "7月",
+          "8月",
+          "9月"
+        ],
+        "series": [
+          {
+            "name": "申込者数(名)",
+            "values": [
+              80,
+              95,
+              110,
+              160,
+              145,
+              180
+            ],
+            "color": "#1B365D"
+          },
+          {
+            "name": "当日参加率(%)",
+            "values": [
+              82,
+              80,
+              78,
+              55,
+              58,
+              52
+            ],
+            "color": "#C83E37"
+          }
+        ],
+        "footnote": "※7月より参加費を「5,000円→無料」へ変更"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のグラフを見ながら、マーケティング部長と担当者の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "担当者",
+          "text": "7月からセミナーを無料化した効果で、申込者数は6月の110名から9月には180名へと大きく伸びました。集客面では大成功と言えます。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "マーケティング部長",
+          "text": "ちょっと待って。赤い折れ線を見て。無料化した7月以降、当日参加率が80%前後から50%台まで急落しているわよね。9月は180名申し込んでも、実際の参加率は52%、つまり約94名しか来ていないのよ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "担当者",
+          "text": "あっ、本当だ。有料だった6月は110名の78%なので約86名が参加していたわけですね。実参加者数ではそこまで劇的に増えていない上に、無料化で「とりあえず申し込んで当日欠席する」層が増えてしまったんですね。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "マーケティング部長",
+          "text": "そう。しかも無料化したことで検討度の低い層も混ざって、その後の商談化率も落ちているの。10月からは完全無料をやめて、アーカイブ動画付きの2,000円程度に戻すか、あるいは無料のまま前日リマインドと事前アンケートを必須にして本気度の高い見込み客に絞り込むか、検討しましょう。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。グラフと会話から読み取れる、7月以降の無料化に伴う課題として最も適切なものはどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "7月以降のセミナー無料化によって生じた課題として、部長が指摘している点はどれですか。",
+      "choices": [
+        "申込者数が6月以前よりも減少してしまったこと。",
+        "申込者数は増えたものの、当日参加率やその後の商談化率が低下したこと。",
+        "会場の収容人数を超えてしまい、当日入場を断る事態が発生したこと。",
+        "アーカイブ動画の制作コストが予算を大きく圧迫したこと。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "7月の無料化以降、申込者数は急増した一方、当日参加率が80%前後→50%台へ急落し、検討度の低い層が増えたことで商談化率も低下した。",
+      "explanationZh": "【考点：双指标折线图对比分析（量增质降）】蓝线（报名人数）在7月免费化后明显上升，但红线（到场率）骤降至50%左右，且部长补充了图上没写的新信息：「商談化率も落ちている（商机转化率也下降了）」。完美对应选项2。",
+      "vocabNotes": [
+        {
+          "term": "商談化率",
+          "reading": "しょうだんかりつ",
+          "meaning": "商机转化率"
+        },
+        {
+          "term": "見込み客",
+          "reading": "みこみきゃく",
+          "meaning": "潜在客户（Lead）"
+        }
+      ]
+    },
+    {
+      "id": "p2-m10",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_material",
+      "difficulty": 5,
+      "topic": "中途採用候補者 評価比較表",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 12,
+      "audioUrl": "/audio/p2-m10.mp3",
+      "material": {
+        "type": "table",
+        "title": "海外営業マネージャー候補 書類・一次面接評価一覧",
+        "headers": [
+          "候補者",
+          "英語力",
+          "東南アジア駐在経験",
+          "マネジメント人数",
+          "希望年収",
+          "入社可能時期"
+        ],
+        "rows": [
+          [
+            "A氏",
+            "TOEIC 920",
+            "なし（出張のみ）",
+            "3名",
+            "750万円",
+            "翌月1日"
+          ],
+          [
+            "B氏",
+            "TOEIC 860",
+            "タイ 4年",
+            "8名",
+            "850万円",
+            "3か月後"
+          ],
+          [
+            "C氏",
+            "TOEIC 890",
+            "シンガポール 2年",
+            "5名",
+            "780万円",
+            "翌々月1日"
+          ],
+          [
+            "D氏",
+            "TOEIC 780",
+            "ベトナム 5年",
+            "10名",
+            "720万円",
+            "翌月1日"
+          ]
+        ],
+        "footnote": "※今回の募集要件：英語TOEIC 850以上、希望年収800万円以内、現地法人立ち上げ経験または駐在経験あり"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の採用候補者一覧表を見ながら、人事課長と海外事業部長の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "人事課長",
+          "text": "今回の募集要件にすべて合致する候補者を確認しましょう。まず英語TOEIC 850以上、予算は年収800万円以内、そして駐在経験が必須条件でしたよね。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "海外事業部長",
+          "text": "そうだね。そうするとDさんは駐在5年とマネジメント10名がすごく魅力的なんだが、英語要件に届いていないし、Aさんは駐在経験がない。Bさんは実績抜群だが予算を50万円オーバーしているな。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "人事課長",
+          "text": "はい。ただ先ほど紹介会社から連絡があって、Bさんは「裁量の大きいポジションであれば、初年度800万円までなら検討可能」とのことでした。一方で、バンコク新拠点の立ち上げ準備が2か月後から始まるため、入社時期は遅くとも翌々月1日までが望ましいですよね。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "海外事業部長",
+          "text": "ああ、バンコク拠点の立ち上げに間に合わないんじゃ意味がない。3か月後の入社はさすがに待てないよ。要件をすべて満たして入社時期も間に合うあの方を、最優先で最終面接へ進めよう。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。最優先で最終面接へ進むことになった候補者は誰ですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "すべての条件とスケジュールを考慮した結果、最優先で最終面接へ進む候補者は誰ですか。",
+      "choices": [
+        "A氏",
+        "B氏",
+        "C氏",
+        "D氏"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "A（駐在なし×）、D（TOEIC780×）、B（年収譲歩しても3か月後入社では2か月後の拠点準備に間に合わず×） → 全要件＋翌々月1日入社を満たすC氏に決定。",
+      "explanationZh": "【考点：招聘筛选表 + 二次反转（B虽降薪但入职时间来不及！）】先按脚注淘汰D（英语不足）和A（无外派）；接着音频放出反转信息：B愿意把期望年薪降到800万！正当以为要选B时，部长指出曼谷新据点2个月后启动，B的「3か月後」入职赶不上，因此最终锁定满足全部条件且「翌々月1日（两个月后1日）」即可入职的C氏（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "裁量",
+          "reading": "さいりょう",
+          "meaning": "自主决定权、权限范围"
+        },
+        {
+          "term": "翌々月",
+          "reading": "よくよくげつ",
+          "meaning": "下下个月"
+        }
+      ]
+    },
+    {
+      "id": "p2-u01",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 3,
+      "topic": "展示会運営スケジュール変更",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u01.mp3",
+      "material": {
+        "type": "document",
+        "docType": "schedule",
+        "headerLeft": "営業企画部 連絡メモ",
+        "headerRight": "11月10日",
+        "title": "秋季ビジネスEXPO 当日運営スケジュール（初案）",
+        "meta": [
+          {
+            "label": "開催日",
+            "value": "11月20日（木） 東京ビッグサイト 東3ホール"
+          },
+          {
+            "label": "担当責任者",
+            "value": "小林 課長"
+          }
+        ],
+        "table": {
+          "headers": [
+            "時刻",
+            "内容",
+            "担当"
+          ],
+          "rows": [
+            [
+              "08:30",
+              "現地集合・ブース設営確認",
+              "全員（6名）"
+            ],
+            [
+              "09:30",
+              "デモ機最終動作確認・朝礼",
+              "開発2名・営業4名"
+            ],
+            [
+              "10:00",
+              "開場・接客対応開始",
+              "交代制（常時4名）"
+            ],
+            [
+              "13:30",
+              "ミニプレゼン①（新製品紹介）",
+              "営業・森田"
+            ],
+            [
+              "15:30",
+              "ミニプレゼン②（導入事例）",
+              "営業・小林"
+            ],
+            [
+              "17:00",
+              "閉場・撤収作業",
+              "全員"
+            ]
+          ]
+        },
+        "footer": "※当日は各自、社章およびスタッフパスを必ず携帯すること。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "総合聴読解問題です。画面のスケジュールを見ながら、小林課長と森田さんの会話を聞いてください。",
+          "pauseAfterMs": 600
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "小林課長",
+          "text": "森田さん、20日のEXPOのスケジュール初案、いくつか変更が出たから反映しておいてくれる？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "森田",
+          "text": "はい、メモを取ります。どちらが変わりましたか。",
+          "pauseAfterMs": 350
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "小林課長",
+          "text": "まず、デモ機の搬入が前日のうちに完了できることになったから、当日の集合時間は30分遅らせて9時にしよう。朝礼と動作確認はそのまま9時半からで大丈夫だ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "森田",
+          "text": "9時集合ですね、助かります。ミニプレゼンはどうでしょう？",
+          "pauseAfterMs": 350
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "小林課長",
+          "text": "それがね、私、15時から別の取引先の役員と急遽面談が入ってしまって。申し訳ないんだけど、13時半と15時半の担当を私と森田さんで入れ替えてもらえないかな。内容もそれぞれの担当のまま時間も入れ替えよう。つまり13時半に私が導入事例、15時半に森田さんが新製品紹介をする形だ。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "森田",
+          "text": "承知しました！では13時半が課長の「導入事例」、15時半が私の「新製品紹介」に修正して、全員へ最新版を配信します。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。修正後のスケジュールについて正しいものはどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "修正後の当日スケジュールについて、正しい説明はどれですか。",
+      "choices": [
+        "集合時間は8時30分のままだが、朝礼が10時に変更された。",
+        "集合時間は9時になり、13時30分から小林課長が「導入事例」のミニプレゼンを行う。",
+        "森田さんは13時30分から「導入事例」を担当し、小林課長は15時30分に「新製品紹介」を行う。",
+        "小林課長は15時から別件があるため、15時30分のミニプレゼンは中止になった。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "①集合時間08:30→09:00、②13:30は小林課長「導入事例」、15:30は森田さん「新製品紹介」へ完全に入れ替え。",
+      "explanationZh": "【考点：日程表双向修改精准记录】修正点有两处：①集合时间推迟30分钟变为09:00（早会09:30不变）；②13:30与15:30的演讲人与主题一起对调，即13:30小林课长讲“导入事例”，15:30森田讲“新产品介绍”。对应选项2。",
+      "vocabNotes": [
+        {
+          "term": "撤収作業",
+          "reading": "てっしゅうさぎょう",
+          "meaning": "撤展、清理收尾工作"
+        },
+        {
+          "term": "導入事例",
+          "reading": "どうにゅうじれい",
+          "meaning": "客户落地案例/应用案例"
+        }
+      ]
+    },
+    {
+      "id": "p2-u02",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 4,
+      "topic": "取引先からの仕様変更メールへの対応",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u02.mp3",
+      "material": {
+        "type": "email",
+        "from": "斎藤 健一 <k.saito@hikari-ind.co.jp>",
+        "to": "開発部 渡部様 <watanabe@ourcorp.co.jp>",
+        "date": "2025年10月6日 10:15",
+        "subject": "【至急ご相談】次期バージョン追加要件の件",
+        "body": "渡部様\n\nいつも大変お世話になっております。ひかり工業の斎藤です。\n現在ご開発いただいている在庫管理システムにつきまして、社内協議の結果、以下の2点を追加でご相談させていただきたく存じます。\n\n① バーコード読取機能のタブレット対応（当初はPCのみ）\n② 月次レポートのCSV自動出力機能\n\nなお、12月1日の本稼働日は変更できない前提となっております。\n上記2点の対応可否および追加費用のお見積りをご教示いただけますでしょうか。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のメールを見ながら、渡部さんと上司の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "渡部",
+          "text": "課長、ひかり工業の斎藤様からメールが来ていまして、12月1日の稼働日を変えずに、①のタブレット対応と②のCSV出力を追加したいそうなんです。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "課長",
+          "text": "うーん、あと2か月弱だろう？両方とも12月1日に間に合わせるのは技術的に可能か？",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "渡部",
+          "text": "②のCSV自動出力は既存モジュールを流用できるので、追加費用30万円・工期5日で12月1日に十分間に合います。ただ、①のタブレット対応は画面設計からやり直しなので、どう頑張っても1月末までかかります。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "課長",
+          "text": "なるほど。じゃあ、そのまま「①はできません」と突っぱねるんじゃなくて、段階リリースを提案しよう。12月1日の本稼働には基本機能と②のCSV出力を間に合わせて、①のタブレット対応はフェーズ2として1月末に追加アップデートする形なら受託できると回答して。見積りは①②それぞれ別立てで出すようにね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。渡部さんがひかり工業へ返信する提案内容として最も適切なものはどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "渡部さんがひかり工業の斎藤様へ返信する提案内容として最も適切なものはどれですか。",
+      "choices": [
+        "12月1日の本稼働を1月末に延期すれば、①と②の両方に対応する。",
+        "①と②の両方とも、追加費用を払えば12月1日までに間に合わせる。",
+        "②は12月1日の本稼働に間に合わせ、①は1月末のフェーズ2として段階的に対応し、見積りは別々に提示する。",
+        "納期が厳しいため、①②ともに今回はすべて断り、基本機能のみで納品する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "本稼働日（12/1）は動かせない前提のため、②CSV出力を12/1に盛り込み、①タブレット対応は1月末の段階リリース（フェーズ2）で提案＋見積り別立て。",
+      "explanationZh": "【考点：客户需求变更邮件 + 技术评估折中方案】邮件明确前提是「12月1日の本稼働日は変更できない」（排除1）。开发评估后发现②能赶上12/1、①需到1月底，因此课长要求提出分阶段上线（段階リリース）：②随12/1首期交付，①作为Phase 2于1月底更新，两项分别报价（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "本稼働",
+          "reading": "ほんかどう",
+          "meaning": "（系统）正式上线运行"
+        },
+        {
+          "term": "別立て",
+          "reading": "べつだて",
+          "meaning": "分开列项/单独计费"
+        }
+      ]
+    },
+    {
+      "id": "p2-u03",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 4,
+      "topic": "社内通達・健康診断と再検査補助",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u03.mp3",
+      "material": {
+        "type": "document",
+        "docType": "notice",
+        "headerLeft": "総務部 健康管理室",
+        "headerRight": "通達第24号",
+        "title": "2025年度 定期健康診断 実施のご案内",
+        "sections": [
+          {
+            "heading": "1. 対象者・受診期間",
+            "content": "全正社員および契約社員（6月1日〜9月30日の間に各自予約・受診すること）。"
+          },
+          {
+            "heading": "2. 費用負担とオプション検査",
+            "content": "法定項目は会社全額負担。35歳以上の社員は、生活習慣病予防健診（胃部検査含む）も会社負担対象。その他のオプション検査は原則自己負担。"
+          },
+          {
+            "heading": "3. 勤務扱い",
+            "content": "受診に要した時間は「特別休暇（有給）」ではなく「通常出勤（業務扱い）」とする。ただし半日（4時間）を上限とする。"
+          }
+        ],
+        "footer": "※予約変更は受診日の3営業日前までに提携クリニックへ直接連絡すること。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の社内通達を見ながら、社員と総務担当者の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "社員（32歳）",
+          "text": "すみません、今年の健康診断のことで確認したいのですが、僕、今年32歳なんですけど、胃の検査もオプションでつけたいんです。これは会社負担になりますか？",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "総務担当",
+          "text": "35歳未満の方ですと、胃部検査はオプション扱いになり原則自己負担ですね。ただ、今年から健康保険組合の補助制度が新設されて、30歳以上の方なら申請すれば自己負担分の半額が後日還付されますよ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "社員（32歳）",
+          "text": "へえ、半額戻るんですね！それと、診断当日の午前中に受診して、午後からそのまま有給休暇を取って休んでもいいんでしょうか。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "総務担当",
+          "text": "はい、午前中の受診時間（最大4時間）は通常出勤扱いになりますので、午後だけ半日有給休暇を申請していただければ大丈夫です。あ、それと今月の予約は混み合っているので、9月30日の期限に間に合うよう早めに予約してくださいね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。この32歳の社員について正しい説明はどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "通達と会話の内容から、この32歳の社員に関する正しい説明はどれですか。",
+      "choices": [
+        "胃部検査の費用は会社が全額負担してくれる。",
+        "胃部検査は原則自己負担だが、健康保険組合へ申請すれば半額が後日還付される。",
+        "健康診断の受診時間は特別休暇扱いになるため、午後に有給休暇を取ることはできない。",
+        "予約の変更は受診前日までに総務部へ連絡すればよい。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "35歳未満のため胃部検査は会社全額負担外だが、新設の健保補助により30歳以上は申請で半額還付。受診時間は業務扱い（最大4時間）＋午後半休可。",
+      "explanationZh": "【考点：社内通告原则 + 口头补充新福利】通告写明35岁以上胃部检查由公司全额承担，故32岁原则自费（排除1）；但总务口头补充了今年新设的医保协会补助：30岁以上申请可返还自费额的一半（选项2）。通告明确不是特别休假而是通常出勤，且预约变更须提前3个工作日直接联系诊所（排除3、4）。",
+      "vocabNotes": [
+        {
+          "term": "還付される",
+          "reading": "かんぷされる",
+          "meaning": "（税金/费用）被退还、返还"
+        },
+        {
+          "term": "半日有給休暇",
+          "reading": "はんにちゆうきゅうきゅうか",
+          "meaning": "半天带薪年假（半休）"
+        }
+      ]
+    },
+    {
+      "id": "p2-u04",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 4,
+      "topic": "稟議書・予算超過の承認ルート",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u04.mp3",
+      "material": {
+        "type": "document",
+        "docType": "memo",
+        "headerLeft": "決裁権限規程（抜粋）",
+        "headerRight": "経理部",
+        "title": "購買・業務委託 稟議決裁基準",
+        "table": {
+          "headers": [
+            "金額区分（税込）",
+            "最終決裁者",
+            "事前確認必須部署"
+          ],
+          "rows": [
+            [
+              "30万円未満",
+              "課長",
+              "なし"
+            ],
+            [
+              "30万円以上〜100万円未満",
+              "部長",
+              "経理部"
+            ],
+            [
+              "100万円以上〜500万円未満",
+              "担当役員（取締役）",
+              "経理部・法務部"
+            ],
+            [
+              "500万円以上",
+              "社長（取締役会報告）",
+              "経理部・法務部・経営企画部"
+            ]
+          ]
+        },
+        "footer": "※継続契約（年間契約等）の場合は、月額ではなく「年間総額（税込）」で区分を判定すること。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の決裁権限規程を見ながら、マーケティング担当者と上司の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "担当者",
+          "text": "部長、外部のSNS運用代行会社との契約稟議を作成しました。月額12万円（税込）の1年間契約なので、30万円未満の区分で課長決裁のルートに回してよろしいですか。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "部長",
+          "text": "ちょっと待って。規程の一番下の注記を読んでみて。継続契約は月額じゃなくて「年間総額」で判定するんだよ。月額12万円の12か月分だから、年間で144万円になるよね？",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "担当者",
+          "text": "あっ、本当だ！144万円だと「100万円以上500万円未満」の区分になりますね。すみません、完全に見落としていました！",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "部長",
+          "text": "しかも、この区分は経理部だけでなく法務部の事前確認も必須になるから、契約書のドラフトを添えて早めに回さないと来月1日の開始に間に合わないぞ。すぐ修正して提出して。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。このSNS運用代行契約の稟議について、正しい決裁ルートはどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "この契約（月額税込12万円・1年契約）に必要な事前確認部署と最終決裁者の組み合わせはどれですか。",
+      "choices": [
+        "事前確認：なし ／ 最終決裁者：課長",
+        "事前確認：経理部 ／ 最終決裁者：部長",
+        "事前確認：経理部・法務部 ／ 最終決裁者：担当役員",
+        "事前確認：経理部・法務部・経営企画部 ／ 最終決裁者：社長"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "月額12万円×12か月＝年間総額144万円（税込）。よって「100万円以上500万円未満」に該当し、経理部・法務部の事前確認と担当役員の最終決裁が必要。",
+      "explanationZh": "【考点：审批权限表 + 连续合同按年总额计（12万×12=144万）】非常真实的日企签呈（稟議）考点！月费12万看似不满30万，但按脚注「年間総額」为144万日元，落入「100万〜500万未满」区间，须经财务部与法务部事前审核，由分管董事（担当役員）终审（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "決裁権限",
+          "reading": "けっさいけんげん",
+          "meaning": "审批/拍板权限"
+        },
+        {
+          "term": "見落とす",
+          "reading": "みおとす",
+          "meaning": "漏看、忽略"
+        }
+      ]
+    },
+    {
+      "id": "p2-u05",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 4,
+      "topic": "議事録の確認と誤記修正",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u05.mp3",
+      "material": {
+        "type": "document",
+        "docType": "minutes",
+        "headerLeft": "議事録（案）",
+        "headerRight": "作成：高橋",
+        "title": "第3回 ウェブサイト刷新プロジェクト会議 議事録",
+        "meta": [
+          {
+            "label": "日時",
+            "value": "7月8日（火） 14:00〜15:30"
+          },
+          {
+            "label": "決定事項",
+            "value": "下記1〜3の通り"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "決定事項・アクションアイテム",
+            "content": "",
+            "bullets": [
+              "① トップページのデザイン案はB案を採用する。（確定）",
+              "② 英語版ページの同時公開を見送り、日本語版公開の2か月後にリリースする。（担当：鈴木）",
+              "③ 制作会社への最終素材提供期限は7月25日（金）とする。（担当：広報部・山田）",
+              "④ 次回会議は7月22日（火）10:00より第2会議室にて開催。"
+            ]
+          }
+        ]
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の議事録案を見ながら、プロジェクトリーダーと作成者の高橋さんの会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "リーダー",
+          "text": "高橋さん、議事録の作成ありがとう。早速確認したんだけど、2点だけ修正してほしいところがあるの。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "高橋",
+          "text": "はい、どこでしょうか。",
+          "pauseAfterMs": 350
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "リーダー",
+          "text": "まず①なんだけど、確かにB案が優勢だったんだけど、役員レビューを通るまではまだ「確定」じゃなくて「B案を第一候補として役員へ上申」だったわよね。ここを「確定」と書くと誤解を招くから直してね。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "高橋",
+          "text": "申し訳ありません！すぐ修正します。もう1点はどこですか？",
+          "pauseAfterMs": 350
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "リーダー",
+          "text": "③の素材提供期限は7月25日で合ってるんだけど、担当は広報部の山田さんじゃなくて、マーケティング部の佐藤さんだったわ。山田さんは英語版の翻訳監修の担当よ。②と④はそのままでバッチリよ。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。議事録案の修正内容として正しいものはどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "議事録案について、リーダーが修正を指示した箇所の組み合わせはどれですか。",
+      "choices": [
+        "①を「B案を第一候補として上申」に直し、③の担当を「佐藤」へ変更する。",
+        "①を「A案確定」に直し、②の公開時期を「同時公開」へ変更する。",
+        "③の期限を「7月22日」に直し、④の会議室を変更する。",
+        "②の担当を「山田」に変更し、③はそのままとする。"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "修正点は①「確定」→「B案を第一候補として役員へ上申」と、③の担当「広報部・山田」→「マーケティング部・佐藤」の2点。",
+      "explanationZh": "【考点：会议纪要（議事録）逐条校对】对照4条内容：①不能写“确定”，改为“作为第一候选呈报高管”；②和④完全正确无需修改；③截止日7/25没错，但负责人写错，应改为市场部佐藤（山田负责的是英文版翻译监修）。故选1。",
+      "vocabNotes": [
+        {
+          "term": "誤解を招く",
+          "reading": "ごかいをまねく",
+          "meaning": "引起误解"
+        },
+        {
+          "term": "翻訳監修",
+          "reading": "ほんやくかんしゅう",
+          "meaning": "翻译审校/监修"
+        }
+      ]
+    },
+    {
+      "id": "p2-u06",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 4,
+      "topic": "保守契約・メンテナンス案内メール",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u06.mp3",
+      "material": {
+        "type": "email",
+        "from": "クラウドサポートセンター <support@cloud-sys.jp>",
+        "to": "ご契約企業ご担当者様",
+        "date": "2025年8月18日 15:00",
+        "subject": "【重要】基幹サーバー定期メンテナンスに伴うサービス停止のお知らせ",
+        "body": "平素は弊社クラウドサービスをご利用いただき誠にありがとうございます。\n下記日程にてシステムメンテナンスを実施いたします。\n\n■日時：8月30日（土） 22:00 〜 8月31日（日） 06:00（予定）\n■影響範囲：上記時間帯は、受注管理画面および在庫照会画面がご利用いただけません。\n■特記事項：\n・自動バックアップ機能は通常通り稼働いたします。\n・メンテナンス終了後、全ユーザーはパスワードの再入力（再ログイン）が必要となります。\n・作業状況により、終了時刻が最大2時間延長される場合がございます。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面のメンテナンス案内メールを見ながら、物流部門の課長とシステム担当者の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "システム担当",
+          "text": "課長、クラウド会社から今月末の夜間メンテナンス通知が来ています。土曜夜22時から日曜朝6時まで受注と在庫画面が止まります。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "日曜の早朝便の出荷リスト印刷って、いつも朝7時から始めてるわよね？6時終了ならギリギリ影響ないかしら。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "システム担当",
+          "text": "そこなんです。メールの最後に「最大2時間延長される場合がある」と書いてあるので、最悪日曜の朝8時まで使えないリスクがあります。しかも終了後は再ログインも必要ですし。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "そうね、8時まで止まると早朝便の発送が完全に遅れちゃうわ。じゃあ今回は安全策として、土曜の21時までに日曜早朝便の出荷リストを事前に紙で出力しておいて。バックアップは先方で自動で取ってくれるみたいだから、こちらで手動バックアップを取る必要はないわね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。メンテナンスに備えて課長が指示した対策は何ですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "メンテナンスに備えて課長が指示した対策として正しいものはどれですか。",
+      "choices": [
+        "日曜の朝6時に出社して手動でデータのバックアップを取る。",
+        "土曜の21時までに、日曜早朝便の出荷リストを事前に紙で印刷しておく。",
+        "クラウド会社へ連絡し、メンテナンスを翌週に延期してもらう。",
+        "日曜の早朝便の発送をすべて月曜日に繰り下げる。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "最大2時間延長（朝8時まで停止）のリスクに備え、メンテナンス開始前の土曜21時までに日曜早朝便の出荷リストを事前出力しておく。",
+      "explanationZh": "【考点：阅读风险条款 + 实务预防措施】虽然计划周日6点结束，但邮件末尾提示可能延长最多2小时（到8点），会影响7点打印早班发货单。自动备份无需手动操作（排除1）。课长决定周六21点前提前打印好周日早班发货单（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "基幹サーバー",
+          "reading": "きかんさーばー",
+          "meaning": "核心业务服务器"
+        },
+        {
+          "term": "出力する",
+          "reading": "しゅつりょくする",
+          "meaning": "打印输出/导出（文件/报表）"
+        }
+      ]
+    },
+    {
+      "id": "p2-u07",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 4,
+      "topic": "見積内訳書・予算内調整",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u07.mp3",
+      "material": {
+        "type": "document",
+        "docType": "invoice",
+        "headerLeft": "御見積書 No.2025-882",
+        "headerRight": "株式会社クリエイト工房",
+        "title": "会社案内パンフレット制作 御見積内訳（税別）",
+        "table": {
+          "headers": [
+            "項目",
+            "仕様",
+            "金額（円）"
+          ],
+          "rows": [
+            [
+              "① 企画・デザイン費",
+              "A4 12ページ構成",
+              "450,000"
+            ],
+            [
+              "② プロカメラマン撮影費",
+              "社内・工場ロケ（1日）",
+              "220,000"
+            ],
+            [
+              "③ コピーライティング費",
+              "代表インタビュー含む",
+              "180,000"
+            ],
+            [
+              "④ 印刷・製本費",
+              "マットコート紙 3,000部",
+              "250,000"
+            ],
+            [
+              "合計（税別）",
+              "—",
+              "1,100,000"
+            ]
+          ]
+        },
+        "footer": "※部数を2,000部に変更した場合、④の印刷・製本費は190,000円となります。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の見積書を見ながら、広報担当者と上司の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "広報担当",
+          "text": "部長、パンフレット制作の見積りが上がってきました。合計110万円なんですが、うちの今期予算の上限は100万円ですよね。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "部長",
+          "text": "そうね、10万円以上削る必要があるわね。①のデザイン費と③の代表インタビューの質は落としたくないわ。②の撮影費はどう？先月リニューアルしたHP用に撮った高画質写真がそのまま使えないかしら。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "広報担当",
+          "text": "あ、社内の写真はHP用のものが使えますね！ただ、工場の新しい製造ラインだけは写真がないので、工場だけ半日撮影にしてもらえば半額の11万円に抑えられると制作会社が言っていました。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "部長",
+          "text": "11万円下がれば、それだけで合計99万円になって予算の100万円以内に収まるじゃない！部数は採用イベントでも配るから、3,000部のまま減らさなくていいわ。その案で正式発注してちょうだい。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。最終的に決定した仕様変更と発注金額（税別）はいくらですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "予算内に収めるために採用された変更案と、最終発注金額（税別）はどれですか。",
+      "choices": [
+        "印刷部数を2,000部に減らし、1,040,000円で発注する。",
+        "撮影費を全額削り、880,000円で発注する。",
+        "撮影を工場のみの半日にして11万円削減し、部数は3,000部のまま990,000円で発注する。",
+        "部数を2,000部に減らし、さらに撮影も半日にして930,000円で発注する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "②の撮影費を半額（22万→11万）に削減するだけで110万−11万＝99万円となり予算100万円以内。部数は3,000部を維持。",
+      "explanationZh": "【考点：预算削减方案（注意不要过度削减！】脚注虽给了印数减至2,000份的选项，但音频中部长明确说「部数は3,000部のまま減らさなくていいわ（印数保持3000份不减）」，仅将摄影费改为工厂半日拍摄省下11万日元，总价110万-11万=99万日元，刚好落入100万预算内（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "予算内に収まる",
+          "reading": "よさんないにおさまる",
+          "meaning": "控制在预算范围内"
+        },
+        {
+          "term": "ロケ",
+          "reading": "ろけ",
+          "meaning": "外景/实地拍摄（ロケーション撮影）"
+        }
+      ]
+    },
+    {
+      "id": "p2-u08",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 5,
+      "topic": "取引条件変更・支払サイト交渉",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u08.mp3",
+      "material": {
+        "type": "document",
+        "docType": "spec",
+        "headerLeft": "売買基本契約 現行条件",
+        "headerRight": "取引先：北陸精密株式会社",
+        "title": "現行取引条件サマリー",
+        "meta": [
+          {
+            "label": "支払条件（サイト）",
+            "value": "月末締め・翌々月末銀行振込（60日サイト）"
+          },
+          {
+            "label": "振込手数料",
+            "value": "買主（北陸精密）負担"
+          },
+          {
+            "label": "最低発注金額",
+            "value": "1回あたり20万円以上（未満は送料3,000円）"
+          },
+          {
+            "label": "契約更新",
+            "value": "1年ごとの自動更新（解約申出は満了2か月前まで）"
+          }
+        ]
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の現行取引条件を見ながら、営業担当者と財務部長の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "営業担当",
+          "text": "財務部長、北陸精密様との次期契約更新の件ですが、先方から支払条件の見直しを打診されました。現在「月末締め・翌々月末払い」の60日サイトを、「月末締め・翌月末払い」の30日サイトに短縮してくれる代わりに、商品単価を一律2%値引きしてほしいそうです。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "財務部長",
+          "text": "なるほど、回収が1か月早まるのはキャッシュフロー的にはありがたいわね。でも、うちの粗利率を考えると、たった30日の回収短縮のために一律2%の値引きは割に合わないわ。",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "営業担当",
+          "text": "やはり2%は厳しいですか。では、値引きはお断りして現行の60日サイトのままで行くべきでしょうか。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "財務部長",
+          "text": "いえ、先方も手元資金に余裕があるから提案してきたんでしょう。カウンター案として、「翌月末払いに短縮いただけるなら、単価値引きは0.5%まで、もしくは単価据え置きで最低発注金額の送料条件を無料にする」という2択を提示してみて。あ、振込手数料は現行通り先方負担のままでね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。財務部長が営業担当者に指示した逆提案（カウンター案）として正しいものはどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "財務部長が指示したカウンター案の内容として正しいものはどれですか。",
+      "choices": [
+        "支払サイトを30日に短縮する代わりに、一律2%の値引きに応じる。",
+        "支払サイトは60日のままとし、振込手数料を自社負担に変更する。",
+        "支払サイトを翌月末払いに短縮する条件で、0.5%の値引き、または単価据え置きでの送料条件緩和を提案する。",
+        "支払サイトを短縮する代わりに、契約更新期間を2年に延長する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "2%値引きは却下。翌月末払い（30日サイト）への短縮を条件に、①0.5%値引き、または②単価据え置き＋送料条件無料化の2択を逆提案する（振込手数料は先方負担維持）。",
+      "explanationZh": "【考点：日本商务B2B账期术语（月末締め・翌々月末払い = 60日サイト）】财务部长认为缩短30天回款换2%降价不划算，给出了两个反提案（カウンター案）：若改为次月底付款（30天账期），要么降价0.5%，要么单价不变（据え置き）但免除未满20万的运费条件，且银行转账手续费维持对方承担（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "支払サイト",
+          "reading": "しはらいさいと",
+          "meaning": "付款账期（结算日到付款日的周期）"
+        },
+        {
+          "term": "据え置き",
+          "reading": "すえおき",
+          "meaning": "维持原价/保持不变"
+        }
+      ]
+    },
+    {
+      "id": "p2-u09",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 5,
+      "topic": "株主総会・IRイベント受付フロー",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u09.mp3",
+      "material": {
+        "type": "document",
+        "docType": "memo",
+        "headerLeft": "IR・総務部 運営マニュアル",
+        "headerRight": "重要",
+        "title": "個人投資家向け説明会 受付対応フロー",
+        "sections": [
+          {
+            "heading": "受付窓口区分",
+            "content": "",
+            "bullets": [
+              "【A窓口：事前申込済・QRコード持参】→ スキャン後、資料袋を渡し座席へ案内。",
+              "【B窓口：事前申込済・QRコード紛失】→ 名簿で氏名・電話番号照合後、仮パス発行。",
+              "【C窓口：当日参加（事前申込なし）】→ 満席でない場合のみ、申込書記入のうえ後方席へ案内。",
+              "【D窓口：報道関係者（プレス）】→ 社名入り名刺2枚を頂戴し、プレス席・撮影エリアへ案内。"
+            ]
+          }
+        ],
+        "footer": "※報道関係者であっても、事前申請のない動画撮影は禁止（静止画のみ許可）。"
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の受付対応フローを見ながら、説明会当日の受付スタッフと責任者の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "受付スタッフ",
+          "text": "課長、先ほど経済新聞社の記者の方がお越しになったんですが、事前の取材登録は済ませていらっしゃるものの、今日はテレビカメラではなく小型ビデオカメラで社長の講演を動画撮影したいとおっしゃっています。名刺は2枚いただきました。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "責任者",
+          "text": "なるほど。事前の取材登録には「動画撮影」の申請は入っていたかな？リストを見てみて。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_1",
+          "speakerLabel": "受付スタッフ",
+          "text": "確認しましたが、「ペン取材および静止画撮影のみ」となっており、動画撮影の申請はありませんでした。",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "male_2",
+          "speakerLabel": "責任者",
+          "text": "それならマニュアル通り、申し訳ないが動画撮影はお断りして、静止画のみでご協力いただくよう丁寧にご案内して。ただ、後から配布する公式の録画データなら広報経由で提供できるから、その旨もお伝えしてプレス席へお通ししてくれる？あ、ちなみに一般の当日参加はもう満席になったから、C窓口はクローズしてね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。この経済新聞社の記者に対する正しい対応はどれですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "経済新聞社の記者に対する正しい対応として最も適切なものはどれですか。",
+      "choices": [
+        "小型ビデオカメラであれば問題ないため、動画撮影を許可してプレス席へ案内する。",
+        "事前申請に動画撮影が含まれていないため、入場自体を丁重にお断りする。",
+        "動画撮影は断り静止画のみ許可したうえで、公式録画データの後日提供が可能であることを伝えてプレス席へ案内する。",
+        "C窓口で当日参加申込書を記入してもらい、後方席へ案内する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "動画撮影の事前申請がないため静止画のみ許可。入場自体はプレス席へ案内し、代替案として公式録画データの後日提供が可能である旨を伝える。",
+      "explanationZh": "【考点：操作手册脚注 + 现场媒体公关应对】记者已完成文字和静图采访登记，但未提前申请视频拍摄，按手册脚注禁止拍摄视频（无论机器大小，排除1）；但无需拒绝入场（排除2），应引导至媒体席（プレス席），仅允许拍静图，并告知可由公关部事后提供官方录像素材（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "静止画",
+          "reading": "せいしが",
+          "meaning": "静态照片（区别于動画 视频）"
+        },
+        {
+          "term": "プレス席",
+          "reading": "ぷれすせき",
+          "meaning": "媒体记者席"
+        }
+      ]
+    },
+    {
+      "id": "p2-u10",
+      "examSet": "mock_1",
+      "part": "listening_reading",
+      "subsection": "p2_unified",
+      "difficulty": 5,
+      "topic": "海外拠点開設・補助金要件確認",
+      "audioOnlyChoices": false,
+      "preReadSeconds": 14,
+      "audioUrl": "/audio/p2-u10.mp3",
+      "material": {
+        "type": "document",
+        "docType": "notice",
+        "headerLeft": "自治体 公募要領（抜粋）",
+        "headerRight": "中小企業海外展開支援事業",
+        "title": "海外販路開拓補助金 交付要件チェックシート",
+        "sections": [
+          {
+            "heading": "補助対象となる4つの必須要件",
+            "content": "",
+            "bullets": [
+              "① 補助率：対象経費の2/3以内（上限300万円）",
+              "② 対象経費：海外展示会出展料、現地通訳費、PR資料翻訳費、渡航費（エコノミークラス実費のみ）",
+              "③ 対象外経費：交付決定日「前」に発注・契約した経費、飲食費・接待費、汎用PC購入費",
+              "④ 事業完了期限：翌年2月末までに支払いおよび実績報告書の提出を完了すること"
+            ]
+          }
+        ]
+      },
+      "audioScript": [
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "画面の補助金公募要領を見ながら、海外営業部の課長と担当者の会話を聞いてください。",
+          "pauseAfterMs": 550
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "担当者",
+          "text": "課長、来年1月のドイツ展示会出展にこの補助金を申請しようと思うんですが、対象経費を整理してみました。出展料200万円、パンフレット翻訳費40万円、渡航費60万円、それに現地での取引先との会食費20万円で、合計320万円です。",
+          "pauseAfterMs": 500
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "ちょっと待って。要領の③を見て。飲食費・接待費は対象外だから、会食費の20万円は外さないといけないわよ。それから、出展料の200万円って、もうすでに会場事務局へ申し込んで契約しちゃったんじゃなかった？",
+          "pauseAfterMs": 450
+        },
+        {
+          "speaker": "male_1",
+          "speakerLabel": "担当者",
+          "text": "いえ、予約の仮押さえだけで、正式な契約と発注は来月の交付決定日が下りてから行う約束になっています！",
+          "pauseAfterMs": 400
+        },
+        {
+          "speaker": "female_2",
+          "speakerLabel": "課長",
+          "text": "よかった、それならセーフね！じゃあ対象経費は出展料・翻訳費・渡航費の合計300万円になるわね。補助率が3分の2だから、補助金として受け取れる見込み額は200万円になる計算ね。渡航費は必ずエコノミークラスで手配してね。",
+          "pauseAfterMs": 700
+        },
+        {
+          "speaker": "narrator",
+          "speakerLabel": "ナレーター",
+          "text": "質問です。今回の申請で対象経費となる金額と、受け取れる補助金の見込み額はいくらですか。",
+          "pauseAfterMs": 500
+        }
+      ],
+      "questionText": "今回の申請で補助対象となる経費総額と、交付見込み額の組み合わせとして正しいものはどれですか。",
+      "choices": [
+        "対象経費：320万円 ／ 補助金見込み額：213万円",
+        "対象経費：300万円 ／ 補助金見込み額：200万円",
+        "対象経費：100万円 ／ 補助金見込み額：66万円",
+        "対象経費：300万円 ／ 補助金見込み額：300万円"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "会食費20万円は対象外。出展料200万円は交付決定前の仮押さえのみで正式契約は決定後のため対象。よって対象経費300万円 × 補助率2/3 ＝ 200万円（上限300万円以内）。",
+      "explanationZh": "【考点：公募补贴资格核查与比例核算】①招待餐费20万属于③对象外経費，剔除；②展位费200万只是暂留（「仮押さえ」），正式签约在批准日之后，所以符合资格！③合格经费 = 200+40+60 = 300万日元；④按补贴率2/3计算 = 200万日元（未超300万上限）。故选2。",
+      "vocabNotes": [
+        {
+          "term": "交付決定日",
+          "reading": "こうふけっていび",
+          "meaning": "（补贴/拨款）正式批准决定日"
+        },
+        {
+          "term": "仮押さえ",
+          "reading": "かりおさえ",
+          "meaning": "暂留、临时预约（未正式签约）"
+        }
+      ]
+    },
+    {
+      "id": "p3-v01",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 2,
+      "topic": "メール添付・確認依頼の敬語",
+      "audioOnlyChoices": false,
+      "questionText": "見積書をメールに添付いたしますので、（　　　）のほどよろしくお願い申し上げます。",
+      "choices": [
+        "ご拝見",
+        "ご査収",
+        "ご拝受",
+        "ご参照"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "請求書・見積書・契約書・金品などを「よく確認して受け取ってください」と依頼する際は「ご査収」を使う。",
+      "explanationZh": "【考点：高频商务邮件词汇「ご査収」】「査収」意为核查并收妥，常用于发送报价单、发票、合同、汇款等重要文件时。「拝見」「拝受」均为谦让语不可加「ご」用于对方；「ご参照」多用于参考网址或附录资料。",
+      "vocabNotes": [
+        {
+          "term": "ご査収",
+          "reading": "ごさしゅう",
+          "meaning": "请核对查收"
+        }
+      ]
+    },
+    {
+      "id": "p3-v02",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 3,
+      "topic": "相手への労い・来社感謝",
+      "audioOnlyChoices": false,
+      "questionText": "本日はお足元の悪い中、わざわざ弊社まで（　　　）いただき、誠にありがとうございます。",
+      "choices": [
+        "ご足労",
+        "ご苦労",
+        "ご尽力",
+        "ご自愛"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "相手がわざわざ足を運んでくれたことへの感謝には「ご足労（そくろう）いただく」を使う。「ご苦労」は目上には厳禁。",
+      "explanationZh": "【考点：来访致谢敬语「ご足労」】「ご足労いただく」指承蒙对方劳驾亲自前来。注意「ご苦労様」只能用于平级或下级，绝不可对客户或上级使用！「ご尽力」意为竭尽全力帮助，「ご自愛」意为保重身体。",
+      "vocabNotes": [
+        {
+          "term": "ご足労",
+          "reading": "ごそくろう",
+          "meaning": "劳驾前来/劳步"
+        }
+      ]
+    },
+    {
+      "id": "p3-v03",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 3,
+      "topic": "ビジネス慣用句・延期/中止",
+      "audioOnlyChoices": false,
+      "questionText": "原材料価格の急騰を受け、今期に予定していた新工場の着工は当面（　　　）こととなった。",
+      "choices": [
+        "見合わせる",
+        "見渡す",
+        "見極める",
+        "見損なう"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "「見合わせる」は、計画・実施・採用などを一時中止または延期する意味の超頻出ビジネス動詞。",
+      "explanationZh": "【考点：「見合わせる」的商务义】在BJT新闻、公告和会议中，「見合わせる」极高频出现，意思是“暂缓、延期、放弃实施（计划/投资/发售/录用）”。「見極める」是看清/判断，「見損なう」是看走眼/看错人。",
+      "vocabNotes": [
+        {
+          "term": "見合わせる",
+          "reading": "みあわせる",
+          "meaning": "暂缓、取消、延期实施"
+        }
+      ]
+    },
+    {
+      "id": "p3-v04",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 3,
+      "topic": "謙譲語・受け取り表現",
+      "audioOnlyChoices": false,
+      "questionText": "先ほどお送りいただきましたカタログ、確かに（　　　）いたしました。",
+      "choices": [
+        "ご査収",
+        "拝受",
+        "頂戴され",
+        "お受け取りになられ"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "「拝受（はいじゅ）する」は「受け取る」の最も改まった謙譲語。",
+      "explanationZh": "【考点：「拝受」vs「ご査収」的动作主体】说话人（我方）收到对方寄来的目录，要用谦让语「拝受いたしました」（或「頂戴いたしました」）。选项1「ご査収」是尊敬语（请对方查收）；选项3、4敬语方向错误。",
+      "vocabNotes": [
+        {
+          "term": "拝受する",
+          "reading": "はいじゅする",
+          "meaning": "恭敬地收到（谦让语）"
+        }
+      ]
+    },
+    {
+      "id": "p3-v05",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 4,
+      "topic": "認識の食い違い・ビジネス漢語",
+      "audioOnlyChoices": false,
+      "questionText": "納期に関する両社間の認識に（　　　）が生じないよう、合意事項はすべて書面で残すべきだ。",
+      "choices": [
+        "齟齬",
+        "踏襲",
+        "網羅",
+        "割愛"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "「齟齬（そご）」は意見や認識の食い違い。「齟齬が生じる／齟齬をきたす」が定番コロケーション。",
+      "explanationZh": "【考点：J1/J1+必背四大商务汉字词】「齟齬（そご）」= 认识分歧/不一致；「踏襲（とうしゅう）」= 沿袭前例；「網羅（もうら）」= 囊括/全面覆盖；「割愛（かつあい）」= 忍痛省略/略去。本题指防止双方对交期产生理解偏差，选「齟齬」。",
+      "vocabNotes": [
+        {
+          "term": "齟齬",
+          "reading": "そご",
+          "meaning": "分歧、不一致、偏差"
+        },
+        {
+          "term": "踏襲",
+          "reading": "とうしゅう",
+          "meaning": "沿袭、照搬先例"
+        }
+      ]
+    },
+    {
+      "id": "p3-v06",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 4,
+      "topic": "丁寧な質問・教示依頼",
+      "audioOnlyChoices": false,
+      "questionText": "本件の手続きにつきまして、詳細な手順を（　　　）いただけますと幸いです。",
+      "choices": [
+        "ご教授",
+        "ご教示",
+        "ご提示",
+        "ご指示"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "ビジネスで手続きや知識・情報を教えてもらう際は「ご教示（きょうじ）いただく」。「ご教授」は学問・芸術の指導に用いる。",
+      "explanationZh": "【考点：「ご教示」vs「ご教授」经典辨析！】BJT常考近义敬语词辨析：「ご教示」指告知/指点具体方法、步骤、信息（商务邮件最常用）；「ご教授」仅用于请教授/大师传授学术或专业技艺。",
+      "vocabNotes": [
+        {
+          "term": "ご教示",
+          "reading": "ごきょうじ",
+          "meaning": "请指教、请告知（方法/信息）"
+        }
+      ]
+    },
+    {
+      "id": "p3-v07",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 4,
+      "topic": "プレゼン・説明の省略表現",
+      "audioOnlyChoices": false,
+      "questionText": "本日は時間の都合上、細かい数値の算出根拠については説明を（　　　）させていただきます。",
+      "choices": [
+        "割愛",
+        "省略",
+        "放棄",
+        "黙殺"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "本当は説明したいが時間の都合でやむを得ず省く際は、謙譲・配慮のニュアンスを含む「割愛（かつあい）させていただきます」が最適。",
+      "explanationZh": "【考点：会议/演讲中的得体省略表达】「割愛」本意是“割舍所爱之物”，在商务演讲中用于“因时间有限不得不忍痛略过某部分重要内容”，比干巴巴的「省略」更有礼貌和尊重感。",
+      "vocabNotes": [
+        {
+          "term": "割愛する",
+          "reading": "かつあいする",
+          "meaning": "（因篇幅/时间限制）忍痛略去"
+        }
+      ]
+    },
+    {
+      "id": "p3-v08",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 4,
+      "topic": "依頼の敬語・可能表現の誤用",
+      "audioOnlyChoices": false,
+      "questionText": "恐れ入りますが、来週月曜日までにご回答（　　　）でしょうか。",
+      "choices": [
+        "いただけます",
+        "いただかせます",
+        "なさられます",
+        "申し上げられます"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "「〜ていただけますでしょうか」はビジネスメールで最も汎用性の高い丁寧な依頼表現。",
+      "explanationZh": "【考点：正确敬语依頼句型】「ご回答いただけますでしょうか」=「您能否在……前答复？」，结构清晰规范。选项2、3、4均为语法错误或乱用使役/双重敬语。",
+      "vocabNotes": [
+        {
+          "term": "〜いただけますでしょうか",
+          "reading": "いただけますでしょうか",
+          "meaning": "能否请您……（极高频率礼貌请求）"
+        }
+      ]
+    },
+    {
+      "id": "p3-v09",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 5,
+      "topic": "契約・取引における専門語彙",
+      "audioOnlyChoices": false,
+      "questionText": "新規取引先との契約締結にあたり、財務状況や支払い能力を確認する（　　　）調査を実施した。",
+      "choices": [
+        "与信",
+        "稟議",
+        "精算",
+        "相殺"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "取引先に信用を供与しても問題ないか（貸し倒れリスクがないか）調べることを「与信（よしん）調査」という。",
+      "explanationZh": "【考点：企业财会与风控核心词汇】「与信調査」= 信用调查（评估对方偿付能力与坏账风险）；「稟議」= 内部审批；「精算」= 报销核算；「相殺（そうさい）」= 应收应付互相抵消。",
+      "vocabNotes": [
+        {
+          "term": "与信調査",
+          "reading": "よしんちょうさ",
+          "meaning": "资信/信用调查"
+        },
+        {
+          "term": "相殺",
+          "reading": "そうさい",
+          "meaning": "（债款/账目）抵消、冲抵"
+        }
+      ]
+    },
+    {
+      "id": "p3-v10",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_vocab_grammar",
+      "difficulty": 5,
+      "topic": "ビジネス定型接続・前提表現",
+      "audioOnlyChoices": false,
+      "questionText": "本キャンペーンは在庫がなくなり次第終了となりますので、あらかじめ（　　　）のほどお願い申し上げます。",
+      "choices": [
+        "ご了承",
+        "ご承諾",
+        "ご納得",
+        "ご賛同"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "あらかじめ相手に事情を理解・受容してもらう際の定型表現は「あらかじめご了承のほど（ご了承ください）」。",
+      "explanationZh": "【考点：「ご了承」vs「ご承諾」】「了承」指理解并接受既定事实或限制条件（如售完即止、不便之处请见谅），与「あらかじめ（预先）」是绝对黄金搭配。「ご承諾」指同意某种正式请求/要约；「ご賛同」指赞同某个倡议/理念。",
+      "vocabNotes": [
+        {
+          "term": "あらかじめご了承",
+          "reading": "あらかじめごりょうしょう",
+          "meaning": "敬请预先谅解/知悉"
+        }
+      ]
+    },
+    {
+      "id": "p3-e01",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 3,
+      "topic": "ビジネスメール・前向きな検討の本音",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "株式会社サンライズ 購買部・木村",
+          "to": "営業部・山本様",
+          "subject": "先日ご提案いただきました新規商材の件"
+        },
+        "content": "山本様\n\nいつも大変お世話になっております。\n先日はご多忙の折、新商品のご説明にお越しいただきありがとうございました。\n社内にて慎重に協議いたしました結果、品質面は高く評価されたものの、現行の仕入れ体制との兼ね合いから、今回は「前向きに検討しつつも、一旦見送らせていただきたい」との結論に至りました。\nせっかくのご提案に添えず大変恐縮ですが、何卒ご理解賜りますようお願い申し上げます。"
+      },
+      "questionText": "このメールの結論として正しいものはどれですか。",
+      "choices": [
+        "品質面に問題があるため、今後一切取引は行わない。",
+        "今回は導入を見送る（断る）ことになった。",
+        "前向きに検討しているため、来月中にテスト導入を開始する。",
+        "現行の仕入れ先を解約し、山本氏の会社へ切り替える。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "「前向きに検討しつつも、一旦見送らせていただきたい」「ご提案に添えず」＝今回の商談は正式な不採用（お断り）。",
+      "explanationZh": "【考点：识破商务邮件中的客套话与真实结论】「前向きに検討」听起来积极，但紧接着的「一旦見送らせていただきたい」「ご提案に添えず（未能满足您的期待）」明确表示本次报价/提案被委婉拒绝（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "ご提案に添えず",
+          "reading": "ごていあんにそえず",
+          "meaning": "未能如愿采纳贵方提案"
+        }
+      ]
+    },
+    {
+      "id": "p3-e02",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 3,
+      "topic": "督促メールのクッション表現",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "経理部 債権管理グループ",
+          "to": "〇〇株式会社 経理ご担当者様",
+          "subject": "9月分ご請求書（No.4021）お振込み確認のお願い"
+        },
+        "content": "いつも大変お世話になっております。\nさて、10月末日がお支払期日となっておりました9月分のご請求金額（税込880,000円）につきまして、本日時点でご入金の確認が取れておりません。\n（　　★　　）、お支払状況をご確認のうえ、ご一報いただけますでしょうか。\nなお、本メールと行き違いですでにお振込みいただいております場合は、何卒ご容赦くださいますようお願い申し上げます。"
+      },
+      "questionText": "文中の（　★　）に入る最も適切な表現はどれですか。",
+      "choices": [
+        "お支払い忘れかと思われますので",
+        "大変恐縮ではございますが",
+        "期日を過ぎておりルール違反ですので",
+        "すぐにお振込みいただきたく存じますので"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "催促・督促メールでは相手を責めず、「大変恐縮ではございますが」等のクッション言葉＋「行き違いの場合はご容赦ください」を添えるのが鉄則。",
+      "explanationZh": "【考点：催款邮件的标准礼貌缓冲结构】催款（督促）时即使对方逾期，也不可在首封提醒邮件中直接指责「お支払い忘れ」「ルール違反」（排除1、3），而应使用「大変恐縮ではございますが」缓和语气，并在结尾加上经典免责句「行き違いで既にお振込み済みの場合はご容赦ください」。",
+      "vocabNotes": [
+        {
+          "term": "行き違い",
+          "reading": "いきちがい",
+          "meaning": "（信件/汇款与通知）错开、擦肩而过"
+        }
+      ]
+    },
+    {
+      "id": "p3-e03",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 4,
+      "topic": "社内案内・締切厳守の表現",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "notice",
+        "title": "年末調整書類の提出について",
+        "content": "社員各位\n\n本年度の年末調整書類につきまして、11月20日（木）17:00【必着】にて人事部へご提出ください。\nなお、期限を過ぎますと社内での一括処理ができかねますため、各自にて確定申告を行っていただくこととなります。あらかじめご承知おきください。"
+      },
+      "questionText": "下線部「社内での一括処理ができかねますため、各自にて確定申告を行っていただく」の意味として正しいものはどれですか。",
+      "choices": [
+        "期限を過ぎても、人事部へ個別に頼めば代わりに処理してくれる。",
+        "期限に遅れた場合、会社では年末調整を行えないため、本人が税務署へ確定申告をする必要がある。",
+        "全社員が年末調整とは別に、必ず確定申告を行わなければならない。",
+        "11月20日の消印があれば、到着が遅れても受け付けられる。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "「できかねます」＝「できません（丁寧な不可表現）」。「必着」は期限までに手元に届くこと（消印有効ではない）。",
+      "explanationZh": "【考点：「〜かねる」与「必着」】「できかねます」意为无法办理；「必着」指必须在截止时间前送达人事部（区别于「消印有効」以邮戳为准，排除4）。迟交的话公司无法统一做年末调整，须由员工自行去税务署做确定申告（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "必着",
+          "reading": "ひっちゃく",
+          "meaning": "必须在该时间前送达"
+        },
+        {
+          "term": "ご承知おきください",
+          "reading": "ごしょうちおきください",
+          "meaning": "请预先知悉"
+        }
+      ]
+    },
+    {
+      "id": "p3-e04",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 4,
+      "topic": "挨拶状・着任/異動の表現",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "佐藤 一郎",
+          "to": "関係各位",
+          "subject": "異動のご挨拶と後任者のご案内"
+        },
+        "content": "関係各位\n\n私儀、このたび4月1日付をもちまして大阪支社営業部へ異動することとなりました。\n東京本社在任中は、公私にわたり格別のご厚情を賜り、厚く御礼申し上げます。\nなお、後任には鈴木花子が着任いたしますので、私同様（　　★　　）お願い申し上げます。"
+      },
+      "questionText": "文中の（　★　）に入る最も自然なビジネス定型表現はどれですか。",
+      "choices": [
+        "厳しくご指導ご鞭撻のほど",
+        "変わらぬご愛顧を賜りますよう",
+        "ご指導ご鞭撻を賜りますよう",
+        "何卒お引き立てのほどよろしく"
+      ],
+      "correctIndex": 3,
+      "keyPointJa": "「私同様、何卒お引き立てのほどよろしくお願い申し上げます」は後任者紹介の挨拶状における最も自然な結び。選択肢3は「私同様」の直後で「指導」を続けるより「お引き立て（ご厚情・ご支援）」が自然。",
+      "explanationZh": "【考点：调任致谢信（異動挨拶状）经典结语】注意句末已经给出了「お願い申し上げます」，因此前面需要能直接接「お願い申し上げます」的结构：选项2和3以「賜りますよう」结尾，接上「お願い申し上げます」虽然语法可行，但「お引き立てのほどよろしく＋お願い申し上げます」更符合向客户/相关方托付关照后任的标准搭配（「ご愛顧」多用于消费者/门店顾客，且选项3前缺「変わらぬ」且「私同様ご指導」不如「お引き立て」贴切）。选4。",
+      "vocabNotes": [
+        {
+          "term": "私儀",
+          "reading": "わたくしぎ",
+          "meaning": "关于本人（正式人事通知书开头语）"
+        },
+        {
+          "term": "お引き立て",
+          "reading": "おひきたて",
+          "meaning": "关照、厚爱、提携"
+        }
+      ]
+    },
+    {
+      "id": "p3-e05",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 4,
+      "topic": "お詫び状・原因と再発防止",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "notice",
+        "title": "商品出荷遅延のお詫び",
+        "content": "拝啓　貴社におかれましてはますますご清栄のこととお慶び申し上げます。\nさて、このたび弊社物流センターのシステム障害により、ご注文いただきました商品の出荷が2日間遅延いたしましたこと、深くお詫び申し上げます。\n今後は点検体制を一層強化し、二度とかかる不手際のないよう万全を期す所存でございます。"
+      },
+      "questionText": "下線部「かかる不手際のないよう万全を期す所存でございます」の意味として最も近いものはどれですか。",
+      "choices": [
+        "今後はこのような失敗を二度と起こさないよう、徹底した対策を講じる決意である。",
+        "今回のトラブルはシステム会社に責任があるため、賠償を請求する予定である。",
+        "今後は出荷に2日間余計に時間がかかることを了承してほしい。",
+        "念のため注文をキャンセルし、全額返金する方針である。"
+      ],
+      "correctIndex": 0,
+      "keyPointJa": "「かかる」＝このような、「不手際（ふてぎわ）」＝手落ち・ミス、「万全を期す」＝落ち度がないよう完璧に対策する、「所存」＝考え・決意。",
+      "explanationZh": "【考点：正式公文/致歉函文言词汇拆解】这四个词在BJT高级读解中出现率极高：「かかる」= 这样的（指示词，不是动词“花费”！排除3）；「不手際」= 失职/差错；「万全を期す」= 力求万无一失；「所存でございます」= 决心/打算（谦让正式表达）。对应选项1。",
+      "vocabNotes": [
+        {
+          "term": "不手際",
+          "reading": "ふてぎわ",
+          "meaning": "处理不当、失策、差错"
+        },
+        {
+          "term": "所存",
+          "reading": "しょぞん",
+          "meaning": "想法、决心（正式书面谦称）"
+        }
+      ]
+    },
+    {
+      "id": "p3-e06",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 3,
+      "topic": "メールの件名・緊急度と分かりやすさ",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "plain",
+        "content": "取引先の高橋様へ、明日10時から予定していた打ち合わせの会場が「本社3階会議室」から「別館2階セミナールーム」へ変更になったことをメールで急ぎ伝える場面。"
+      },
+      "questionText": "このメールの件名（Subject）として最も適切なものはどれですか。",
+      "choices": [
+        "明日の件について",
+        "ご無沙汰しております（〇〇株式会社・佐藤）",
+        "【重要・会場変更】明日10/15 10:00 お打ち合わせの件（〇〇株式会社・佐藤）",
+        "至急お返事ください！！会場が変わりました"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "ビジネスメールの件名は「用件の要点（重要・会場変更）＋日時＋送信者名」が一目でわかる簡潔かつ具体的な形式がベスト。",
+      "explanationZh": "【考点：商务邮件标题（件名）规范】标题切忌含糊不清（排除1、2）或使用感叹号显得情绪化/失礼（排除4）。最佳标题应包含【标签】+ 核心变更事项 + 具体日期时间 + 公司及姓名，让收件人看一眼收件箱就能立刻识别紧急变更（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "件名",
+          "reading": "けんめい",
+          "meaning": "邮件主题/标题"
+        }
+      ]
+    },
+    {
+      "id": "p3-e07",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 4,
+      "topic": "政治的・ビジネス的曖昧表現「善処」",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "株式会社グローバル貿易 営業部長",
+          "to": "株式会社ネクスト 購買部長様",
+          "subject": "納品条件の緩和に関するご要望について"
+        },
+        "content": "拝復　いつも格別のご高配を賜り厚く御礼申し上げます。\n先般ご要望いただきました小口配送の送料無料化につきましては、物流費高騰の折、直ちにお応えすることは難しい状況ではございますが、長年のご愛顧に報いるべく、社内で改めて善処いたす所存でございます。\n今月末までには何らかの折衷案をご提示できるよう調整を進めてまいります。"
+      },
+      "questionText": "送信者（グローバル貿易）の立場として正しいものはどれですか。",
+      "choices": [
+        "直ちに小口配送の送料無料化を実施することを約束した。",
+        "要望を完全に拒否し、これ以上の検討は行わないと伝えた。",
+        "すぐの全面対応は難しいものの、何らかの妥協案（折衷案）を探るべく社内で検討を進める姿勢を示している。",
+        "今月末までに取引自体を終了する意向を伝えた。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "「善処（ぜんしょ）する」は状況に応じて適切に対処する意。さらに「今月末までに折衷案をご提示」と具体的なアクションを添えている。",
+      "explanationZh": "【考点：「善処」与「折衷案」的准确解读】虽然立即全面免运费有困难，但发件人明确表示会积极妥善处理（「善処いたす所存」）并承诺月底前提出折中方案（「折衷案」），既不是全盘答应（排除1），也不是彻底拒绝（排除2）。选3。",
+      "vocabNotes": [
+        {
+          "term": "善処する",
+          "reading": "ぜんしょする",
+          "meaning": "妥善处理、酌情积极应对"
+        },
+        {
+          "term": "折衷案",
+          "reading": "せっちゅうあん",
+          "meaning": "折中方案、妥协方案"
+        }
+      ]
+    },
+    {
+      "id": "p3-e08",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 4,
+      "topic": "会議案内・出欠確認の返信不要/必須",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "経営企画室 事務局",
+          "to": "各部門長 各位",
+          "subject": "第2四半期 業績レビュー会議のご案内（要出欠回答）"
+        },
+        "content": "各部門長 各位\n\n下記の通り第2四半期業績レビュー会議を開催いたします。\nご多忙の折恐縮ですが、10月3日（金）までに本メールへの返信にて出欠をお知らせください。\nなお、やむを得ずご欠席の場合は、必ず代理出席者の氏名をご記入のうえご返信願います。"
+      },
+      "questionText": "出席できる部門長が取るべき行動として正しいものはどれですか。",
+      "choices": [
+        "出席できる場合は返信不要で、当日会場へ行けばよい。",
+        "10月3日までに、出席する旨をメール返信で回答する。",
+        "出席できる場合でも、念のため代理出席者の氏名を記入して返信する。",
+        "当日の朝までに電話で事務局へ連絡する。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "件名に（要出欠回答）、本文に「出欠をお知らせください」とあるため、出席の場合も10月3日までにメール返信が必要。",
+      "explanationZh": "【考点：会议通知“无论出席与否均需回复”】常见阅读陷阱是误以为“缺席才需要回复”。本题明确写了「要出欠回答」和「出欠をお知らせください」，因此出席者也必须在10月3日前回复邮件（选项2）；代理出席者仅限缺席时填写。",
+      "vocabNotes": [
+        {
+          "term": "代理出席",
+          "reading": "だいりしゅっせき",
+          "meaning": "委托代理人出席"
+        }
+      ]
+    },
+    {
+      "id": "p3-e09",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 5,
+      "topic": "頭語と結語の対応（拝啓・敬具等）",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "notice",
+        "title": "謹啓で始まるフォーマルな招待状",
+        "content": "謹啓　時下ますますご清祥のこととお慶び申し上げます。\nさて、弊社はおかげさまで本年10月をもちまして創立50周年を迎える運びとなりました。\nつきましては、日頃のご厚情に感謝の意を表したく、ささやかながら記念祝賀会を催したく存じます。\nご多用中誠に恐縮ではございますが、万障お繰り合わせのうえご臨席賜りますようお願い申し上げます。\n　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　（　★　）"
+      },
+      "questionText": "頭語「謹啓」に対応する結語として（　★　）に入る正しいものはどれですか。",
+      "choices": [
+        "敬具",
+        "謹白",
+        "草々",
+        "以上"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "ビジネス文書の頭語と結語のペア：拝啓⇔敬具、謹啓⇔謹白（または敬白）、前略⇔草々。",
+      "explanationZh": "【考点：正式日语公函“头语与结语”固定配对】BJT超经典知识点：「拝啓」配「敬具」；最高敬意的「謹啓」必须配「謹白（きんぱく）」或「敬白」；省去寒暄的「前略」配「草々」；「以上」用于社内通知或清单末尾。",
+      "vocabNotes": [
+        {
+          "term": "謹啓・謹白",
+          "reading": "きんけい・きんぱく",
+          "meaning": "谨启・谨白（最高敬意公函头尾语）"
+        },
+        {
+          "term": "万障お繰り合わせのうえ",
+          "reading": "ばんしょうおくりあわせのうえ",
+          "meaning": "务请拨冗（克服万难抽空莅临）"
+        }
+      ]
+    },
+    {
+      "id": "p3-e10",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_expression",
+      "difficulty": 5,
+      "topic": "条件付き承諾・留保表現",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "法務部 契約審査課",
+          "to": "営業一課 各位",
+          "subject": "Re: B社向け秘密保持契約書（NDA）確認依頼"
+        },
+        "content": "営業一課各位\n\nご依頼のNDAドラフトを確認しました。全体として概ね問題ありませんが、第4条の秘密保持期間が「無期限」となっている点のみ、当社の標準基準（終了後3年間）から大きく逸脱しております。\n当該条項を「契約終了後3年間（最長でも5年間）」へ修正することを条件として、締結に異存ありません。先方へ修正案を打診してください。"
+      },
+      "questionText": "法務部の審査結果として正しいものはどれですか。",
+      "choices": [
+        "ドラフトの内容はすべて問題ないため、そのまま直ちに署名・締結してよい。",
+        "第4条の秘密保持期間を3年〜最長5年へ修正できれば、締結を承認する。",
+        "NDAの締結自体が不要であるため、審査を却下する。",
+        "秘密保持期間を「無期限」から「1年間」へ短縮するよう命じている。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "「〜を条件として、締結に異存ありません」＝条件付きの承認（第4条を3年、最長5年に直せばOK）。",
+      "explanationZh": "【考点：「異存ない（没有异议）」+ 条件限定】法务部指出除第4条保密期“无期限”严重偏离公司标准外，其余大致无问题，只要修改为「合同结束后3年（最长5年）」就没有异议（「異存ありません」），即附条件批准（选项2）。",
+      "vocabNotes": [
+        {
+          "term": "逸脱する",
+          "reading": "いつだつする",
+          "meaning": "偏离、超出（标准/规范）"
+        },
+        {
+          "term": "異存ない",
+          "reading": "いぞんない",
+          "meaning": "没有异议、同意"
+        }
+      ]
+    },
+    {
+      "id": "p3-u01",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 3,
+      "topic": "社内規程・副業許可制度",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "notice",
+        "title": "副業・兼業に関する社内規程改定のお知らせ",
+        "content": "当社は社員の多様なキャリア形成を支援するため、来月1日より副業・兼業を原則許可制へ移行いたします。希望する社員は、開始日の2週間前までに人事システムより「副業申請書」を提出し、所属部長および人事部の承認を得る必要があります。\n\nただし、以下のいずれかに該当する場合は許可されません。\n① 当社と競合する事業領域における業務（顧客情報の流用リスクを含む）\n② 深夜帯（22時〜翌5時）の労働や、月間40時間を超えるなど本業の健康管理・業務遂行に支障をきたす恐れがある業務\n③ 当社の社会的信用やブランドイメージを損なう恐れがある業務\n\nなお、許可取得後に業務内容や稼働時間に大幅な変更が生じた場合は、速やかに再申請を行うこと。無断で副業を行った場合、就業規則に基づき懲戒処分の対象となることがあります。"
+      },
+      "questionText": "この改定規程について、正しい説明はどれですか。",
+      "choices": [
+        "来月からは届出不要で、すべての社員が自由に副業を始められる。",
+        "競合他社での業務であっても、本業に支障がなければ許可される。",
+        "開始2週間前までに申請・承認が必要で、許可後に稼働時間が大きく変わった場合は再申請が必要である。",
+        "月間40時間以内の副業であれば、深夜23時からの勤務でも認められる。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "原則許可制（2週間前までに部長・人事承認）＋変更時は再申請。競合①・深夜帯②はいずれもNG。",
+      "explanationZh": "【考点：规章制度逐条比对（定位法）】选项1错在“无需申请”；选项2违反禁止项①（竞业禁止）；选项4违反禁止项②（22点〜次日5点深夜时段禁止）；唯有选项3完全吻合正文（提前2周申请审批，后续大幅变更须重新申请）。",
+      "vocabNotes": [
+        {
+          "term": "支障をきたす",
+          "reading": "ししょうをきたす",
+          "meaning": "造成妨碍、产生不良影响"
+        },
+        {
+          "term": "懲戒処分",
+          "reading": "ちょうかいしょぶん",
+          "meaning": "纪律处分、惩戒处分"
+        }
+      ]
+    },
+    {
+      "id": "p3-u02",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 4,
+      "topic": "プレスリリース・新サービス発表",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "article",
+        "title": "中小製造業向け AI不良品検知クラウド「InspectAI」提供開始",
+        "content": "株式会社テックノヴァ（本社：東京都港区）は、中小規模の製造現場向けに、初期投資を抑えて導入できるAI外観検査サービス「InspectAI」を11月1日より提供開始いたします。\n\n従来の自動外観検査装置は、専用カメラや制御機器の導入に数千万円規模の初期費用がかかるため、中小工場では熟練作業員の目視検査に頼らざるを得ないのが実情でした。しかし近年、熟練者の高齢化と人手不足により、検査品質の維持と技術継承が喫緊の課題となっています。\n\n「InspectAI」は、市販のスマートフォンや汎用USBカメラで撮影した部品画像をクラウド上のAIが0.2秒以内に判定する仕組みを採用することで、初期導入費をゼロ円、月額利用料5万円からの低価格を実現しました。導入前の2週間は無料トライアルも可能で、同社は初年度300工場への導入を目指しています。"
+      },
+      "questionText": "「InspectAI」が低価格での導入を実現できた直接の理由として、記事に述べられているものはどれですか。",
+      "choices": [
+        "熟練作業員が遠隔から目視でダブルチェックを行う仕組みを取り入れたため。",
+        "国の中小企業向けDX補助金が全額適用されるため。",
+        "専用の高額機器を使わず、市販のスマホや汎用USBカメラとクラウドAIを組み合わせたため。",
+        "初年度300工場に限定してカメラを無償レンタルしているため。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "市販のスマホや汎用USBカメラ＋クラウドAI判定という構成により、数千万円の専用機器を不要にし初期費ゼロ・月額5万円を実現した。",
+      "explanationZh": "【考点：新闻稿因果定位】定位第三段：「市販のスマートフォンや汎用USBカメラで撮影した部品画像をクラウド上のAIが0.2秒以内に判定する仕組みを採用することで、初期導入費をゼロ円、月額利用料5万円からの低価格を実現しました」。直接对应选项3。",
+      "vocabNotes": [
+        {
+          "term": "喫緊の課題",
+          "reading": "きっきんのかだい",
+          "meaning": "迫在眉睫的紧迫课题"
+        },
+        {
+          "term": "目視検査",
+          "reading": "もくしけんさ",
+          "meaning": "人工肉眼目检"
+        }
+      ]
+    },
+    {
+      "id": "p3-u03",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 4,
+      "topic": "取引先とのクレーム解決合意メール",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "株式会社ヤマダ物流 品質管理部長・青木",
+          "to": "〇〇食品株式会社 物流部長・森様",
+          "subject": "9月12日 冷凍便温度逸脱の件に関する調査報告書および補償案"
+        },
+        "content": "森様\n\n平素は格別のご高配を賜り厚く御礼申し上げます。\n9月12日に発生いたしました貴社冷凍食品の輸送中温度上昇の件につきまして、原因調査が完了いたしましたのでご報告申し上げます。\n\n原因は、配送車両の冷凍機センサーの経年劣化により、庫内温度がマイナス18度基準のところ一時マイナス6度まで上昇していたにもかかわらず、運転席の警報装置が作動しなかったことにありました。これにより品質保持基準を満たさなくなった商品200ケースにつきましては、全量弊社責任にて廃棄処分とし、商品原価相当額（120万円）を今月分の弊社運賃請求額と相殺する形で補償させていただきたく存じます。\n\nなお、再発防止策として、全冷凍車両にクラウド連動型のリアルタイム温度監視端末を今月末までに導入し、異常時は運行管理センターへ自動通報される体制を構築いたします。"
+      },
+      "questionText": "このメールにおける補償方法と再発防止策について、正しいものはどれですか。",
+      "choices": [
+        "200ケースの商品は再冷凍して販売店へ届け、運賃のみ半額にする。",
+        "商品原価相当の120万円を現金で即日振り込み、運転手を交代させる。",
+        "該当200ケースはヤマダ物流の責任で廃棄し、原価相当額を今月分運賃請求と相殺するとともに、リアルタイム温度監視端末を全車両へ導入する。",
+        "センサー製造メーカーの過失であるため、補償はメーカーから直接行われる。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "補償＝200ケースを自社責任で廃棄＋原価相当120万円を今月分運賃請求額と相殺。再発防止＝クラウド連動型リアルタイム温度監視端末を全冷凍車両へ導入。",
+      "explanationZh": "【考点：事故调查与赔偿方案邮件精读】注意赔偿方式不是“现金转账”而是「今月分の弊社運賃請求額と相殺（从本月运费账单中抵扣）」（排除2），涉事200箱全量废弃，并引入云端实时温度监控终端（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "逸脱",
+          "reading": "いつだつ",
+          "meaning": "超出允许范围（温度/标准）"
+        },
+        {
+          "term": "経年劣化",
+          "reading": "けいねんれっか",
+          "meaning": "随使用年限产生的老化"
+        }
+      ]
+    },
+    {
+      "id": "p3-u04",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 4,
+      "topic": "市場動向レポート・サブスクリプション経済",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "article",
+        "title": "法人向けサブスクリプション事業の収益構造と「解約率」の重要性",
+        "content": "ソフトウェアやオフィス機器の分野で、売り切り型から月額課金型（サブスクリプション）への転換が進んでいる。サブスクリプションモデルの最大の利点は、売上が毎月安定して積み上がる点にあるが、導入初期には営業コストや開発費が先行して発生するため、契約獲得直後は赤字になりやすいという特徴がある。\n\nそのため、このビジネスモデルで持続的な利益を生み出すには、新規顧客の獲得数だけでなく、「既存顧客がどれだけ長く契約を継続してくれるか」を示す解約率（チャーンレート）の管理が死活問題となる。たとえば月次解約率が3%と1%では、3年後の残存顧客数に2倍以上の開きが生じる。近年、多くの企業が単なる営業部門とは別に、導入後の活用支援を専門に行う「カスタマーサクセス部門」を新設しているのは、まさにこの解約率を抑え、長期的な顧客生涯価値（LTV）を最大化するためである。"
+      },
+      "questionText": "筆者が「カスタマーサクセス部門」の新設が増えている理由として挙げているものはどれですか。",
+      "choices": [
+        "売り切り型商品の初期販売価格を引き上げるため。",
+        "新規顧客の獲得コストをゼロにするため。",
+        "導入後の活用を支援して解約率を抑え、顧客生涯価値（LTV）を最大化するため。",
+        "営業部門を廃止し、すべての商談をオンライン化するため。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "契約獲得直後は赤字になりやすいため、解約率（チャーンレート）を抑えて長期継続（LTV最大化）を図ることがカスタマーサクセス新設の目的。",
+      "explanationZh": "【考点：商业评论文章因果主旨题】最后一句直接点题：「まさにこの解約率を抑え、長期的な顧客生涯価値（LTV）を最大化するためである」。精准对应选项3。",
+      "vocabNotes": [
+        {
+          "term": "売り切り型",
+          "reading": "うりきりがた",
+          "meaning": "一次性买断销售模式"
+        },
+        {
+          "term": "死活問題",
+          "reading": "しかつもんだい",
+          "meaning": "生死攸关的问题"
+        }
+      ]
+    },
+    {
+      "id": "p3-u05",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 4,
+      "topic": "社内公募・海外トレーニー制度",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "notice",
+        "title": "2026年度 海外トレーニー制度 募集要項（抜粋）",
+        "content": "次世代グローバルリーダー育成を目的とした「海外トレーニー制度」の応募を受け付けます。選抜された社員は、欧州または東南アジアの現地法人へ1年間派遣され、現地業務に従事します。\n\n■応募資格（以下すべてを満たすこと）\n・勤続満3年以上（2026年4月1日時点）の正社員\n・直近2年間の人事考課がいずれも標準（B評価）以上\n・TOEIC 730点以上（スコア有効期限：応募日から2年以内）\n\n■選考プロセス\n① 書類選考（上長の推薦書は不要。本人によるキャリア志望書のみ）\n② 英語面接および役員面接\n\n※なお、本制度は「自らの意思で挑戦する意欲」を重視するため、一次選考（書類）の段階では所属部署の上長への事前通知は行われません。最終合格後に人事部より所属長へ異動調整を行います。"
+      },
+      "questionText": "この海外トレーニー制度の応募・選考ルールとして正しいものはどれですか。",
+      "choices": [
+        "応募には所属上長の推薦書が必須である。",
+        "3年前に取得したTOEIC 800点のスコアを使って応募できる。",
+        "一次選考（書類）の時点では上長への事前通知はなく、最終合格後に人事部から所属長へ調整が行われる。",
+        "入社2年目の正社員でも、人事考課がA評価であれば応募できる。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "推薦書不要・一次書類段階では上長への事前通知なし（最終合格後に人事部から調整）。TOEICは2年以内有効、勤続満3年以上必須。",
+      "explanationZh": "【考点：招聘/公募简章细节排除】①推荐书不要（排除1）；②TOEIC有效期为2年内，3年前的无效（排除2）；③必须满3年工龄（排除4）；④初审阶段不通知直属上司，最终录取后由人事部协调调动（选项3）。",
+      "vocabNotes": [
+        {
+          "term": "人事考課",
+          "reading": "じんじこうか",
+          "meaning": "人事绩效考核"
+        },
+        {
+          "term": "社内公募",
+          "reading": "しゃないこうぼ",
+          "meaning": "公司内部公开招募/竞聘"
+        }
+      ]
+    },
+    {
+      "id": "p3-u06",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 5,
+      "topic": "株主向け決算ハイライト・増収減益の要因",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "article",
+        "title": "2025年3月期 連結決算概要（投資家向けサマリー）",
+        "content": "当期の連結売上高は、主力の産業用ロボット部門が北米市場を中心に好調に推移したことに加え、円安による為替換算効果も寄与し、前期比11.4%増の842億円と過去最高を更新いたしました。\n\n一方で、営業利益は前期比6.2%減の58億円にとどまりました。この「増収減益」の主因は、半導体をはじめとする重要部材の調達価格高騰が想定を上回ったこと、および次世代工場建設に伴う先行研究開発費・減価償却費が約14億円増加したことによるものです。\n\nなお、来期につきましては、今期下期から進めている製品価格へのコスト転嫁が通期で寄与する見込みであることから、売上高900億円、営業利益72億円の「増収増益」を見込んでおります。"
+      },
+      "questionText": "当期決算が「増収減益」となった理由と来期見通しについて、本文と一致するものはどれですか。",
+      "choices": [
+        "北米市場での販売不振により減益となったが、円高効果で売上は過去最高となった。",
+        "部材高騰や先行投資コスト増により当期は減益となったが、来期は価格転嫁の効果等で増収増益を見込んでいる。",
+        "次世代工場の建設を中止することで、来期の営業利益を72億円へ引き上げる計画である。",
+        "当期の売上高は前期比6.2%増、営業利益は11.4%減であった。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "当期は北米好調＋円安で売上増（+11.4%）も、部材高騰＋先行投資増で営業利益減（-6.2%）。来期は価格転嫁の通期寄与で増収増益を見込む。",
+      "explanationZh": "【考点：财报核心术语「増収減益」「価格転嫁」「先行投資」】选项1把日元贬值（円安）说反；选项3虚构了中止建厂；选项4把11.4%和6.2%张冠李戴。完全符合正文的是选项2。",
+      "vocabNotes": [
+        {
+          "term": "増収減益",
+          "reading": "ぞうしゅうげんえき",
+          "meaning": "营收增长但利润下降"
+        },
+        {
+          "term": "価格転嫁",
+          "reading": "かかくてんか",
+          "meaning": "（将成本上涨）转嫁到产品售价中"
+        },
+        {
+          "term": "減価償却費",
+          "reading": "げんかしょうきゃくひ",
+          "meaning": "折旧费"
+        }
+      ]
+    },
+    {
+      "id": "p3-u07",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 4,
+      "topic": "顧客サポート・返金および交換ポリシー",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "notice",
+        "title": "法人向けオンラインストア 返品・交換規定",
+        "content": "1. 初期不良・誤配送による返品・交換\n商品到着後14日以内にサポート窓口へご連絡いただいた場合、送料弊社負担にて速やかに良品と交換、または全額返金いたします。\n\n2. お客様都合（注文間違い・数量変更等）による返品\n商品到着後7日以内で、かつ「未開封・未使用」の場合に限り承ります。この場合の返送料および返金時の振込手数料はお客様負担となります。なお、特注品（名入れ・サイズ加工品）およびソフトウェアライセンス商品は、開封の有無にかかわらずお客様都合の返品をお受けできません。\n\n3. 領収書の再発行\n注文履歴画面よりPDF形式で何度でもダウンロード可能です（2回目以降は「再発行」の透かし文字が入ります）。"
+      },
+      "questionText": "この規定に従った場合、返品が認められるケースはどれですか。",
+      "choices": [
+        "社名入りの特注ボールペンを注文し、未開封のまま到着3日後に数量間違いに気づいて返品を申し出た。",
+        "市販のプリンタ用紙を誤って注文し、未開封のまま到着5日後に自己負担で返送する旨を申し出た。",
+        "市販のパソコン周辺機器を誤って注文し、開封して一度動作確認したうえで到着4日後に返品を申し出た。",
+        "納品された製品に初期不良があったが、忙しくて到着から20日後に初めてサポート窓口へ連絡した。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "お客様都合は「到着7日以内・未開封未使用・特注品/ソフト除外・送料手数料客負担」。すべて満たすのは選択肢2のみ。",
+      "explanationZh": "【考点：售后条款边界条件排查】①定制刻字商品即使未开封也不可退（排除1）；③已开封试用不可因客户原因退货（排除3）；④初期不良超过14天期限（排除4）。只有②常规商品+未开封+5天内+客户自付运费，完全符合规定！",
+      "vocabNotes": [
+        {
+          "term": "お客様都合",
+          "reading": "おきゃくさまつごう",
+          "meaning": "客户自身原因（买错/不需要等）"
+        },
+        {
+          "term": "透かし文字",
+          "reading": "すかしもじ",
+          "meaning": "水印文字"
+        }
+      ]
+    },
+    {
+      "id": "p3-u08",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 5,
+      "topic": "経営エッセイ・意思決定のスピードと合意形成",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "article",
+        "title": "日本企業における「全員一致」の罠と迅速な意思決定",
+        "content": "日本の伝統的な企業組織では、稟議制度に象徴されるように、関係部署すべてから満遍なく合意を取り付ける「ボトムアップ型の合意形成」が強みとされてきた。一度決定した後の現場の実行力が高いという美点がある半面、市場環境が激変する現代においては、意思決定の遅れが致命傷になりかねない。\n\n特に問題なのは、誰か一人でも反対意見を持つと計画が止まってしまう「全員一致の罠」である。リスクをゼロにしようとして修正を重ねるうちに、当初の尖った企画は角が取れ、他社と大差のない無難な商品に成り下がってしまうケースが少なくない。これからの管理職に求められるのは、全員の納得を待つことではなく、「反対意見の論点を十分に聴いたうえで、最終的に自分が責任を取って決断を下し、実行段階で修正していく」という覚悟である。"
+      },
+      "questionText": "筆者が指摘する「全員一致の罠」がもたらす弊害として、本文の内容と一致するものはどれですか。",
+      "choices": [
+        "現場の実行力が低下し、社員の離職率が上昇すること。",
+        "リスク回避のために修正を繰り返す結果、意思決定が遅れ、企画の独自性が失われて平凡なものになってしまうこと。",
+        "管理職が独断で決断を下すため、部下の意見が全く反映されなくなること。",
+        "稟議書の枚数が増え、印刷コストが大幅に膨らむこと。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "全員一致を求めてリスクをゼロにしようと修正を重ねると、意思決定が遅れるだけでなく、尖った企画が角の取れた無難な商品になってしまう。",
+      "explanationZh": "【考点：商业评论主旨与比喻理解】「尖った企画は角が取れ、他社と大差のない無難な商品に成り下がってしまう」意为原本锐利有特色的企划被磨平棱角，沦为与其他公司大同小异的平庸商品。完整对应选项2。",
+      "vocabNotes": [
+        {
+          "term": "満遍なく",
+          "reading": "まんべんなく",
+          "meaning": "全面均衡地、无一遗漏地"
+        },
+        {
+          "term": "成り下がる",
+          "reading": "なりさがる",
+          "meaning": "沦落为、降格为"
+        }
+      ]
+    },
+    {
+      "id": "p3-u09",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 5,
+      "topic": "法務・コンプライアンス研修レポート",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "notice",
+        "title": "下請法（下請代金支払遅延等防止法）遵守に関する緊急注意喚起",
+        "content": "購買・発注担当者 各位\n\n公正取引委員会の監視強化を受け、資本金規模の小さい協力会社（下請事業者）との取引における禁止行為を再確認します。発注書面には必ず「給付内容・代金額・支払期日」を明記し、受領日から起算して60日以内のあらかじめ定めた期日までに支払う義務があります。\n\n特に注意すべきは、「取引先が同意しているから問題ない」という誤解です。たとえば、下請事業者に落ち度がないにもかかわらず、発注後に一方的に代金を減額したり、協賛金の名目で金銭を提供させたりする行為は、たとえ先方が書面で承諾していたとしても下請法違反となります。コスト削減交渉を行う際は、必ず「発注前」に十分な協議のうえ合意形成を行ってください。"
+      },
+      "questionText": "この注意喚起の内容から判断して、下請法違反となる恐れがある行為はどれですか。",
+      "choices": [
+        "発注前に下請事業者と十分に協議し、双方合意のうえで次期単価を改定する。",
+        "納品受領日から45日後の支払期日に、発注書記載の全額を銀行振込する。",
+        "発注後に自社の業績悪化を理由として、下請事業者の承諾を得たうえで当初の発注金額から5%減額する。",
+        "発注時に給付内容・代金額・支払期日を明記した電子発注書を交付する。"
+      ],
+      "correctIndex": 2,
+      "keyPointJa": "下請事業者に落ち度がないのに発注後に代金を減額する行為は、「たとえ先方の承諾があっても」下請法違反となる。",
+      "explanationZh": "【考点：日本企业采购合规必考「下請法」】正文核心警示：「たとえ先方が書面で承諾していたとしても下請法違反となります（哪怕对方书面同意，下单后在无过错情况下减额仍属违法）」。因此选项3明显违法，其他三项均合规。",
+      "vocabNotes": [
+        {
+          "term": "下請法",
+          "reading": "したうけほう",
+          "meaning": "日本《转包法》（保护中小供应商）"
+        },
+        {
+          "term": "起算して",
+          "reading": "きさんして",
+          "meaning": "从……起算"
+        }
+      ]
+    },
+    {
+      "id": "p3-u10",
+      "examSet": "mock_1",
+      "part": "reading",
+      "subsection": "p3_unified",
+      "difficulty": 5,
+      "topic": "複合メール・社内調整と顧客回答の齟齬防止",
+      "audioOnlyChoices": false,
+      "readingPassage": {
+        "format": "email",
+        "meta": {
+          "from": "開発部長・黒田",
+          "to": "営業部長・白石",
+          "subject": "Re: 大和重工様向けカスタム品 納期短縮のご相談"
+        },
+        "content": "白石部長\n\n大和重工様から「標準納期6週間のところを4週間へ短縮できないか」とのご要望がある件、製造ラインと調整しました。\n結論から申しますと、①現在進行中のC社案件の納品順序を先方合意のうえで1週間後ろ倒しし、②かつ大和重工様より今月15日正午までに最終仕様図面をご確定いただける場合に限り、4週間での納品が可能です。\n\nただし、休日出勤に伴う特急対応費として通常の15%増しのお見積りとなる点は避けられません。C社への日程調整交渉は本日中に営業側から打診いただけますでしょうか。C社の承諾が得られるまでは、大和重工様へ「4週間可能」と確約しないよう厳重にご注意ください。"
+      },
+      "questionText": "営業部（白石部長側）が、現時点で大和重工に対して取るべき対応として正しいものはどれですか。",
+      "choices": [
+        "通常価格のまま4週間で納品できると、今すぐ大和重工へ確約の連絡を入れる。",
+        "C社の承諾を待ってから、15%増しの特急費用と15日正午までの図面確定条件を添えて回答する（現時点では確約しない）。",
+        "開発部がすでにC社との調整を終えているため、大和重工へ図面提出のみ依頼する。",
+        "15%増しの費用を営業部予算で吸収し、C社へは連絡せず優先生産を指示する。"
+      ],
+      "correctIndex": 1,
+      "keyPointJa": "4週間納品には3条件（C社の合意・15日正午までの図面確定・15%増しの特急費）が必要で、C社の承諾を得るまでは絶対に確約してはならない。",
+      "explanationZh": "【考点：跨部门协同条件链条】开发部长设下严密前提：①需由营业部今天向C社沟通延期并取得同意；②在C社同意之前绝不能向大和重工承诺4周交货；③且必须满足15日中午定稿+加价15%加急费。全部精准对应选项2。",
+      "vocabNotes": [
+        {
+          "term": "確約する",
+          "reading": "かくやくする",
+          "meaning": "明确承诺、拍板保证"
+        },
+        {
+          "term": "特急対応費",
+          "reading": "とっきゅうたいおうひ",
+          "meaning": "加急处理费"
+        }
+      ]
+    }
+  ]
+}

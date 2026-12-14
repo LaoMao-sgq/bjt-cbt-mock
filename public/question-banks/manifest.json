@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "updatedAt": "2026-12-14",
+  "packs": [
+    {
+      "id": "set1-official-mock",
+      "name": "第1回 公式準拠 CBT 完全模試（80問）",
+      "nameZh": "第1套 80题全真 CBT 标准模拟卷",
+      "description": "严格对齐官方80题规格：听解25（場面5+発言10+総合10）+ 听读解25（状況5+資料10+総合10）+ 读解30（語彙10+表現10+総合10）。",
+      "examSet": "mock_1",
+      "file": "set1-official-mock.json",
+      "questionCount": 80
+    },
+    {
+      "id": "set2-official-mock",
+      "name": "第2回 公式準拠 CBT 完全模試（80問）",
+      "nameZh": "第2套 80题全真 CBT 强化模拟卷",
+      "description": "参考《公式模擬テスト》《模試と対策》《実力養成問題集》高频考点编写：奉茶礼仪、棚卸し、相見積り、気が置けない、四字熟语、交际费税前1万标准与SLA条文。",
+      "examSet": "mock_2",
+      "file": "set2-official-mock.json",
+      "questionCount": 80
+    },
+    {
+      "id": "extra-j1-challenge",
+      "name": "J1 / J1+ 高頻難点 強化バンク（40問）",
+      "nameZh": "J1 / J1+ 高频难点冲刺题库（40题）",
+      "description": "专攻二重敬语辨错、汇率对冲、合同知识产权谈判、质量召回危机公关、ESG与下请法等高阶商务考点。",
+      "examSet": "extra_bank",
+      "file": "extra-j1-challenge.json",
+      "questionCount": 40
+    }
+  ]
+}
