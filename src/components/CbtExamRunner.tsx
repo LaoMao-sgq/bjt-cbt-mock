@@ -4,16 +4,20 @@ import {
   ArrowLeft,
   ArrowRight,
   Bookmark,
+  Briefcase,
   CheckCircle2,
+  ClipboardCheck,
   Clock,
   Eye,
   EyeOff,
   Flag,
   Headphones,
   HelpCircle,
+  Layers,
   Lock,
   Play,
   ShieldAlert,
+  Timer,
   Volume2,
 } from 'lucide-react';
 import { BJT_PARTS, SUBSECTION_MAP, calculateIrtScore } from '../data/bjtMeta';
@@ -23,6 +27,7 @@ import { playCbtChime } from '../utils/soundCue';
 import { CbtAudioPlayer } from './CbtAudioPlayer';
 import { DigitalScratchpad } from './DigitalScratchpad';
 import { MaterialViewer } from './MaterialViewer';
+import { ShadowingTranscript } from './ShadowingTranscript';
 
 interface CbtExamRunnerProps {
   mode: 'full_cbt' | 'quick_cbt' | 'drill';
@@ -45,11 +50,16 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
 }) => {
   const isStrictExam = mode !== 'drill';
 
-  // Stage: onboarding (audio check) -> part_intro -> testing -> confirm_submit
-  const [stage, setStage] = useState<'onboarding' | 'part_intro' | 'testing'>(
+  // Stage: onboarding (audio check) -> part_intro -> testing -> part3_review
+  const [stage, setStage] = useState<'onboarding' | 'part_intro' | 'testing' | 'part3_review'>(
     isStrictExam ? 'onboarding' : 'testing'
   );
   const [audioCheckPlayed, setAudioCheckPlayed] = useState(false);
+
+  // Post-audio 15s urgency pacing setting in strict CBT mode
+  const [pacingMode, setPacingMode] = useState<'warn' | 'auto_next' | 'off'>('warn');
+  const [postAudioCountdown, setPostAudioCountdown] = useState<number | null>(null);
+  const [reviewFilter, setReviewFilter] = useState<'all' | 'unanswered' | 'flagged'>('all');
 
   const [currentIdx, setCurrentIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -132,10 +142,27 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [partRemainingSec]);
 
-  // Reset drill transcript visibility on question switch
+  // Reset drill transcript visibility & post-audio countdown on question switch
   useEffect(() => {
     setShowTranscriptInDrill(false);
+    setPostAudioCountdown(null);
   }, [currentIdx]);
+
+  // 15-second post-audio urgency countdown in strict CBT Part 1 & Part 2
+  useEffect(() => {
+    if (stage !== 'testing' || postAudioCountdown === null) return;
+    if (postAudioCountdown <= 0) {
+      if (isStrictExam && pacingMode === 'auto_next') {
+        handleNext();
+      }
+      return;
+    }
+    const t = window.setTimeout(() => {
+      setPostAudioCountdown((prev) => (prev !== null ? prev - 1 : null));
+    }, 1000);
+    return () => window.clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [postAudioCountdown, stage, pacingMode]);
 
   const finishExam = () => {
     const result = calculateIrtScore(questions, answers);
@@ -164,6 +191,11 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
 
   const handleNext = () => {
     if (isLastOverall) {
+      // Authentic Pearson VUE Part 3 Review Screen before final submission!
+      if (isStrictExam && currentPart === 'reading') {
+        setStage('part3_review');
+        return;
+      }
       finishExam();
       return;
     }
@@ -315,6 +347,37 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
               </div>
             </div>
 
+            {/* Optional 15s Pacing Selector */}
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2.5">
+              <div className="flex items-center gap-2 text-xs font-bold text-[#1B365D]">
+                <Timer className="h-4 w-4" />
+                <span>STEP 3：聴解・聴読解 播完后 15 秒紧迫作答节奏提醒（可选）</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                {(
+                  [
+                    { id: 'warn', label: '推荐：15秒倒计时警示', desc: '播完后提示剩余15秒，不强制切题' },
+                    { id: 'auto_next', label: '魔鬼节奏：15秒自动切题', desc: '播完15秒自动跳下一题，极限抗压' },
+                    { id: 'off', label: '关闭单题提醒', desc: '仅看部门总倒计时自由控制节奏' },
+                  ] as const
+                ).map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => setPacingMode(opt.id)}
+                    className={`rounded-lg border p-2.5 text-left transition cursor-pointer ${
+                      pacingMode === opt.id
+                        ? 'border-[#1B365D] bg-indigo-50/70 text-[#1B365D]'
+                        : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                    }`}
+                  >
+                    <div className="font-bold">{opt.label}</div>
+                    <div className="mt-0.5 text-[10.5px] opacity-80">{opt.desc}</div>
+                  </button>
+                ))}
+              </div>
+            </div>
+
             <div className="flex items-center justify-between border-t border-slate-200 pt-5">
               <div className="text-xs text-slate-500">
                 提示：考试全程无中途休息，请预留充足时间并保持安静环境。
@@ -377,6 +440,157 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
               >
                 <span>{partMeta.nameJa} を開始する</span>
                 <ArrowRight className="h-4 w-4" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // =========================================================================
+  // STAGE 2.5: Authentic Pearson VUE Part 3 Review Screen (第3部 見直し画面)
+  // =========================================================================
+  if (stage === 'part3_review') {
+    const readingIndices = questions
+      .map((q, idx) => (q.part === 'reading' ? idx : -1))
+      .filter((i) => i !== -1);
+    const unansweredList = readingIndices.filter((i) => answers[questions[i].id] === undefined);
+    const flaggedList = readingIndices.filter((i) => flagged[questions[i].id]);
+    const displayList =
+      reviewFilter === 'unanswered'
+        ? unansweredList
+        : reviewFilter === 'flagged'
+        ? flaggedList
+        : readingIndices;
+
+    return (
+      <div className="min-h-screen bg-[#EEF2F7] py-6 px-4">
+        <div className="mx-auto max-w-4xl rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
+          <div className="bg-[#1B365D] px-6 py-4 text-white flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5">
+              <ClipboardCheck className="h-5 w-5 text-sky-200" />
+              <div>
+                <div className="text-xs font-semibold text-sky-200 uppercase">
+                  Pearson VUE CBT — Item Review Screen
+                </div>
+                <h2 className="text-lg font-bold">第3部 読解テスト — 解答状況確認・見直し画面</h2>
+              </div>
+            </div>
+            <div className="flex items-center gap-2 rounded-lg bg-black/25 px-3 py-1.5 font-mono text-sm font-bold text-sky-100">
+              <Clock className="h-4 w-4" />
+              <span>残り {formatTimer(partRemainingSec)}</span>
+            </div>
+          </div>
+
+          <div className="p-6 space-y-5">
+            <div className="grid grid-cols-3 gap-3 text-center">
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
+                <div className="text-[11px] text-slate-500">解答済み</div>
+                <div className="mt-0.5 text-xl font-extrabold text-emerald-700">
+                  {readingIndices.length - unansweredList.length} / {readingIndices.length}
+                </div>
+              </div>
+              <div className="rounded-xl border border-red-200 bg-red-50/70 p-3">
+                <div className="text-[11px] text-red-700">未解答</div>
+                <div className="mt-0.5 text-xl font-extrabold text-[#C83E37]">
+                  {unansweredList.length} 問
+                </div>
+              </div>
+              <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-3">
+                <div className="text-[11px] text-amber-800">見直しフラグ</div>
+                <div className="mt-0.5 text-xl font-extrabold text-amber-700">
+                  {flaggedList.length} 問
+                </div>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex rounded-lg border border-slate-200 bg-slate-50 p-1 text-xs font-bold">
+                {(
+                  [
+                    { id: 'all', label: `すべて (${readingIndices.length})` },
+                    { id: 'unanswered', label: `未解答のみ (${unansweredList.length})` },
+                    { id: 'flagged', label: `フラグ付き (${flaggedList.length})` },
+                  ] as const
+                ).map((tab) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => setReviewFilter(tab.id)}
+                    className={`rounded-md px-3 py-1.5 transition cursor-pointer ${
+                      reviewFilter === tab.id
+                        ? 'bg-[#1B365D] text-white'
+                        : 'text-slate-600 hover:text-slate-900'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
+              <span className="text-xs text-slate-500">
+                任意の番号をクリックするとその問題へ直接ジャンプできます
+              </span>
+            </div>
+
+            {displayList.length === 0 ? (
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-8 text-center text-xs text-slate-500">
+                該当する問題はありません。
+              </div>
+            ) : (
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5 max-h-80 overflow-y-auto pr-1">
+                {displayList.map((qIdx) => {
+                  const q = questions[qIdx];
+                  const numInPart = readingIndices.indexOf(qIdx) + 1;
+                  const ans = answers[q.id];
+                  const isFlagged = Boolean(flagged[q.id]);
+                  return (
+                    <button
+                      key={q.id}
+                      type="button"
+                      onClick={() => {
+                        setCurrentIdx(qIdx);
+                        setStage('testing');
+                      }}
+                      className={`rounded-xl border p-3 text-left transition hover:shadow-xs cursor-pointer ${
+                        ans === undefined
+                          ? 'border-red-300 bg-red-50/50 hover:bg-red-50'
+                          : 'border-slate-200 bg-white hover:border-[#1B365D]'
+                      }`}
+                    >
+                      <div className="flex items-center justify-between text-xs font-bold">
+                        <span className="text-[#1B365D]">第 {numInPart} 問</span>
+                        {isFlagged && <Flag className="h-3.5 w-3.5 fill-amber-500 text-amber-600" />}
+                      </div>
+                      <div className="mt-1 text-[11px] font-semibold">
+                        {ans !== undefined ? (
+                          <span className="text-emerald-700">解答済（選択肢 {ans + 1}）</span>
+                        ) : (
+                          <span className="text-[#C83E37]">未解答</span>
+                        )}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-4">
+              <button
+                type="button"
+                onClick={() => setStage('testing')}
+                className="flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              >
+                <ArrowLeft className="h-4 w-4" />
+                <span>問題画面へ戻る</span>
+              </button>
+              <button
+                type="button"
+                onClick={finishExam}
+                className="flex items-center gap-2 rounded-xl bg-[#C83E37] px-6 py-3 text-sm font-bold text-white shadow-md hover:bg-[#AD322C] cursor-pointer"
+              >
+                <CheckCircle2 className="h-4 w-4" />
+                <span>試験を終了して最終提出する（交卷出分）</span>
               </button>
             </div>
           </div>
@@ -516,6 +730,31 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
               </div>
             </div>
 
+            {/* 2-Question Audio Group Banner (連問) */}
+            {currentQuestion.audioGroupLabel && (
+              <div className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-2.5 flex items-center gap-2 text-xs font-bold text-amber-950">
+                <Layers className="h-4 w-4 text-amber-700 shrink-0" />
+                <span>{currentQuestion.audioGroupLabel}</span>
+              </div>
+            )}
+
+            {/* Workplace Scene Cue Card for p1_spoken (発言聴解) */}
+            {currentQuestion.subsection === 'p1_spoken' && !currentQuestion.material && (
+              <div className="rounded-xl border border-indigo-200/80 bg-gradient-to-r from-indigo-50/70 via-white to-slate-50 px-4 py-3 flex items-center gap-3">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1B365D]/10 text-[#1B365D]">
+                  <Briefcase className="h-4 w-4" />
+                </div>
+                <div className="text-xs">
+                  <div className="font-bold text-[#1B365D]">
+                    {currentQuestion.spokenSceneCue ?? `発言聴解シーン：${currentQuestion.topic}`}
+                  </div>
+                  <div className="text-[11px] text-slate-500">
+                    画面に選択肢の文字は出ません。発言の意図・敬語の主語・最適な応答を耳で聴き取ってください。
+                  </div>
+                </div>
+              </div>
+            )}
+
             {/* Audio Player (Part 1 & Part 2) */}
             {(currentQuestion.audioUrl || currentQuestion.audioScript) && (
               <CbtAudioPlayer
@@ -524,6 +763,11 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                 audioScript={currentQuestion.audioScript}
                 strictExam={isStrictExam}
                 preReadSeconds={currentQuestion.preReadSeconds}
+                onAudioFinished={() => {
+                  if (isStrictExam && pacingMode !== 'off' && !partMeta.canGoBack) {
+                    setPostAudioCountdown(15);
+                  }
+                }}
               />
             )}
 
@@ -686,23 +930,9 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                     </div>
                   </div>
 
-                  {/* Audio Script in Drill Mode */}
+                  {/* Audio Script in Drill Mode with Click-to-Play Shadowing */}
                   {(showTranscriptInDrill || isDrillRevealed) && currentQuestion.audioScript && (
-                    <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2">
-                      <div className="text-xs font-bold text-[#1B365D]">
-                        音声スクリプト（听力原文）
-                      </div>
-                      <div className="space-y-1.5 text-xs leading-relaxed text-slate-800">
-                        {currentQuestion.audioScript.map((turn, tIdx) => (
-                          <div key={tIdx} className="flex gap-2">
-                            <span className="font-bold text-slate-500 shrink-0 min-w-[78px]">
-                              {turn.speakerLabel}：
-                            </span>
-                            <span>{turn.text}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
+                    <ShadowingTranscript turns={currentQuestion.audioScript} />
                   )}
 
                   {/* Detailed Explanation in Drill Mode */}
@@ -763,26 +993,44 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                 )}
               </div>
 
-              <button
-                type="button"
-                onClick={handleNext}
-                className={`flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-bold text-white shadow-sm transition cursor-pointer ${
-                  isLastOverall
-                    ? 'bg-[#C83E37] hover:bg-[#AD322C]'
-                    : 'bg-[#1B365D] hover:bg-[#132846]'
-                }`}
-              >
-                <span>
-                  {isLastOverall
-                    ? isStrictExam
-                      ? '試験を終了して採点する（交卷出分）'
-                      : '終了して結果を見る'
-                    : isStrictExam && isLastInPart
-                    ? '次のパートへ進む'
-                    : '次の問題へ（Next）'}
-                </span>
-                <ArrowRight className="h-4 w-4" />
-              </button>
+              <div className="flex items-center gap-3">
+                {postAudioCountdown !== null && isStrictExam && !partMeta.canGoBack && (
+                  <span
+                    className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-mono font-bold ${
+                      postAudioCountdown <= 5
+                        ? 'bg-red-100 text-[#C83E37] animate-pulse'
+                        : 'bg-amber-100 text-amber-900'
+                    }`}
+                  >
+                    <Timer className="h-3.5 w-3.5" />
+                    {postAudioCountdown > 0
+                      ? `解答目安 ${postAudioCountdown}s`
+                      : '目安時間超過'}
+                  </span>
+                )}
+                <button
+                  type="button"
+                  onClick={handleNext}
+                  className={`flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-bold text-white shadow-sm transition cursor-pointer ${
+                    isLastOverall
+                      ? 'bg-[#C83E37] hover:bg-[#AD322C]'
+                      : 'bg-[#1B365D] hover:bg-[#132846]'
+                  }`}
+                >
+                  <span>
+                    {isLastOverall
+                      ? isStrictExam && currentPart === 'reading'
+                        ? '確認・見直し画面へ（Review Screen）'
+                        : isStrictExam
+                        ? '試験を終了して採点する（交卷出分）'
+                        : '終了して結果を見る'
+                      : isStrictExam && isLastInPart
+                      ? '次のパートへ進む'
+                      : '次の問題へ（Next）'}
+                  </span>
+                  <ArrowRight className="h-4 w-4" />
+                </button>
+              </div>
             </div>
           </div>
 

@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "updatedAt": "2026-12-14",
+  "version": "3.0.0",
+  "updatedAt": "2026-12-15",
   "packs": [
     {
       "id": "set1-official-mock",
@@ -18,6 +18,15 @@
       "description": "参考《公式模擬テスト》《模試と対策》《実力養成問題集》高频考点编写：奉茶礼仪、棚卸し、相見積り、気が置けない、四字熟语、交际费税前1万标准与SLA条文。",
       "examSet": "mock_2",
       "file": "set2-official-mock.json",
+      "questionCount": 80
+    },
+    {
+      "id": "set3-official-mock",
+      "name": "第3回 公式準拠 CBT 完全模試（80問・連問＆数値強化）",
+      "nameZh": "第3套 80题全真 CBT 实战卷（含连问 & 数字/金额专练）",
+      "description": "新增真实 BJT「一对话连考两题（連問）」题组、电话号码/分机/营业日/税额/盈亏平衡点数值陷阱、インボイス制度、該非判定、PBR改革与生成式AI社内合规等最新商务考点。",
+      "examSet": "mock_3",
+      "file": "set3-official-mock.json",
       "questionCount": 80
     },
     {

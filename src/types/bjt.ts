@@ -116,6 +116,10 @@ export interface BjtQuestion {
   difficulty: 1 | 2 | 3 | 4 | 5;
   /** Business topic tag for analytics */
   topic: string;
+  /** Optional workplace scene banner cue for p1_spoken questions */
+  spokenSceneCue?: string;
+  /** Optional label for 2-question audio groups (連問) */
+  audioGroupLabel?: string;
   /** Whether choices are AUDIO-ONLY in authentic Exam Mode (true for all Part 1!) */
   audioOnlyChoices: boolean;
   /** Pre-read seconds before audio plays in Exam Mode (e.g. 8-15s for Part 2 visuals) */
@@ -195,4 +199,20 @@ export interface QuestionBankFile {
   pack: BankPackMeta;
   questions: BjtQuestion[];
 }
+
+export type FlashcardCategory = 'keigo_subject' | 'business_vocab' | 'idiom_refusal' | 'chart_finance';
+
+export interface KeigoFlashcard {
+  id: string;
+  category: FlashcardCategory;
+  term: string;
+  reading: string;
+  meaningZh: string;
+  /** For keigo_subject quiz: 'self' (己方/谦让) | 'other' (对方/尊敬) | 'neutral' (丁重/商务表达) */
+  actorSide?: 'self' | 'other' | 'neutral';
+  trapNoteZh: string;
+  exampleJa: string;
+  exampleZh: string;
+}
+
 

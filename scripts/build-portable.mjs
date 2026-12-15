@@ -27,6 +27,10 @@ const embeddedBanks = manifest.packs.map((pack) => {
 
 const totalQs = embeddedBanks.reduce((sum, b) => sum + b.questions.length, 0);
 const safeBanksJson = JSON.stringify(embeddedBanks).replace(/<\/script/gi, '<\\/script');
+const flashcardsPath = path.join(banksDir, 'keigo-flashcards.json');
+const safeFlashcardsJson = fs.existsSync(flashcardsPath)
+  ? fs.readFileSync(flashcardsPath, 'utf-8').replace(/<\/script/gi, '<\\/script')
+  : '[]';
 
 // 3. Assemble ONE completely self-contained HTML file (works offline on Android/iOS/PC via file://)
 const html = `<!doctype html>
@@ -42,6 +46,7 @@ const html = `<!doctype html>
     <script>
       window.__BJT_PORTABLE_MODE__ = true;
       window.__BJT_EMBEDDED_BANKS__ = ${safeBanksJson};
+      window.__BJT_EMBEDDED_FLASHCARDS__ = ${safeFlashcardsJson};
     </script>
     <script>${js}</script>
   </body>

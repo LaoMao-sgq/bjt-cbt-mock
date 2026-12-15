@@ -19,6 +19,7 @@ import {
   Trash2,
   Upload,
   Volume2,
+  Zap,
 } from 'lucide-react';
 import { BJT_PARTS, BJT_SUBSECTIONS, SUBSECTION_MAP, getBjtLevel } from './data/bjtMeta';
 import type { BankPackMeta, BjtPart, BjtQuestion, BjtSubsection, ExamAttemptRecord } from './types/bjt';
@@ -47,8 +48,9 @@ import {
 import { BjtExamGuide } from './components/BjtExamGuide';
 import { CbtExamRunner } from './components/CbtExamRunner';
 import { ExamResultReport } from './components/ExamResultReport';
+import { KeigoFlashcards } from './components/KeigoFlashcards';
 
-type MainTab = 'exams' | 'drills' | 'banks' | 'guide' | 'review';
+type MainTab = 'exams' | 'drills' | 'flashcards' | 'banks' | 'guide' | 'review';
 
 interface ActiveSession {
   mode: 'full_cbt' | 'quick_cbt' | 'drill';
@@ -210,6 +212,7 @@ export function App() {
   const portable = isPortableMode();
   const mock1Qs = getQuestionsByExamSet(questions, 'mock_1');
   const mock2Qs = getQuestionsByExamSet(questions, 'mock_2');
+  const mock3Qs = getQuestionsByExamSet(questions, 'mock_3');
   const extraQs = getQuestionsByExamSet(questions, 'extra_bank');
 
   return (
@@ -241,9 +244,10 @@ export function App() {
               [
                 { id: 'exams', label: '全真 CBT 模考', icon: Play },
                 { id: 'drills', label: '九大题型专项', icon: Headphones },
+                { id: 'flashcards', label: '敬语闪卡', icon: Zap },
                 { id: 'banks', label: `题库文件 (${packs.length})`, icon: Database },
                 { id: 'guide', label: '考情攻略', icon: BookOpen },
-                { id: 'review', label: `错题与记录 (${mistakeIds.length})`, icon: BookMarked },
+                { id: 'review', label: `错题 (${mistakeIds.length})`, icon: BookMarked },
               ] as const
             ).map((item) => {
               const Icon = item.icon;
@@ -252,7 +256,7 @@ export function App() {
                   key={item.id}
                   type="button"
                   onClick={() => setActiveTab(item.id)}
-                  className={`flex items-center gap-1.5 rounded-lg px-3 py-2 transition cursor-pointer ${
+                  className={`flex items-center gap-1.5 rounded-lg px-2.5 py-2 transition cursor-pointer ${
                     activeTab === item.id
                       ? 'bg-[#1B365D] text-white shadow-xs'
                       : 'text-slate-600 hover:text-slate-900'
@@ -271,9 +275,10 @@ export function App() {
           {(
             [
               { id: 'exams', label: '全真模考' },
-              { id: 'drills', label: '专项训练' },
+              { id: 'drills', label: '专项' },
+              { id: 'flashcards', label: '敬语闪卡' },
               { id: 'banks', label: `题库(${packs.length})` },
-              { id: 'guide', label: '考情攻略' },
+              { id: 'guide', label: '攻略' },
               { id: 'review', label: `错题(${mistakeIds.length})` },
             ] as const
           ).map((item) => (
@@ -326,8 +331,8 @@ export function App() {
                         用真实 CBT 机考标准 + 本地 {bankStats.total} 题大题库备战 BJT
                       </h1>
                       <p className="text-xs sm:text-sm leading-relaxed text-slate-200 max-w-2xl">
-                        内置 <strong>2 套完整 80 题官方规格模拟卷</strong> +{' '}
-                        <strong>40 题 J1/J1+ 难点强化库</strong>，并支持<strong>全库随机 80 题 IRT 抽题模考</strong>（还原真实机考从大题库随机组卷机制）。所有题目均存于本地 JSON 题库文件，支持自由扩充与导入导出。
+                        内置 <strong>3 套完整 80 题官方规格模拟卷</strong> +{' '}
+                        <strong>40 题 J1/J1+ 难点强化库</strong>（共 {bankStats.total} 题），支持<strong>全库随机 80 题 IRT 组卷</strong>、<strong>一对话连考两题</strong>、<strong>第3部复查总览页</strong>、<strong>逐句点读精听</strong>与<strong>听觉敬语闪卡</strong>。
                       </p>
                     </div>
 
@@ -362,21 +367,21 @@ export function App() {
                   </div>
                 </section>
 
-                {/* Primary Mock Exam Cards */}
-                <section className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                {/* Primary Mock Exam Cards (3 Full 80-Q Official-Spec Exams) */}
+                <section className="grid grid-cols-1 md:grid-cols-3 gap-5">
                   {/* Mock Set 1 */}
-                  <div className="flex flex-col justify-between rounded-2xl border-2 border-[#1B365D] bg-white p-6 shadow-md">
+                  <div className="flex flex-col justify-between rounded-2xl border-2 border-[#1B365D] bg-white p-5 shadow-md">
                     <div className="space-y-2.5">
-                      <div className="flex items-center justify-between">
+                      <div className="flex items-center justify-between gap-2">
                         <span className="rounded-full bg-[#1B365D] px-2.5 py-0.5 text-[11px] font-bold text-white">
-                          官方规格 · 第 1 套完整卷
+                          第 1 套完整卷
                         </span>
                         <span className="flex items-center gap-1 text-xs font-semibold text-slate-500">
-                          <Clock className="h-3.5 w-3.5" /> 105 分钟 · {mock1Qs.length} 問
+                          <Clock className="h-3.5 w-3.5" /> {mock1Qs.length} 問
                         </span>
                       </div>
-                      <h2 className="text-lg font-extrabold text-slate-900">
-                        第1回 全真 CBT 完整模拟考（80 問）
+                      <h2 className="text-base font-extrabold text-slate-900">
+                        第1回 全真 CBT 标准卷（80 問）
                       </h2>
                       <p className="text-xs leading-relaxed text-slate-600">
                         名片礼仪、电话内外有别、客诉初动、四半期売上グラフ、报销规程、与信管理、下请法与禀议审批等核心职场必考场景。
@@ -387,29 +392,29 @@ export function App() {
                       onClick={() =>
                         launchSession('full_cbt', '第1回 全真 CBT 模拟考试（80問）', mock1Qs)
                       }
-                      className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B365D] py-3 text-sm font-bold text-white shadow hover:bg-[#132846] transition cursor-pointer"
+                      className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B365D] py-2.5 text-xs font-bold text-white shadow hover:bg-[#132846] transition cursor-pointer"
                     >
-                      <Play className="h-4 w-4 fill-current" />
-                      <span>开始第 1 套 80 题全真 CBT</span>
+                      <Play className="h-3.5 w-3.5 fill-current" />
+                      <span>开始第 1 套 80 题 CBT</span>
                     </button>
                   </div>
 
                   {/* Mock Set 2 */}
-                  <div className="flex flex-col justify-between rounded-2xl border-2 border-[#0F766E] bg-white p-6 shadow-md">
+                  <div className="flex flex-col justify-between rounded-2xl border-2 border-[#0F766E] bg-white p-5 shadow-md">
                     <div className="space-y-2.5">
-                      <div className="flex items-center justify-between">
+                      <div className="flex items-center justify-between gap-2">
                         <span className="rounded-full bg-[#0F766E] px-2.5 py-0.5 text-[11px] font-bold text-white">
-                          新增 · 第 2 套完整卷
+                          第 2 套完整卷
                         </span>
                         <span className="flex items-center gap-1 text-xs font-semibold text-slate-500">
-                          <Clock className="h-3.5 w-3.5" /> 105 分钟 · {mock2Qs.length} 問
+                          <Clock className="h-3.5 w-3.5" /> {mock2Qs.length} 問
                         </span>
                       </div>
-                      <h2 className="text-lg font-extrabold text-slate-900">
-                        第2回 全真 CBT 强化模拟考（80 問）
+                      <h2 className="text-base font-extrabold text-slate-900">
+                        第2回 全真 CBT 强化卷（80 問）
                       </h2>
                       <p className="text-xs leading-relaxed text-slate-600">
-                        参考《公式模擬テスト》《模試と対策》高频考点：奉茶伴手礼、気が置けない、相見積り、棚卸し、折线图逆转、交际费税前1万、SLA与海外PMI。
+                        参考《公式模擬テスト》《模試と対策》高频考点：奉茶伴手礼、気が置けない、相見積り、棚卸し、折线图逆转、交际费税前1万与SLA。
                       </p>
                     </div>
                     <button
@@ -417,10 +422,40 @@ export function App() {
                       onClick={() =>
                         launchSession('full_cbt', '第2回 全真 CBT 强化模拟考（80問）', mock2Qs)
                       }
-                      className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0F766E] py-3 text-sm font-bold text-white shadow hover:bg-[#0D625B] transition cursor-pointer"
+                      className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0F766E] py-2.5 text-xs font-bold text-white shadow hover:bg-[#0D625B] transition cursor-pointer"
                     >
-                      <Play className="h-4 w-4 fill-current" />
-                      <span>开始第 2 套 80 题全真 CBT</span>
+                      <Play className="h-3.5 w-3.5 fill-current" />
+                      <span>开始第 2 套 80 题 CBT</span>
+                    </button>
+                  </div>
+
+                  {/* Mock Set 3 */}
+                  <div className="flex flex-col justify-between rounded-2xl border-2 border-[#C83E37] bg-white p-5 shadow-md">
+                    <div className="space-y-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="rounded-full bg-[#C83E37] px-2.5 py-0.5 text-[11px] font-bold text-white">
+                          NEW · 第 3 套实战卷
+                        </span>
+                        <span className="flex items-center gap-1 text-xs font-semibold text-slate-500">
+                          <Clock className="h-3.5 w-3.5" /> {mock3Qs.length} 問
+                        </span>
+                      </div>
+                      <h2 className="text-base font-extrabold text-slate-900">
+                        第3回 连问 & 数值专练卷（80 問）
+                      </h2>
+                      <p className="text-xs leading-relaxed text-slate-600">
+                        新增真实 BJT「一对话连考两题（連問）」、电话分机/营业日/税额/盈亏平衡点数值陷阱、发票制度、該非判定、PBR与生成式AI规范。
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        launchSession('full_cbt', '第3回 连问&数值专练 CBT（80問）', mock3Qs)
+                      }
+                      className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#C83E37] py-2.5 text-xs font-bold text-white shadow hover:bg-[#AD322C] transition cursor-pointer"
+                    >
+                      <Play className="h-3.5 w-3.5 fill-current" />
+                      <span>开始第 3 套 80 题 CBT</span>
                     </button>
                   </div>
                 </section>
@@ -682,6 +717,11 @@ export function App() {
                 </div>
               </section>
             )}
+
+            {/* =============================================================== */}
+            {/* TAB 2.5: AUDITORY KEIGO & BUSINESS FLASHCARDS */}
+            {/* =============================================================== */}
+            {activeTab === 'flashcards' && <KeigoFlashcards />}
 
             {/* =============================================================== */}
             {/* TAB 3: LOCAL JSON QUESTION BANK MANAGER */}

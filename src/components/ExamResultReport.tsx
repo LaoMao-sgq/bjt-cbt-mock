@@ -14,6 +14,7 @@ import { BJT_LEVELS, BJT_PARTS, SUBSECTION_MAP, getBjtLevel } from '../data/bjtM
 import type { BjtPart, BjtQuestion, BjtSubsection, ExamAttemptRecord } from '../types/bjt';
 import { CbtAudioPlayer } from './CbtAudioPlayer';
 import { MaterialViewer } from './MaterialViewer';
+import { ShadowingTranscript } from './ShadowingTranscript';
 
 interface ExamResultReportProps {
   record: ExamAttemptRecord;
@@ -400,22 +401,8 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
                           })}
                         </div>
 
-                        {/* Transcript */}
-                        {q.audioScript && (
-                          <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-1.5">
-                            <div className="text-xs font-bold text-[#1B365D]">
-                              音声スクリプト（完整对话脚本）
-                            </div>
-                            {q.audioScript.map((t, idx) => (
-                              <div key={idx} className="flex gap-2 text-xs leading-relaxed text-slate-800">
-                                <span className="font-bold text-slate-500 shrink-0 min-w-[78px]">
-                                  {t.speakerLabel}：
-                                </span>
-                                <span>{t.text}</span>
-                              </div>
-                            ))}
-                          </div>
-                        )}
+                        {/* Transcript with Click-to-Play Sentence Shadowing */}
+                        {q.audioScript && <ShadowingTranscript turns={q.audioScript} />}
 
                         {/* Explanation & Vocab */}
                         <div className="rounded-xl border border-indigo-200 bg-indigo-50/40 p-4 space-y-2">
