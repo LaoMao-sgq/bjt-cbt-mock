@@ -162,6 +162,33 @@ export interface SubsectionMeta {
   cbtRuleNote: string;
 }
 
+export interface IrtTierStat {
+  correct: number;
+  total: number;
+  rate: number; // 0..100
+}
+
+export interface IrtDiagnostics {
+  model: '3PL-EAP';
+  theta: number;
+  seTheta: number;
+  scoreMargin: number;
+  personFitLz: number;
+  tiers: {
+    foundation: IrtTierStat; // difficulty 1-3
+    core: IrtTierStat;       // difficulty 4
+    challenge: IrtTierStat;  // difficulty 5
+  };
+  pattern: 'solid_progression' | 'guessing_discount' | 'foundation_gap' | 'balanced';
+  headlineZh: string;
+  summaryZh: string;
+}
+
+export interface PartRankInfo {
+  rank: 1 | 2 | 3 | 4 | 5 | 6 | 7;
+  theta: number;
+}
+
 export interface ExamAttemptRecord {
   id: string;
   timestamp: number;
@@ -174,6 +201,8 @@ export interface ExamAttemptRecord {
   durationSeconds: number;
   partScores: Record<BjtPart, { correct: number; total: number }>;
   subsectionScores: Partial<Record<BjtSubsection, { correct: number; total: number }>>;
+  partRanks?: Partial<Record<BjtPart, PartRankInfo>>;
+  irtDiagnostics?: IrtDiagnostics;
   answers: Record<string, number>; // questionId -> chosenIndex (-1 if unanswered)
   questionIds: string[];
 }

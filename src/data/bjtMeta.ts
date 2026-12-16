@@ -1,4 +1,12 @@
-import type { BjtPart, BjtQuestion, BjtSubsection, SubsectionMeta } from '../types/bjt';
+import type {
+  BjtPart,
+  BjtQuestion,
+  BjtSubsection,
+  IrtDiagnostics,
+  IrtTierStat,
+  PartRankInfo,
+  SubsectionMeta,
+} from '../types/bjt';
 
 export const BJT_PARTS: Record<
   BjtPart,
@@ -227,9 +235,154 @@ export function getBjtLevel(score: number): BjtLevelInfo {
 }
 
 /**
- * Simulated IRT (Item Response Theory) 0–800 score calculation.
- * Weights harder questions (difficulty 1..5) higher and maps weighted theta onto
- * a realistic BJT scaled score distribution (0–800) with guessing-floor calibration.
+ * 3-Parameter Logistic (3PL) IRT item parameters calibrated by BJT difficulty band (1..5).
+ *   a: discrimination parameter
+ *   b: item difficulty on standard latent ability scale (theta)
+ *   c: pseudo-guessing floor for 4-choice items (~0.25)
+ */
+const IRT_3PL_PARAMS: Record<1 | 2 | 3 | 4 | 5, { a: number; b: number; c: number }> = {
+  1: { a: 0.95, b: -1.8, c: 0.22 },
+  2: { a: 1.05, b: -1.1, c: 0.23 },
+  3: { a: 1.15, b: -0.35, c: 0.24 },
+  4: { a: 1.3, b: 0.45, c: 0.25 },
+  5: { a: 1.45, b: 1.35, c: 0.25 },
+};
+
+const IRT_SCALING_D = 1.702;
+
+function get3plProb(theta: number, difficulty: 1 | 2 | 3 | 4 | 5): number {
+  const { a, b, c } = IRT_3PL_PARAMS[difficulty] ?? IRT_3PL_PARAMS[3];
+  const z = Math.max(-30, Math.min(30, IRT_SCALING_D * a * (theta - b)));
+  return c + (1 - c) / (1 + Math.exp(-z));
+}
+
+/**
+ * Expected A Posteriori (EAP) estimation of latent ability theta under the 3PL IRT model
+ * using 121-point quadrature over [-3.6, +3.6] with N(0, 1.35^2) prior.
+ */
+function estimateThetaEap(
+  questions: BjtQuestion[],
+  answers: Record<string, number>,
+  priorSd = 1.35
+): { theta: number; seTheta: number } {
+  if (questions.length === 0) {
+    return { theta: 0, seTheta: priorSd };
+  }
+
+  const gridCount = 121;
+  const minTheta = -3.6;
+  const maxTheta = 3.6;
+  const step = (maxTheta - minTheta) / (gridCount - 1);
+
+  const logPost = new Float64Array(gridCount);
+  let maxLogPost = -Infinity;
+
+  for (let i = 0; i < gridCount; i++) {
+    const theta = minTheta + i * step;
+    let lp = -0.5 * (theta / priorSd) * (theta / priorSd);
+
+    for (let j = 0; j < questions.length; j++) {
+      const q = questions[j];
+      const p = get3plProb(theta, q.difficulty);
+      const isRight = answers[q.id] === q.correctIndex;
+      lp += isRight ? Math.log(p) : Math.log(1 - p);
+    }
+
+    logPost[i] = lp;
+    if (lp > maxLogPost) {
+      maxLogPost = lp;
+    }
+  }
+
+  let sumW = 0;
+  let sumT = 0;
+  let sumT2 = 0;
+
+  for (let i = 0; i < gridCount; i++) {
+    const theta = minTheta + i * step;
+    const w = Math.exp(logPost[i] - maxLogPost);
+    sumW += w;
+    sumT += w * theta;
+    sumT2 += w * theta * theta;
+  }
+
+  const mean = sumW > 0 ? sumT / sumW : 0;
+  const variance = sumW > 0 ? Math.max(0.01, sumT2 / sumW - mean * mean) : priorSd * priorSd;
+
+  return {
+    theta: mean,
+    seTheta: Math.sqrt(variance),
+  };
+}
+
+/**
+ * Drasgow standardized log-likelihood person-fit index (l_z).
+ * Strongly negative values (< -1.35) signal inconsistent responses (e.g., missing easy items while guessing hard ones).
+ */
+function computePersonFitLz(
+  questions: BjtQuestion[],
+  answers: Record<string, number>,
+  theta: number
+): number {
+  if (questions.length < 5) return 0;
+
+  let obsLogLik = 0;
+  let expLogLik = 0;
+  let varLogLik = 0;
+
+  for (const q of questions) {
+    const p = Math.min(0.9999, Math.max(0.0001, get3plProb(theta, q.difficulty)));
+    const qProb = 1 - p;
+    const u = answers[q.id] === q.correctIndex ? 1 : 0;
+
+    obsLogLik += u * Math.log(p) + (1 - u) * Math.log(qProb);
+    expLogLik += p * Math.log(p) + qProb * Math.log(qProb);
+
+    const logit = Math.log(p / qProb);
+    varLogLik += p * qProb * logit * logit;
+  }
+
+  if (varLogLik <= 1e-6) return 0;
+  return (obsLogLik - expLogLik) / Math.sqrt(varLogLik);
+}
+
+function thetaToBjtScore(theta: number, correctCount: number, total: number): number {
+  if (total === 0 || correctCount === 0) return 0;
+  if (correctCount === total && total >= 20) return 800;
+  // Anchored so theta = 0 -> 420 (J2 boundary), theta = +0.55 -> ~497 (above 480 HSP line),
+  // theta = +1.0 -> ~560 (J1), theta = +1.5 -> ~630 (J1+), pure 25% guessing -> ~140 (J5).
+  const scaled = Math.round(420 + theta * 140);
+  return Math.max(0, Math.min(800, scaled));
+}
+
+function thetaToPartRank(
+  theta: number,
+  correctCount: number,
+  total: number
+): 1 | 2 | 3 | 4 | 5 | 6 | 7 {
+  if (total === 0 || correctCount === 0) return 1;
+  if (correctCount === total && total >= 5) return 7;
+  if (theta >= 1.35) return 7;
+  if (theta >= 0.8) return 6;
+  if (theta >= 0.25) return 5;
+  if (theta >= -0.3) return 4;
+  if (theta >= -0.85) return 3;
+  if (theta >= -1.4) return 2;
+  return 1;
+}
+
+function makeTierStat(correct: number, total: number): IrtTierStat {
+  return {
+    correct,
+    total,
+    rate: total > 0 ? Math.round((correct / total) * 100) : 0,
+  };
+}
+
+/**
+ * 3PL IRT (Item Response Theory) EAP 0–800 score calculation.
+ * Estimates latent ability theta using 3PL logistic probabilities (with c ≈ 0.25 guessing floor),
+ * computes official-style 1–7 part ability ranks (部門別ランク), and generates response-pattern diagnostics.
  */
 export function calculateIrtScore(
   questions: BjtQuestion[],
@@ -240,66 +393,131 @@ export function calculateIrtScore(
   correctCount: number;
   partScores: Record<BjtPart, { correct: number; total: number }>;
   subsectionScores: Partial<Record<BjtSubsection, { correct: number; total: number }>>;
+  partRanks: Partial<Record<BjtPart, PartRankInfo>>;
+  irtDiagnostics: IrtDiagnostics;
 } {
   const partScores: Record<BjtPart, { correct: number; total: number }> = {
     listening: { correct: 0, total: 0 },
     listening_reading: { correct: 0, total: 0 },
     reading: { correct: 0, total: 0 },
   };
+  const partQuestions: Record<BjtPart, BjtQuestion[]> = {
+    listening: [],
+    listening_reading: [],
+    reading: [],
+  };
   const subsectionScores: Partial<Record<BjtSubsection, { correct: number; total: number }>> = {};
 
-  let weightedEarned = 0;
-  let weightedTotal = 0;
   let correctCount = 0;
+  let fCorrect = 0;
+  let fTotal = 0;
+  let cCorrect = 0;
+  let cTotal = 0;
+  let hCorrect = 0;
+  let hTotal = 0;
 
   for (const q of questions) {
-    const weight = 0.75 + q.difficulty * 0.28; // difficulty 1 -> 1.03, 5 -> 2.15
-    weightedTotal += weight;
     partScores[q.part].total += 1;
+    partQuestions[q.part].push(q);
     if (!subsectionScores[q.subsection]) {
       subsectionScores[q.subsection] = { correct: 0, total: 0 };
     }
     subsectionScores[q.subsection]!.total += 1;
 
-    const chosen = answers[q.id];
-    if (chosen === q.correctIndex) {
+    const isRight = answers[q.id] === q.correctIndex;
+    if (isRight) {
       correctCount += 1;
-      weightedEarned += weight;
       partScores[q.part].correct += 1;
       subsectionScores[q.subsection]!.correct += 1;
     }
-  }
 
-  const ratio = weightedTotal > 0 ? weightedEarned / weightedTotal : 0;
-  // Realistic BJT IRT curve:
-  // ~25% random guessing -> ~160 pts (J5)
-  // ~50% -> ~360 pts (J3)
-  // ~65% -> ~465 pts (J2)
-  // ~75% -> ~540 pts (J1)
-  // ~88% -> ~645 pts (J1+)
-  // 100% -> 800 pts
-  let scaled: number;
-  if (ratio <= 0) {
-    scaled = 0;
-  } else if (ratio >= 0.999) {
-    scaled = 800;
-  } else {
-    // Smooth logistic-blended curve anchored to BJT score bands
-    const adjusted = Math.pow(ratio, 0.92);
-    scaled = Math.round(adjusted * 790);
-    if (ratio > 0.85) {
-      scaled = Math.round(620 + ((ratio - 0.85) / 0.15) * 180);
-    } else if (ratio > 0.65) {
-      scaled = Math.round(460 + ((ratio - 0.65) / 0.2) * 160);
-    } else if (ratio > 0.45) {
-      scaled = Math.round(320 + ((ratio - 0.45) / 0.2) * 140);
+    if (q.difficulty <= 3) {
+      fTotal += 1;
+      if (isRight) fCorrect += 1;
+    } else if (q.difficulty === 4) {
+      cTotal += 1;
+      if (isRight) cCorrect += 1;
     } else {
-      scaled = Math.round((ratio / 0.45) * 320);
+      hTotal += 1;
+      if (isRight) hCorrect += 1;
     }
   }
 
-  const irtScore = Math.max(0, Math.min(800, scaled));
+  // Overall 3PL EAP estimation
+  const { theta, seTheta } = estimateThetaEap(questions, answers);
+  const irtScore = thetaToBjtScore(theta, correctCount, questions.length);
   const level = getBjtLevel(irtScore).level;
+  const personFitLz = computePersonFitLz(questions, answers, theta);
+
+  // Per-part 3PL EAP -> Official-style 1..7 Part Ability Ranks (部門別ランク)
+  const partRanks: Partial<Record<BjtPart, PartRankInfo>> = {};
+  for (const p of ['listening', 'listening_reading', 'reading'] as BjtPart[]) {
+    const pQs = partQuestions[p];
+    if (pQs.length > 0) {
+      const pEst = estimateThetaEap(pQs, answers);
+      partRanks[p] = {
+        rank: thetaToPartRank(pEst.theta, partScores[p].correct, pQs.length),
+        theta: Number(pEst.theta.toFixed(2)),
+      };
+    }
+  }
+
+  const tiers = {
+    foundation: makeTierStat(fCorrect, fTotal),
+    core: makeTierStat(cCorrect, cTotal),
+    challenge: makeTierStat(hCorrect, hTotal),
+  };
+
+  // Classify response pattern for actionable BJT strategy feedback
+  const isGuessingDiscount =
+    fTotal >= 3 &&
+    hTotal >= 2 &&
+    (tiers.foundation.rate + 10 < tiers.challenge.rate ||
+      (personFitLz < -1.35 && tiers.foundation.rate < 65 && hCorrect > 0));
+
+  const isSolidProgression =
+    !isGuessingDiscount &&
+    fTotal >= 2 &&
+    tiers.foundation.rate >= 70 &&
+    (cTotal === 0 || tiers.foundation.rate >= tiers.core.rate - 8) &&
+    (hTotal === 0 || tiers.foundation.rate >= tiers.challenge.rate - 5) &&
+    personFitLz >= -1.2;
+
+  const isFoundationGap = !isGuessingDiscount && fTotal >= 2 && tiers.foundation.rate < 60;
+
+  let pattern: IrtDiagnostics['pattern'];
+  let headlineZh: string;
+  let summaryZh: string;
+
+  if (isGuessingDiscount) {
+    pattern = 'guessing_discount';
+    headlineZh = '基础题失分拖累估值 · 触发 3PL 猜测折损';
+    summaryZh = `基础/标准题正答率（${tiers.foundation.rate}%）明显偏低，却答对了 ${hCorrect}/${hTotal} 道高难题（${tiers.challenge.rate}%）。在 3PL IRT 模型下，低难度题失误会强烈下拽能力值 θ，同时高难题命中会被四选一猜测底线（c=0.25）折损。实考中优先稳拿基础与中档题，提分效率远高于硬啃难题。`;
+  } else if (isSolidProgression) {
+    pattern = 'solid_progression';
+    headlineZh = '稳健阶梯型作答 · IRT 信度高';
+    summaryZh = `你的作答呈理想阶梯分布（基础题 ${tiers.foundation.rate}% → 实务题 ${tiers.core.rate}% → 高难题 ${tiers.challenge.rate}%），无明显猜测折损。基础盘稳固后，每攻克一道实务/高难题都会高效推高 θ 与 0–800 最终得分。`;
+  } else if (isFoundationGap) {
+    pattern = 'foundation_gap';
+    headlineZh = '基础/标准题失分偏多 · 优先补齐底盘';
+    summaryZh = `基础/标准题（难度 1–3）正答率为 ${tiers.foundation.rate}%。在 BJT 的 IRT 计分下，基础题漏分对能力值 θ 惩罚最重，且会限制高难题的提分天花板。建议先用「听觉敬语卡片」与「分项精练」把基础题正答率拉到 80% 以上。`;
+  } else {
+    pattern = 'balanced';
+    headlineZh = '均衡发挥型 · 具备继续冲高潜力';
+    summaryZh = `各难度档位正答率较为均衡（基础 ${tiers.foundation.rate}% / 实务 ${tiers.core.rate}% / 高难 ${tiers.challenge.rate}%），作答一致性正常。下一步集中复盘错题本里的实务敬语陷阱与数字细节，可稳定突破更高 J 等级。`;
+  }
+
+  const irtDiagnostics: IrtDiagnostics = {
+    model: '3PL-EAP',
+    theta: Number(theta.toFixed(2)),
+    seTheta: Number(seTheta.toFixed(2)),
+    scoreMargin: Math.max(10, Math.round(seTheta * 140)),
+    personFitLz: Number(personFitLz.toFixed(2)),
+    tiers,
+    pattern,
+    headlineZh,
+    summaryZh,
+  };
 
   return {
     irtScore,
@@ -307,5 +525,7 @@ export function calculateIrtScore(
     correctCount,
     partScores,
     subsectionScores,
+    partRanks,
+    irtDiagnostics,
   };
 }

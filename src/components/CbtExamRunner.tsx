@@ -178,6 +178,8 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
       durationSeconds: totalElapsedSec,
       partScores: result.partScores,
       subsectionScores: result.subsectionScores,
+      partRanks: result.partRanks,
+      irtDiagnostics: result.irtDiagnostics,
       answers,
       questionIds: questions.map((q) => q.id),
     };

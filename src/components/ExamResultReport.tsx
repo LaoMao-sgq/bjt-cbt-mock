@@ -1,16 +1,26 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
+  Activity,
+  AlertTriangle,
   Award,
   Bookmark,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
   Home,
+  Info,
   RotateCcw,
   ShieldCheck,
+  TrendingUp,
   XCircle,
 } from 'lucide-react';
-import { BJT_LEVELS, BJT_PARTS, SUBSECTION_MAP, getBjtLevel } from '../data/bjtMeta';
+import {
+  BJT_LEVELS,
+  BJT_PARTS,
+  SUBSECTION_MAP,
+  calculateIrtScore,
+  getBjtLevel,
+} from '../data/bjtMeta';
 import type { BjtPart, BjtQuestion, BjtSubsection, ExamAttemptRecord } from '../types/bjt';
 import { CbtAudioPlayer } from './CbtAudioPlayer';
 import { MaterialViewer } from './MaterialViewer';
@@ -37,7 +47,21 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
   const [expandedId, setExpandedId] = useState<string | null>(null);
 
   const levelInfo = getBjtLevel(record.irtScore);
-  const questions = record.questionIds.map((id) => questionMap[id]).filter(Boolean);
+  const questions = useMemo(
+    () => record.questionIds.map((id) => questionMap[id]).filter(Boolean),
+    [record.questionIds, questionMap]
+  );
+
+  // Backfill 3PL IRT part ranks & diagnostics seamlessly for older saved attempts
+  const fallbackIrt = useMemo(() => {
+    if (record.partRanks && record.irtDiagnostics) return null;
+    if (questions.length === 0) return null;
+    return calculateIrtScore(questions, record.answers);
+  }, [record.partRanks, record.irtDiagnostics, questions, record.answers]);
+
+  const partRanks = record.partRanks ?? fallbackIrt?.partRanks;
+  const irtDiagnostics = record.irtDiagnostics ?? fallbackIrt?.irtDiagnostics;
+
   const wrongIds = questions
     .filter((q) => record.answers[q.id] !== q.correctIndex)
     .map((q) => q.id);
@@ -106,7 +130,7 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
           <div className="lg:col-span-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-md">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                推定 IRT スコア（0–800）
+                3PL IRT スコア（0–800）
               </span>
               <span className={`rounded-full px-3 py-1 text-sm font-extrabold ${levelInfo.badgeClass}`}>
                 レベル {levelInfo.level}
@@ -118,6 +142,12 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
                 {record.irtScore}
               </span>
               <span className="text-sm font-semibold text-slate-400">/ 800 点</span>
+              {irtDiagnostics && (
+                <span className="ml-auto rounded-md bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-semibold text-slate-600">
+                  θ = {irtDiagnostics.theta >= 0 ? '+' : ''}
+                  {irtDiagnostics.theta.toFixed(2)} (±{irtDiagnostics.scoreMargin}点)
+                </span>
+              )}
             </div>
 
             {/* 0-800 Scale Bar with 400 / 480 Visa Milestones */}
@@ -173,31 +203,74 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
 
           {/* Part & Subsection Breakdown */}
           <div className="lg:col-span-7 rounded-2xl border border-slate-200 bg-white p-6 shadow-md space-y-5">
-            <h2 className="text-sm font-bold text-slate-900">三大板块 & 九大题型正答率诊断</h2>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-sm font-bold text-slate-900">
+                三大板块（含官方同款 1–7 部门别等级）& 九大题型诊断
+              </h2>
+              <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[10.5px] font-bold text-[#1B365D]">
+                3PL-EAP 模型算出
+              </span>
+            </div>
 
-            {/* 3 Parts */}
+            {/* 3 Parts with Official-Style 1..7 Part Ability Rank */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               {(['listening', 'listening_reading', 'reading'] as BjtPart[]).map((p) => {
                 const stat = record.partScores[p];
                 if (!stat || stat.total === 0) return null;
                 const pct = Math.round((stat.correct / stat.total) * 100);
+                const rankInfo = partRanks?.[p];
                 return (
                   <div key={p} className="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
-                    <div className="text-xs font-bold text-[#1B365D]">{BJT_PARTS[p].nameZh}</div>
+                    <div className="flex items-center justify-between gap-1">
+                      <div className="text-xs font-bold text-[#1B365D]">{BJT_PARTS[p].nameZh}</div>
+                      {rankInfo && (
+                        <span
+                          className={`rounded px-1.5 py-0.5 text-[10.5px] font-extrabold ${
+                            rankInfo.rank >= 6
+                              ? 'bg-[#1B365D] text-white'
+                              : rankInfo.rank >= 4
+                              ? 'bg-teal-700 text-white'
+                              : 'bg-amber-600 text-white'
+                          }`}
+                          title={`该部门 IRT 能力值 θ = ${rankInfo.theta >= 0 ? '+' : ''}${rankInfo.theta.toFixed(2)}`}
+                        >
+                          ランク {rankInfo.rank}/7
+                        </span>
+                      )}
+                    </div>
                     <div className="mt-1 flex items-baseline justify-between">
                       <span className="text-2xl font-extrabold text-slate-900">{pct}%</span>
                       <span className="text-xs font-medium text-slate-500">
                         {stat.correct} / {stat.total} 問
                       </span>
                     </div>
-                    <div className="mt-2 h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
-                      <div
-                        className={`h-full rounded-full ${
-                          pct >= 75 ? 'bg-emerald-600' : pct >= 55 ? 'bg-amber-500' : 'bg-[#C83E37]'
-                        }`}
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
+                    {rankInfo ? (
+                      <div className="mt-2 flex gap-1" aria-label={`部門別ランク ${rankInfo.rank}/7`}>
+                        {[1, 2, 3, 4, 5, 6, 7].map((seg) => (
+                          <div
+                            key={seg}
+                            className={`h-1.5 flex-1 rounded-full ${
+                              seg <= rankInfo.rank
+                                ? rankInfo.rank >= 6
+                                  ? 'bg-[#1B365D]'
+                                  : rankInfo.rank >= 4
+                                  ? 'bg-teal-600'
+                                  : 'bg-amber-500'
+                                : 'bg-slate-200'
+                            }`}
+                          />
+                        ))}
+                      </div>
+                    ) : (
+                      <div className="mt-2 h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                        <div
+                          className={`h-full rounded-full ${
+                            pct >= 75 ? 'bg-emerald-600' : pct >= 55 ? 'bg-amber-500' : 'bg-[#C83E37]'
+                          }`}
+                          style={{ width: `${pct}%` }}
+                        />
+                      </div>
+                    )}
                   </div>
                 );
               })}
@@ -248,6 +321,127 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
             </div>
           </div>
         </div>
+
+        {/* 3PL IRT Response Consistency & Guessing-Discount Diagnostics Card */}
+        {irtDiagnostics && (
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <Activity className="h-4 w-4 text-[#1B365D]" />
+                <h2 className="text-sm font-bold text-slate-900">
+                  3PL IRT 能力估值与作答一致性诊断（猜测折损检测）
+                </h2>
+              </div>
+              <span
+                className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold ${
+                  irtDiagnostics.pattern === 'guessing_discount'
+                    ? 'bg-red-100 text-red-800'
+                    : irtDiagnostics.pattern === 'solid_progression'
+                    ? 'bg-emerald-100 text-emerald-800'
+                    : irtDiagnostics.pattern === 'foundation_gap'
+                    ? 'bg-amber-100 text-amber-800'
+                    : 'bg-indigo-100 text-[#1B365D]'
+                }`}
+              >
+                {irtDiagnostics.pattern === 'guessing_discount' ? (
+                  <AlertTriangle className="h-3.5 w-3.5" />
+                ) : (
+                  <TrendingUp className="h-3.5 w-3.5" />
+                )}
+                <span>{irtDiagnostics.headlineZh}</span>
+              </span>
+            </div>
+
+            {/* 3 Difficulty Tiers */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              {(
+                [
+                  {
+                    key: 'foundation',
+                    label: '基础 / 标准档（难度 1–3）',
+                    note: '底盘题：失误对 θ 惩罚最重',
+                    stat: irtDiagnostics.tiers.foundation,
+                  },
+                  {
+                    key: 'core',
+                    label: '实务进阶档（难度 4 · J1 核心）',
+                    note: '冲 480 / 530 分关键主力',
+                    stat: irtDiagnostics.tiers.core,
+                  },
+                  {
+                    key: 'challenge',
+                    label: '高难陷阱档（难度 5 · J1+）',
+                    note: '基础稳固后才高效拉分',
+                    stat: irtDiagnostics.tiers.challenge,
+                  },
+                ] as const
+              ).map((tier) => (
+                <div
+                  key={tier.key}
+                  className="rounded-xl border border-slate-200 bg-slate-50/80 p-3.5"
+                >
+                  <div className="text-xs font-bold text-slate-800">{tier.label}</div>
+                  <div className="mt-0.5 text-[11px] text-slate-500">{tier.note}</div>
+                  {tier.stat.total > 0 ? (
+                    <>
+                      <div className="mt-2 flex items-baseline justify-between">
+                        <span className="text-xl font-extrabold text-[#1B365D]">
+                          {tier.stat.rate}%
+                        </span>
+                        <span className="text-xs font-medium text-slate-500">
+                          {tier.stat.correct} / {tier.stat.total} 問
+                        </span>
+                      </div>
+                      <div className="mt-1.5 h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
+                        <div
+                          className={`h-full rounded-full ${
+                            tier.stat.rate >= 75
+                              ? 'bg-emerald-600'
+                              : tier.stat.rate >= 55
+                              ? 'bg-amber-500'
+                              : 'bg-[#C83E37]'
+                          }`}
+                          style={{ width: `${tier.stat.rate}%` }}
+                        />
+                      </div>
+                    </>
+                  ) : (
+                    <div className="mt-2 text-xs text-slate-400">本次练习不含该难度档位</div>
+                  )}
+                </div>
+              ))}
+            </div>
+
+            {/* Coaching Summary & Model Explanation */}
+            <div
+              className={`rounded-xl border p-4 text-xs leading-relaxed ${
+                irtDiagnostics.pattern === 'guessing_discount'
+                  ? 'border-red-200 bg-red-50/70 text-red-950'
+                  : irtDiagnostics.pattern === 'solid_progression'
+                  ? 'border-emerald-200 bg-emerald-50/70 text-emerald-950'
+                  : irtDiagnostics.pattern === 'foundation_gap'
+                  ? 'border-amber-200 bg-amber-50/70 text-amber-950'
+                  : 'border-indigo-200 bg-indigo-50/50 text-slate-800'
+              }`}
+            >
+              <p className="font-medium">{irtDiagnostics.summaryZh}</p>
+              <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-black/10 pt-2 text-[11px] opacity-80">
+                <span className="inline-flex items-center gap-1">
+                  <Info className="h-3.5 w-3.5" />
+                  算法：3PL IRT（EAP 后验期望，四选一猜测底线 c ≈ 0.25）
+                </span>
+                <span className="font-mono">
+                  能力值 θ = {irtDiagnostics.theta >= 0 ? '+' : ''}
+                  {irtDiagnostics.theta.toFixed(2)} (SE {irtDiagnostics.seTheta.toFixed(2)})
+                </span>
+                <span className="font-mono">
+                  一致性指数 l_z = {irtDiagnostics.personFitLz >= 0 ? '+' : ''}
+                  {irtDiagnostics.personFitLz.toFixed(2)}
+                </span>
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* Full Post-Exam Question Review (Audio Replay + Script + Chinese Explanation) */}
         <div className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden">

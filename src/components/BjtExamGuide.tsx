@@ -102,7 +102,7 @@ export const BjtExamGuide: React.FC = () => {
             </h3>
           </div>
           <p className="text-xs leading-relaxed text-slate-600">
-            BJT 不设“及格线”，而是采用计算机自适应题库 + IRT 统计评分（当场出分），因此官方不公开完整历年纸质真题，且各题按统计难度加权。
+            BJT 不设“及格线”，而是采用 IRT（項目応答理論）进行统计等化与能力值估计（当场出分，并附带三大部门 1–7 级「部門別ランク」）。IRT 并非简单按题数加分：<strong>基础/标准题失误对能力值 θ 的下拽最重，基础不稳时答对高难题还会触发四选一猜测折损</strong>；本模拟器已采用 3PL-EAP 算法还原该评分特性。
           </p>
           <div className="space-y-2">
             {BJT_LEVELS.map((lv) => (
