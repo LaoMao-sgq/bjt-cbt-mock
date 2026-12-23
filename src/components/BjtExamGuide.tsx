@@ -29,9 +29,9 @@ export const BjtExamGuide: React.FC = () => {
                 </p>
               </div>
               <div className="rounded-xl border border-red-100 bg-white/90 p-3.5">
-                <div className="font-bold text-[#C83E37]">3. 音频仅播 1 遍 + 不可返回 + 动态修改</div>
+                <div className="font-bold text-[#C83E37]">3. 播完 1〜2 秒自动切题 + 不可返回</div>
                 <p className="mt-1">
-                  第1、2部严格单向推进。第2部听读解更是遵循「图表是基准，音频是变量」——对话经常推翻表格里的原价/原时间/脚注条件。
+                  第1、2部音频播完仅停顿 1〜2 秒就会自动跳到下一题，必须边听选项边点击；第2部以邮件、信函、日程表、进度表为主，对话常直接推翻原定安排。
                 </p>
               </div>
             </div>

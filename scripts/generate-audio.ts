@@ -198,7 +198,15 @@ async function generateTrack(id: string, turns: DialogueTurn[], force: boolean):
 async function main() {
   const force = process.argv.includes('--force');
   const onlyArg = process.argv.find((a) => a.startsWith('--only='));
-  const onlyId = onlyArg ? onlyArg.slice('--only='.length) : null;
+  const onlyIds = onlyArg
+    ? new Set(
+        onlyArg
+          .slice('--only='.length)
+          .split(',')
+          .map((s) => s.trim())
+          .filter(Boolean)
+      )
+    : null;
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
   await getAuthenticSilentFrame();
@@ -245,7 +253,7 @@ async function main() {
     }
   }
 
-  const targetJobs = onlyId ? jobs.filter((j) => j.id === onlyId) : jobs;
+  const targetJobs = onlyIds ? jobs.filter((j) => onlyIds.has(j.id)) : jobs;
   console.log(`Target audio tracks: ${targetJobs.length} (force=${force})`);
 
   const concurrency = 3;

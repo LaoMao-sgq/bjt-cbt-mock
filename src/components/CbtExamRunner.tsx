@@ -56,8 +56,8 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
   );
   const [audioCheckPlayed, setAudioCheckPlayed] = useState(false);
 
-  // Post-audio 15s urgency pacing setting in strict CBT mode
-  const [pacingMode, setPacingMode] = useState<'warn' | 'auto_next' | 'off'>('warn');
+  // Post-audio auto-advance pacing setting in strict CBT mode (real BJT advances ~1-2s after audio ends)
+  const [pacingMode, setPacingMode] = useState<'real_2s' | 'buffer_5s' | 'relaxed_15s'>('real_2s');
   const [postAudioCountdown, setPostAudioCountdown] = useState<number | null>(null);
   const [reviewFilter, setReviewFilter] = useState<'all' | 'unanswered' | 'flagged'>('all');
 
@@ -148,11 +148,11 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
     setPostAudioCountdown(null);
   }, [currentIdx]);
 
-  // 15-second post-audio urgency countdown in strict CBT Part 1 & Part 2
+  // Post-audio auto-advance countdown in strict CBT Part 1 & Part 2 (2s real exam / 5s buffer / 15s warn)
   useEffect(() => {
     if (stage !== 'testing' || postAudioCountdown === null) return;
     if (postAudioCountdown <= 0) {
-      if (isStrictExam && pacingMode === 'auto_next') {
+      if (isStrictExam && (pacingMode === 'real_2s' || pacingMode === 'buffer_5s')) {
         handleNext();
       }
       return;
@@ -324,22 +324,22 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                         {p === 'listening' && (
                           <>
                             <li>• <strong>选项文字完全隐藏</strong>，纯音频朗读 1〜4</li>
-                            <li>• 音频仅播放 1 次，不可重听</li>
-                            <li>• <strong>不可返回上一题</strong>，善用右侧草稿板</li>
+                            <li>• 音频仅播放 1 次，<strong>播完 1〜2 秒自动跳题</strong></li>
+                            <li>• <strong>不可返回上一题</strong>，请边听边点选并用草稿板速记</li>
                           </>
                         )}
                         {p === 'listening_reading' && (
                           <>
-                            <li>• 屏幕显示图表/邮件/平面图与选项</li>
-                            <li>• 含 10〜14 秒先读时间，音频仅 1 次</li>
-                            <li>• <strong>不可返回上一题</strong>，留意音频对图表的修正</li>
+                            <li>• 邮件、通知信、日程表、进度表与图表实战</li>
+                            <li>• 音频仅 1 次，<strong>播完 1〜2 秒自动跳题</strong></li>
+                            <li>• <strong>不可返回上一题</strong>，留意音频对文档条件的修正</li>
                           </>
                         )}
                         {p === 'reading' && (
                           <>
-                            <li>• 纯商务词汇、敬语、邮件与长文阅读</li>
+                            <li>• 3 大节各 10 题：商务语法 / 敬语自谦语 / 邮件信函阅读</li>
                             <li>• 限时内可<strong>自由跳转、标记复查</strong></li>
-                            <li>• 交卷后即刻生成 IRT 0〜800 分诊断报告</li>
+                            <li>• 交卷后即刻生成 3PL IRT 0〜800 分与 1–7 部门等级</li>
                           </>
                         )}
                       </ul>
@@ -349,18 +349,33 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
               </div>
             </div>
 
-            {/* Optional 15s Pacing Selector */}
-            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2.5">
-              <div className="flex items-center gap-2 text-xs font-bold text-[#1B365D]">
+            {/* Real CBT Post-Audio Auto-Advance Pacing Selector */}
+            <div className="rounded-xl border border-red-200/80 bg-red-50/40 p-4 space-y-2.5">
+              <div className="flex items-center gap-2 text-xs font-bold text-[#C83E37]">
                 <Timer className="h-4 w-4" />
-                <span>STEP 3：聴解・聴読解 播完后 15 秒紧迫作答节奏提醒（可选）</span>
+                <span>STEP 3：聴解・聴読解 播完后自动跳转节奏（对齐实考 1〜2 秒切题）</span>
               </div>
+              <p className="text-[11px] leading-relaxed text-slate-600">
+                真实 Pearson VUE 机考中，Part 1 与 Part 2 音频一结束仅停顿约 1〜2 秒就会自动跳到下一题。请养成<strong>边听选项边点击、播完瞬间锁定答案</strong>的习惯。
+              </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
                 {(
                   [
-                    { id: 'warn', label: '推荐：15秒倒计时警示', desc: '播完后提示剩余15秒，不强制切题' },
-                    { id: 'auto_next', label: '魔鬼节奏：15秒自动切题', desc: '播完15秒自动跳下一题，极限抗压' },
-                    { id: 'off', label: '关闭单题提醒', desc: '仅看部门总倒计时自由控制节奏' },
+                    {
+                      id: 'real_2s',
+                      label: '实考还原（默认）：播完 2 秒自动切题',
+                      desc: '高度还原真考播完即跳的紧迫感，杜绝考场来不及选',
+                    },
+                    {
+                      id: 'buffer_5s',
+                      label: '过渡适应：播完 5 秒自动切题',
+                      desc: '适合初期适应盲听节奏，5 秒后自动进入下一题',
+                    },
+                    {
+                      id: 'relaxed_15s',
+                      label: '宽松练习：15 秒倒计时提示',
+                      desc: '播完后仅警示不强制跳题，由你手动点击「次へ」',
+                    },
                   ] as const
                 ).map((opt) => (
                   <button
@@ -369,7 +384,7 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                     onClick={() => setPacingMode(opt.id)}
                     className={`rounded-lg border p-2.5 text-left transition cursor-pointer ${
                       pacingMode === opt.id
-                        ? 'border-[#1B365D] bg-indigo-50/70 text-[#1B365D]'
+                        ? 'border-[#C83E37] bg-white text-[#C83E37] ring-1 ring-[#C83E37]/40'
                         : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
                     }`}
                   >
@@ -694,11 +709,17 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                 <span className="rounded-md bg-[#1B365D] px-2 py-0.5 font-bold text-white">
                   Q{currentIdx + 1}
                 </span>
-                <span className="font-semibold text-slate-800">{currentQuestion.topic}</span>
-                <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
-                  IRT 難度 {'★'.repeat(currentQuestion.difficulty)}
-                  {'☆'.repeat(5 - currentQuestion.difficulty)}
+                <span className="font-semibold text-slate-800">
+                  {isStrictExam && !partMeta.canGoBack
+                    ? `${subsectionMeta.nameJa}（第 ${posInPart} 問）`
+                    : currentQuestion.topic}
                 </span>
+                {!isStrictExam && (
+                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                    IRT 難度 {'★'.repeat(currentQuestion.difficulty)}
+                    {'☆'.repeat(5 - currentQuestion.difficulty)}
+                  </span>
+                )}
               </div>
               <div className="flex items-center gap-2 text-[11px] text-slate-500">
                 {isStrictExam && !partMeta.canGoBack && (
@@ -740,8 +761,8 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
               </div>
             )}
 
-            {/* Workplace Scene Cue Card for p1_spoken (発言聴解) */}
-            {currentQuestion.subsection === 'p1_spoken' && !currentQuestion.material && (
+            {/* Workplace Scene Cue Card for p1_spoken (shown in Drill mode only; hidden in strict CBT to prevent spoilers) */}
+            {!isStrictExam && currentQuestion.subsection === 'p1_spoken' && !currentQuestion.material && (
               <div className="rounded-xl border border-indigo-200/80 bg-gradient-to-r from-indigo-50/70 via-white to-slate-50 px-4 py-3 flex items-center gap-3">
                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1B365D]/10 text-[#1B365D]">
                   <Briefcase className="h-4 w-4" />
@@ -751,7 +772,7 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                     {currentQuestion.spokenSceneCue ?? `発言聴解シーン：${currentQuestion.topic}`}
                   </div>
                   <div className="text-[11px] text-slate-500">
-                    画面に選択肢の文字は出ません。発言の意図・敬語の主語・最適な応答を耳で聴き取ってください。
+                    练习模式场景提示（真实机考模式中会隐藏该剧透，纯靠听觉判断）。
                   </div>
                 </div>
               </div>
@@ -766,8 +787,9 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                 strictExam={isStrictExam}
                 preReadSeconds={currentQuestion.preReadSeconds}
                 onAudioFinished={() => {
-                  if (isStrictExam && pacingMode !== 'off' && !partMeta.canGoBack) {
-                    setPostAudioCountdown(15);
+                  if (isStrictExam && !partMeta.canGoBack) {
+                    const sec = pacingMode === 'real_2s' ? 2 : pacingMode === 'buffer_5s' ? 5 : 15;
+                    setPostAudioCountdown(sec);
                   }
                 }}
               />
@@ -840,6 +862,32 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                 <div className="text-[15px] font-bold leading-relaxed text-slate-900">
                   {currentQuestion.questionText}
                 </div>
+              )}
+
+              {/* Real CBT Post-Audio Auto-Advance Banner (Part 1 & Part 2) */}
+              {isStrictExam && !partMeta.canGoBack && (
+                postAudioCountdown !== null && postAudioCountdown > 0 ? (
+                  <div className="rounded-lg border-2 border-[#C83E37] bg-red-50 px-4 py-2.5 flex items-center justify-between gap-2 text-xs font-bold text-[#C83E37] animate-pulse">
+                    <span className="flex items-center gap-2">
+                      <Timer className="h-4 w-4 shrink-0" />
+                      {pacingMode === 'relaxed_15s'
+                        ? `音声終了：目安残り ${postAudioCountdown} 秒（手动点击「次へ」）`
+                        : `音声終了！あと ${postAudioCountdown} 秒で自動的に次の問題へ切り替わります — 今すぐ選択してください！`}
+                    </span>
+                    <span className="rounded bg-[#C83E37] px-2 py-0.5 font-mono text-white">
+                      {postAudioCountdown}s
+                    </span>
+                  </div>
+                ) : (
+                  <div className="rounded-lg border border-amber-200 bg-amber-50/70 px-3.5 py-2 text-[11.5px] font-medium text-amber-950 flex items-center gap-2">
+                    <Timer className="h-3.5 w-3.5 text-amber-700 shrink-0" />
+                    <span>
+                      {pacingMode === 'relaxed_15s'
+                        ? '宽松提示模式：音频播完后显示 15 秒参考倒计时，不强制跳题。'
+                        : `实考自动切题已开启：音频播完仅留 ${pacingMode === 'real_2s' ? '2 秒' : '5 秒'} 即自动跳转下一题，请边听边点选（跳转前随时可改选）。`}
+                    </span>
+                  </div>
+                )
               )}
 
               {/* 4 Choices */}
@@ -1006,7 +1054,9 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
                   >
                     <Timer className="h-3.5 w-3.5" />
                     {postAudioCountdown > 0
-                      ? `解答目安 ${postAudioCountdown}s`
+                      ? pacingMode === 'relaxed_15s'
+                        ? `解答目安 ${postAudioCountdown}s`
+                        : `${postAudioCountdown}s 后自动切题`
                       : '目安時間超過'}
                   </span>
                 )}
