@@ -116,9 +116,17 @@ export interface BjtQuestion {
   difficulty: 1 | 2 | 3 | 4 | 5;
   /** Business topic tag for analytics */
   topic: string;
-  /** Optional workplace scene banner cue for p1_spoken questions */
+  /** Optional workplace scene banner cue for p1_spoken questions (Drill mode only) */
   spokenSceneCue?: string;
-  /** Optional label for 2-question audio groups (連問) */
+  /** Spoiler-free visual role relationship card for p1_spoken (mirrors official BJT Part 1 speaker/listener context) */
+  speakerRoleCard?: {
+    speaker: string;
+    listener: string;
+    setting: string;
+  };
+  /** Atomic group identifier for paired multi-question sets (連問) so random builders never split them */
+  groupId?: string;
+  /** Optional label for 2-question audio/reading groups (連問) */
   audioGroupLabel?: string;
   /** Whether choices are AUDIO-ONLY in authentic Exam Mode (true for all Part 1!) */
   audioOnlyChoices: boolean;

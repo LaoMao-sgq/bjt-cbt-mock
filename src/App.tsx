@@ -332,7 +332,7 @@ export function App() {
                       </h1>
                       <p className="text-xs sm:text-sm leading-relaxed text-slate-200 max-w-2xl">
                         内置 <strong>3 套完整 80 题官方规格模拟卷</strong> +{' '}
-                        <strong>40 题 J1/J1+ 难点强化库</strong>（共 {bankStats.total} 题），支持<strong>全库随机 80 题 IRT 组卷</strong>、<strong>一对话连考两题</strong>、<strong>第3部复查总览页</strong>、<strong>逐句点读精听</strong>与<strong>听觉敬语闪卡</strong>。
+                        <strong>40 题 J1/J1+ 难点强化库</strong>（共 {bankStats.total} 题），支持<strong>分层随机 80 题练习卷</strong>、<strong>一对话连考两题</strong>、<strong>第3部复查总览页</strong>、<strong>逐句点读精听</strong>与<strong>听觉敬语闪卡</strong>。
                       </p>
                     </div>
 
@@ -462,32 +462,33 @@ export function App() {
 
                 {/* Secondary Exam Modes Row */}
                 <section className="grid grid-cols-1 lg:grid-cols-3 gap-5">
-                  {/* Random 80-Q IRT Pool */}
+                  {/* Random 80-Q Stratified Practice Pool */}
                   <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-indigo-300 transition">
                     <div className="space-y-2">
                       <span className="inline-block rounded-full bg-indigo-100 px-2.5 py-0.5 text-[11px] font-bold text-[#1B365D]">
-                        真实 IRT 题库随机抽卷
+                        分层随机练习卷（非等值卷）
                       </span>
                       <h3 className="text-base font-extrabold text-slate-900">
-                        全库随机 80 题 CBT 组卷
+                        全库分层随机 80 题练习卷
                       </h3>
                       <p className="text-xs leading-relaxed text-slate-600">
-                        从当前全部 {bankStats.total} 题中按官方 9 大题型配比（5+10+10 / 5+10+10 / 10+10+10）随机抽取 80 题，每次组合都不同！
+                        从当前 {bankStats.total} 题中按官方 9 大题型配比（5+10+10 / 5+10+10 / 10+10+10）分层抽取 80 题，连问题组整组保留不被拆散。
                       </p>
                     </div>
                     <button
                       type="button"
-                      onClick={() =>
-                        launchSession(
-                          'full_cbt',
-                          '全库随机 80 题 CBT 模拟考',
-                          buildRandomOfficial80Exam(questions)
-                        )
-                      }
+                      onClick={() => {
+                        try {
+                          const drawn = buildRandomOfficial80Exam(questions);
+                          launchSession('full_cbt', '全库分层随机 80 题 CBT 练习卷', drawn);
+                        } catch (err) {
+                          setBankError(err instanceof Error ? err.message : '随机组卷失败，题库题量不足。');
+                        }
+                      }}
                       className="mt-4 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#1B365D] py-2.5 text-xs font-bold text-white hover:bg-[#132846] cursor-pointer"
                     >
                       <Shuffle className="h-3.5 w-3.5" />
-                      <span>随机抽取 80 题开考</span>
+                      <span>分层随机抽取 80 题</span>
                     </button>
                   </div>
 
@@ -495,13 +496,13 @@ export function App() {
                   <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-red-300 transition">
                     <div className="space-y-2">
                       <span className="inline-block rounded-full bg-red-100 px-2.5 py-0.5 text-[11px] font-bold text-[#C83E37]">
-                        35 分钟全流程摸底
+                        35 分钟全题型快速体验
                       </span>
                       <h3 className="text-base font-extrabold text-slate-900">
-                        全 9 题型极速 CBT（27 問）
+                        全 9 题型快速练习（27 問）
                       </h3>
                       <p className="text-xs leading-relaxed text-slate-600">
-                        从 9 个官方小题型各随机抽 3 题，完整体验盲听、图表先读、不可回退与交卷即出分，适合碎片时间摸底！
+                        从 9 个官方小题型各随机抽 3 题，快速体验盲听、图表先读与 2 秒自动切题节奏（短卷仅看趋势，估分请做完整 80 题）。
                       </p>
                     </div>
                     <button
@@ -509,14 +510,14 @@ export function App() {
                       onClick={() =>
                         launchSession(
                           'quick_cbt',
-                          '全题型极速 CBT 摸底测试（27問）',
+                          '全题型快速体验练习（27問）',
                           buildQuick27Exam(questions)
                         )
                       }
                       className="mt-4 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#C83E37] py-2.5 text-xs font-bold text-white hover:bg-[#AD322C] cursor-pointer"
                     >
                       <Sparkles className="h-3.5 w-3.5" />
-                      <span>立即开始 27 题摸底</span>
+                      <span>立即开始 27 题练习</span>
                     </button>
                   </div>
 

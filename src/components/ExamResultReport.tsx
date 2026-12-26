@@ -77,6 +77,7 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
     record.totalQuestions > 0
       ? Math.round((record.correctCount / record.totalQuestions) * 100)
       : 0;
+  const isFullLength = record.totalQuestions >= 60;
 
   const formatDuration = (sec: number) => {
     const m = Math.floor(sec / 60);
@@ -92,7 +93,7 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <div className="text-xs font-semibold uppercase tracking-wider text-sky-200">
-                BJT CBT Instant Score Report (IRT 模擬算出)
+                BJT Practice Score Report（练习模拟估分 · 非官方等值成绩）
               </div>
               <h1 className="mt-1 text-2xl font-bold">{record.label} — 成绩诊断报告</h1>
               <div className="mt-1 text-xs text-slate-300">
@@ -130,10 +131,10 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
           <div className="lg:col-span-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-md">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                3PL IRT スコア（0–800）
+                练习模拟估分（3PL-IRT 参考 · 非官方标定）
               </span>
               <span className={`rounded-full px-3 py-1 text-sm font-extrabold ${levelInfo.badgeClass}`}>
-                レベル {levelInfo.level}
+                参考 {levelInfo.level}
               </span>
             </div>
 
@@ -176,29 +177,41 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
               <p className="mt-1 text-slate-700">{levelInfo.descZh}</p>
             </div>
 
-            {/* Visa / Career Milestone Badges */}
-            <div className="mt-4 flex flex-wrap gap-2">
-              <span
-                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-bold ${
-                  record.irtScore >= 400
-                    ? 'bg-emerald-100 text-emerald-800'
-                    : 'bg-slate-100 text-slate-500'
-                }`}
-              >
-                <ShieldCheck className="h-3.5 w-3.5" />
-                400点 签证/高度人才+10分：{record.irtScore >= 400 ? '已达标' : `差 ${400 - record.irtScore} 分`}
-              </span>
-              <span
-                className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-bold ${
-                  record.irtScore >= 480
-                    ? 'bg-emerald-100 text-emerald-800'
-                    : 'bg-slate-100 text-slate-500'
-                }`}
-              >
-                <Award className="h-3.5 w-3.5" />
-                480点 高度人才+15分(同N1)：{record.irtScore >= 480 ? '已达标' : `差 ${480 - record.irtScore} 分`}
-              </span>
-            </div>
+            {/* Visa / Career Reference Badges (shown only for full-length >=60Q mocks, clearly marked as non-official reference) */}
+            {isFullLength ? (
+              <div className="mt-4 space-y-2">
+                <div className="flex flex-wrap gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-bold ${
+                      record.irtScore >= 400
+                        ? 'bg-emerald-100 text-emerald-800'
+                        : 'bg-slate-100 text-slate-500'
+                    }`}
+                  >
+                    <ShieldCheck className="h-3.5 w-3.5" />
+                    400点 参考线：{record.irtScore >= 400 ? '本次估分高于 400' : `距参考线差 ${400 - record.irtScore} 分`}
+                  </span>
+                  <span
+                    className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-bold ${
+                      record.irtScore >= 480
+                        ? 'bg-emerald-100 text-emerald-800'
+                        : 'bg-slate-100 text-slate-500'
+                    }`}
+                  >
+                    <Award className="h-3.5 w-3.5" />
+                    480点 高度人才参考线：{record.irtScore >= 480 ? '本次估分高于 480' : `距参考线差 ${480 - record.irtScore} 分`}
+                  </span>
+                </div>
+                <p className="text-[10.5px] text-slate-500">
+                  注：本分数基于 3PL-EAP 算法与人工难度标注模拟算出，未经日本汉检官方样本等值标定，仅作备考趋势参考，不构成真实考场达标保证。
+                </p>
+              </div>
+            ) : (
+              <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50/80 p-3 text-[11px] leading-relaxed text-amber-900">
+                <strong>短卷 / 专项练习提示（共 {record.totalQuestions} 题）：</strong>
+                样本量较少，误差范围较大（约 ±{irtDiagnostics?.scoreMargin ?? 50} 点），分数仅反映本次练习趋势，不直接用于预测正式 BJT 的 400 / 480 分线；建议完成 80 题完整模拟卷获取更稳定参考。
+              </div>
+            )}
           </div>
 
           {/* Part & Subsection Breakdown */}
@@ -428,7 +441,7 @@ export const ExamResultReport: React.FC<ExamResultReportProps> = ({
               <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-black/10 pt-2 text-[11px] opacity-80">
                 <span className="inline-flex items-center gap-1">
                   <Info className="h-3.5 w-3.5" />
-                  算法：3PL IRT（EAP 后验期望，四选一猜测底线 c ≈ 0.25）
+                  算法：3PL-EAP 练习模型（人工难度参数，非官方等值标定，c ≈ 0.25）
                 </span>
                 <span className="font-mono">
                   能力值 θ = {irtDiagnostics.theta >= 0 ? '+' : ''}

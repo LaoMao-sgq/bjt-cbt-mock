@@ -397,7 +397,7 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
 
             <div className="flex items-center justify-between border-t border-slate-200 pt-5">
               <div className="text-xs text-slate-500">
-                提示：考试全程无中途休息，请预留充足时间并保持安静环境。
+                提示：80 题实际作答约 105 分钟（45+30+30，全程无休）；真实 Pearson VUE 考场含说明与问卷总计约 2 小时。
               </div>
               <button
                 type="button"
@@ -761,22 +761,49 @@ export const CbtExamRunner: React.FC<CbtExamRunnerProps> = ({
               </div>
             )}
 
-            {/* Workplace Scene Cue Card for p1_spoken (shown in Drill mode only; hidden in strict CBT to prevent spoilers) */}
-            {!isStrictExam && currentQuestion.subsection === 'p1_spoken' && !currentQuestion.material && (
-              <div className="rounded-xl border border-indigo-200/80 bg-gradient-to-r from-indigo-50/70 via-white to-slate-50 px-4 py-3 flex items-center gap-3">
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1B365D]/10 text-[#1B365D]">
-                  <Briefcase className="h-4 w-4" />
-                </div>
-                <div className="text-xs">
-                  <div className="font-bold text-[#1B365D]">
-                    {currentQuestion.spokenSceneCue ?? `発言聴解シーン：${currentQuestion.topic}`}
+            {/* Spoiler-free Speaker/Listener Role Relationship Card for p1_spoken (mirrors official BJT Part 1 visual context) */}
+            {currentQuestion.subsection === 'p1_spoken' &&
+              !currentQuestion.material &&
+              currentQuestion.speakerRoleCard && (
+                <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs space-y-2.5">
+                  <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-2 text-xs">
+                    <span className="inline-flex items-center gap-1.5 font-bold text-[#1B365D]">
+                      <Briefcase className="h-4 w-4" />
+                      <span>発言聴解・人物関係（场景角色关系）</span>
+                    </span>
+                    <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
+                      場面：{currentQuestion.speakerRoleCard.setting}
+                    </span>
                   </div>
-                  <div className="text-[11px] text-slate-500">
-                    练习模式场景提示（真实机考模式中会隐藏该剧透，纯靠听觉判断）。
+                  <div className="grid grid-cols-1 sm:grid-cols-3 items-center gap-2 text-center text-xs">
+                    <div className="rounded-lg border border-indigo-200 bg-indigo-50/70 px-3 py-2.5">
+                      <div className="text-[10px] font-bold uppercase tracking-wide text-indigo-600">
+                        発言者（说话方）
+                      </div>
+                      <div className="mt-0.5 font-bold text-[#1B365D]">
+                        {currentQuestion.speakerRoleCard.speaker}
+                      </div>
+                    </div>
+                    <div className="flex items-center justify-center text-slate-400 font-bold text-xs">
+                      <ArrowRight className="h-4 w-4 text-[#1B365D] hidden sm:block" />
+                      <span className="sm:hidden">↓ 対話方向 ↓</span>
+                    </div>
+                    <div className="rounded-lg border border-teal-200 bg-teal-50/70 px-3 py-2.5">
+                      <div className="text-[10px] font-bold uppercase tracking-wide text-teal-700">
+                        聞き手（听话方）
+                      </div>
+                      <div className="mt-0.5 font-bold text-teal-900">
+                        {currentQuestion.speakerRoleCard.listener}
+                      </div>
+                    </div>
                   </div>
+                  {!isStrictExam && currentQuestion.spokenSceneCue && (
+                    <div className="text-[11px] text-slate-500 pt-0.5">
+                      练习提示：{currentQuestion.spokenSceneCue}
+                    </div>
+                  )}
                 </div>
-              </div>
-            )}
+              )}
 
             {/* Audio Player (Part 1 & Part 2) */}
             {(currentQuestion.audioUrl || currentQuestion.audioScript) && (

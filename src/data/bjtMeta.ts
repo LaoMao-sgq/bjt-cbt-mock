@@ -485,6 +485,12 @@ export function calculateIrtScore(
 
   const isFoundationGap = !isGuessingDiscount && fTotal >= 2 && tiers.foundation.rate < 60;
 
+  const isFullLength = questions.length >= 60;
+  const scoreMargin = Math.max(10, Math.round(seTheta * 140));
+  const shortQuizNote = isFullLength
+    ? ''
+    : `（提示：本次为 ${questions.length} 题短卷/专项练习，样本量有限、误差带宽约 ±${scoreMargin} 点，仅作练习趋势参考，不可直接等同于正式 80 题 BJT 成绩。）`;
+
   let pattern: IrtDiagnostics['pattern'];
   let headlineZh: string;
   let summaryZh: string;
@@ -492,26 +498,30 @@ export function calculateIrtScore(
   if (isGuessingDiscount) {
     pattern = 'guessing_discount';
     headlineZh = '基础题失分拖累估值 · 触发 3PL 猜测折损';
-    summaryZh = `基础/标准题正答率（${tiers.foundation.rate}%）明显偏低，却答对了 ${hCorrect}/${hTotal} 道高难题（${tiers.challenge.rate}%）。在 3PL IRT 模型下，低难度题失误会强烈下拽能力值 θ，同时高难题命中会被四选一猜测底线（c=0.25）折损。实考中优先稳拿基础与中档题，提分效率远高于硬啃难题。`;
+    summaryZh = `基础/标准题正答率（${tiers.foundation.rate}%）明显偏低，却答对了 ${hCorrect}/${hTotal} 道高难题（${tiers.challenge.rate}%）。在 3PL 模拟模型下，低难度题失误会强烈下拽能力值 θ，同时高难题命中会被四选一猜测底线（c≈0.25）折损。实考中优先稳拿基础与中档题，提分效率远高于硬啃难题。${shortQuizNote}`;
   } else if (isSolidProgression) {
     pattern = 'solid_progression';
-    headlineZh = '稳健阶梯型作答 · IRT 信度高';
-    summaryZh = `你的作答呈理想阶梯分布（基础题 ${tiers.foundation.rate}% → 实务题 ${tiers.core.rate}% → 高难题 ${tiers.challenge.rate}%），无明显猜测折损。基础盘稳固后，每攻克一道实务/高难题都会高效推高 θ 与 0–800 最终得分。`;
+    headlineZh = isFullLength
+      ? '稳健阶梯型作答 · 作答一致性良好'
+      : `阶梯型作答趋势（${questions.length} 题短卷参考）`;
+    summaryZh = `你的作答呈理想阶梯分布（基础题 ${tiers.foundation.rate}% → 实务题 ${tiers.core.rate}% → 高难题 ${tiers.challenge.rate}%），无明显猜测折损。基础盘稳固后，攻克实务与高难题可更有效推高估分。${shortQuizNote}`;
   } else if (isFoundationGap) {
     pattern = 'foundation_gap';
     headlineZh = '基础/标准题失分偏多 · 优先补齐底盘';
-    summaryZh = `基础/标准题（难度 1–3）正答率为 ${tiers.foundation.rate}%。在 BJT 的 IRT 计分下，基础题漏分对能力值 θ 惩罚最重，且会限制高难题的提分天花板。建议先用「听觉敬语卡片」与「分项精练」把基础题正答率拉到 80% 以上。`;
+    summaryZh = `基础/标准题（难度 1–3）正答率为 ${tiers.foundation.rate}%。在 IRT 模拟模型下，基础题漏分对能力值 θ 惩罚最重，且会限制高难题的提分天花板。建议先用「听觉敬语卡片」与「分项精练」把基础题正答率拉到 80% 以上。${shortQuizNote}`;
   } else {
     pattern = 'balanced';
-    headlineZh = '均衡发挥型 · 具备继续冲高潜力';
-    summaryZh = `各难度档位正答率较为均衡（基础 ${tiers.foundation.rate}% / 实务 ${tiers.core.rate}% / 高难 ${tiers.challenge.rate}%），作答一致性正常。下一步集中复盘错题本里的实务敬语陷阱与数字细节，可稳定突破更高 J 等级。`;
+    headlineZh = isFullLength
+      ? '均衡发挥型 · 具备继续冲高潜力'
+      : `均衡作答趋势（${questions.length} 题短卷参考）`;
+    summaryZh = `各难度档位正答率较为均衡（基础 ${tiers.foundation.rate}% / 实务 ${tiers.core.rate}% / 高难 ${tiers.challenge.rate}%），作答一致性正常。下一步集中复盘错题本里的实务敬语陷阱与数字细节，可稳定提升表现。${shortQuizNote}`;
   }
 
   const irtDiagnostics: IrtDiagnostics = {
     model: '3PL-EAP',
     theta: Number(theta.toFixed(2)),
     seTheta: Number(seTheta.toFixed(2)),
-    scoreMargin: Math.max(10, Math.round(seTheta * 140)),
+    scoreMargin,
     personFitLz: Number(personFitLz.toFixed(2)),
     tiers,
     pattern,

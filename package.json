@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "build:portable": "tsc -b && vite build --config vite.portable.config.ts && node scripts/build-portable.mjs",
+    "qa": "node scripts/validate-banks.mjs && node scripts/verify-mp3.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

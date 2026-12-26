@@ -111,13 +111,54 @@ export function validateAndParseBankJson(
     throw new Error('题库 JSON 中没有题目。');
   }
 
-  // Validate required fields on each question
+  const validParts = new Set<BjtPart>(['listening', 'listening_reading', 'reading']);
+  const validSubs = new Set<BjtSubsection>([
+    'p1_context',
+    'p1_spoken',
+    'p1_unified',
+    'p2_situation',
+    'p2_material',
+    'p2_unified',
+    'p3_vocab_grammar',
+    'p3_expression',
+    'p3_unified',
+  ]);
+  const seenIds = new Set<string>();
+
+  // Validate required fields, uniqueness, answer bounds, and content sanity on each question
   const sanitized: BjtQuestion[] = questions.map((q, i) => {
-    if (!q.id || !q.part || !q.subsection || !Array.isArray(q.choices) || q.choices.length !== 4) {
-      throw new Error(`第 ${i + 1} 题缺少必填字段（id / part / subsection / 4个choices）。`);
+    const pos = `第 ${i + 1} 题${q?.id ? `（${q.id}）` : ''}`;
+    if (!q?.id || typeof q.id !== 'string') {
+      throw new Error(`${pos} 缺少有效的字符串 id。`);
     }
+    if (seenIds.has(q.id)) {
+      throw new Error(`${pos} 存在重复的题目 ID，请保证每题 ID 唯一。`);
+    }
+    seenIds.add(q.id);
+
+    if (!validParts.has(q.part)) {
+      throw new Error(`${pos} 的 part 字段无效（应为 listening / listening_reading / reading）。`);
+    }
+    if (!validSubs.has(q.subsection)) {
+      throw new Error(`${pos} 的 subsection 字段无效（${String(q.subsection)}）。`);
+    }
+    if (!Array.isArray(q.choices) || q.choices.length !== 4 || q.choices.some((c) => !c || !String(c).trim())) {
+      throw new Error(`${pos} 必须包含 4 个非空选项（choices）。`);
+    }
+    if (![0, 1, 2, 3].includes(q.correctIndex)) {
+      throw new Error(`${pos} 的 correctIndex 必须为 0、1、2 或 3。`);
+    }
+    if (!q.questionText || !String(q.questionText).trim()) {
+      throw new Error(`${pos} 缺少题干 questionText。`);
+    }
+    if (q.part === 'reading' && q.subsection === 'p3_unified' && !q.readingPassage?.content?.trim()) {
+      throw new Error(`${pos} 为综合读解题，但缺少正文 readingPassage.content。`);
+    }
+
+    const diff = [1, 2, 3, 4, 5].includes(q.difficulty) ? q.difficulty : 3;
     return {
       ...q,
+      difficulty: diff as 1 | 2 | 3 | 4 | 5,
       examSet: q.examSet || pack.examSet,
     };
   });
@@ -200,26 +241,93 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 /**
- * Randomly draws an official-spec 80-question CBT exam from the entire pool
- * matching exact official subsection counts (5+10+10, 5+10+10, 10+10+10).
+ * Bundles questions sharing the same `groupId` (連問) into atomic units
+ * so random exam builders NEVER split a 2-question audio/reading group.
+ */
+function toAtomicUnits(pool: BjtQuestion[]): BjtQuestion[][] {
+  const grouped = new Map<string, BjtQuestion[]>();
+  const singles: BjtQuestion[][] = [];
+
+  for (const q of pool) {
+    if (q.groupId) {
+      const arr = grouped.get(q.groupId) ?? [];
+      arr.push(q);
+      grouped.set(q.groupId, arr);
+    } else {
+      singles.push([q]);
+    }
+  }
+
+  // Only keep complete multi-question groups (size >= 2) as atomic units
+  const multiUnits = [...grouped.values()].filter((g) => g.length >= 2);
+  return [...singles, ...multiUnits];
+}
+
+function pickExactFromUnits(units: BjtQuestion[][], quota: number): BjtQuestion[] {
+  const picked: BjtQuestion[] = [];
+  const shuffled = shuffle(units);
+
+  for (const unit of shuffled) {
+    if (picked.length + unit.length <= quota) {
+      picked.push(...unit);
+    }
+    if (picked.length === quota) break;
+  }
+
+  return picked;
+}
+
+/**
+ * Builds a stratified 80-question practice exam matching official BJT subsection counts
+ * (5+10+10 / 5+10+10 / 10+10+10):
+ * - Keeps `groupId` paired questions (連問) strictly atomic and consecutive
+ * - Caps high-difficulty `extra_bank` items (~20% max per subsection) so pool difficulty stays balanced
+ * - Throws a clear Chinese error if the loaded bank pool is insufficient instead of silently returning <80 Qs
  */
 export function buildRandomOfficial80Exam(questions: BjtQuestion[]): BjtQuestion[] {
-  const quotas: [BjtSubsection, number][] = [
-    ['p1_context', 5],
-    ['p1_spoken', 10],
-    ['p1_unified', 10],
-    ['p2_situation', 5],
-    ['p2_material', 10],
-    ['p2_unified', 10],
-    ['p3_vocab_grammar', 10],
-    ['p3_expression', 10],
-    ['p3_unified', 10],
+  const quotas: [BjtSubsection, number, string][] = [
+    ['p1_context', 5, '場面把握問題'],
+    ['p1_spoken', 10, '発言聴解問題'],
+    ['p1_unified', 10, '総合聴解問題'],
+    ['p2_situation', 5, '状況把握問題'],
+    ['p2_material', 10, '資料聴読解問題'],
+    ['p2_unified', 10, '総合聴読解問題'],
+    ['p3_vocab_grammar', 10, '語彙・文法問題'],
+    ['p3_expression', 10, '表現読解問題'],
+    ['p3_unified', 10, '総合読解問題'],
   ];
+
   const selected: BjtQuestion[] = [];
-  for (const [sub, count] of quotas) {
-    const pool = shuffle(questions.filter((q) => q.subsection === sub));
-    selected.push(...pool.slice(0, count));
+
+  for (const [sub, quota, labelJa] of quotas) {
+    const subPool = questions.filter((q) => q.subsection === sub);
+    if (subPool.length < quota) {
+      throw new Error(
+        `当前题库池中「${labelJa}」仅有 ${subPool.length} 题，不足官方 80 题配额所需的 ${quota} 题，无法生成完整随机卷。`
+      );
+    }
+
+    // Stratify: keep standard mock items as backbone and cap extra_bank challenge items at <= 20%
+    const standardUnits = toAtomicUnits(subPool.filter((q) => q.examSet !== 'extra_bank'));
+    const extraUnits = toAtomicUnits(subPool.filter((q) => q.examSet === 'extra_bank'));
+    const maxExtra = Math.min(Math.max(1, Math.floor(quota * 0.2)), extraUnits.reduce((s, u) => s + u.length, 0));
+
+    const extraPicked = pickExactFromUnits(extraUnits, maxExtra);
+    const needStandard = quota - extraPicked.length;
+    let stdPicked = pickExactFromUnits(standardUnits, needStandard);
+
+    // Fallback if standard units alone didn't fill exact quota due to 2-Q unit packing
+    if (stdPicked.length + extraPicked.length < quota) {
+      const allPicked = pickExactFromUnits(toAtomicUnits(subPool), quota);
+      if (allPicked.length < quota) {
+        throw new Error(`「${labelJa}」因连问题组打包限制无法凑齐 ${quota} 题，请补充单题题库。`);
+      }
+      selected.push(...allPicked);
+    } else {
+      selected.push(...stdPicked, ...extraPicked);
+    }
   }
+
   return selected;
 }
 
@@ -237,8 +345,11 @@ export function buildQuick27Exam(questions: BjtQuestion[]): BjtQuestion[] {
   ];
   const selected: BjtQuestion[] = [];
   for (const sub of subs) {
-    const pool = shuffle(questions.filter((q) => q.subsection === sub));
-    selected.push(...pool.slice(0, 3));
+    const subPool = questions.filter((q) => q.subsection === sub);
+    // Use atomic units so paired 連問 are never split in quick 27-Q practice
+    const units = toAtomicUnits(subPool);
+    const picked = pickExactFromUnits(units, Math.min(3, subPool.length));
+    selected.push(...picked);
   }
   return selected;
 }
